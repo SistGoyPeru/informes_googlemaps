@@ -56060,7 +56060,7 @@
     "name": "D'mary Chicken",
     "address": "6RGG+H57, Abtao, Ancón 15123, Perú",
     "country": "Perú",
-    "category": "",
+    "category": "Polleria",
     "categories": [],
     "description": "",
     "attributes": [],
@@ -56250,6 +56250,232 @@
     "limited_view": false,
     "created_at": "2026-11-28T19:54:14.641Z",
     "updated_at": "2026-11-28T19:54:14.641Z"
+  }
+},
+{
+  "model": "core.client",
+  "pk": 35,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/Las+Alitas/@-11.7765395,-77.1686029,19z/data=!4m6!3m5!1s0x91067fbcce0a631f:0x6b8b39d9b2e31d65!8m2!3d-11.7765936!4d-77.1669608!16s%2Fg%2F11j8ll3fr3?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=c9170dea-c15c-4cc4-ac74-eb7065bb7586&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/Las+Alitas/@-11.7765395,-77.1686029,19z/data=!4m6!3m5!1s0x91067fbcce0a631f:0x6b8b39d9b2e31d65!8m2!3d-11.7765936!4d-77.1669608!16s%2Fg%2F11j8ll3fr3?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJH2MKzrx_BpERZR3jstk5i2s",
+    "name": "Las Alitas",
+    "address": "6RFM+967, Ancón 15123, Perú",
+    "country": "Perú",
+    "category": "",
+    "categories": [],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/Las+Alitas/@-11.7765395,-77.1686029,19z/data=!4m6!3m5!1s0x91067fbcce0a631f:0x6b8b39d9b2e31d65!8m2!3d-11.7765936!4d-77.1669608!16s%2Fg%2F11j8ll3fr3?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=c9170dea-c15c-4cc4-ac74-eb7065bb7586&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/Las+Alitas/@-11.7765395,-77.1686029,19z/data=!4m6!3m5!1s0x91067fbcce0a631f:0x6b8b39d9b2e31d65!8m2!3d-11.7765936!4d-77.1669608!16s%2Fg%2F11j8ll3fr3?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJH2MKzrx_BpERZR3jstk5i2s",
+      "name": "Las Alitas",
+      "address": "6RFM+967, Ancón 15123, Perú",
+      "country": "Perú",
+      "category": "",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Ancón",
+      "hours": "",
+      "phone": "",
+      "rating": 3.3,
+      "review_total": 13,
+      "rating_counts": {
+        "5": 6,
+        "4": 2,
+        "3": 0,
+        "2": 0,
+        "1": 5
+      },
+      "reviews": [
+        {
+          "author": "Suki",
+          "rating": 4.0,
+          "date": "2026-04-02",
+          "date_text": "Hace 8 meses",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ORFNXbFFURXgyYVRKb2MzWlNTM2x5VkZGek5WRRAB"
+        },
+        {
+          "author": "Mayte Castillo G.",
+          "rating": 5.0,
+          "date": "2026-02-01",
+          "date_text": "Hace 10 meses",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psUVYzRmFWblJIVERSdVUxWlFjVGxZVDBwdFkwRRAB"
+        },
+        {
+          "author": "Emiliano Ezcurra",
+          "rating": 4.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Está bien ambientado el segundo nivel 👍🏼…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnTURnenFpSmJ3EAE"
+        },
+        {
+          "author": "mayra Gutiérrez",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNfN1BXR1VREAE"
+        },
+        {
+          "author": "Martin Taipe Paz",
+          "rating": 1.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "Sus jugos no son lo fuerte bastante agua y caliente, mala experiencia que tuve con mis compañeros y ni siquiera una disculpa del caso, mínimo no?, pero para cobrar si son rápidos y eficiente eso sí, ahí le doy 5 estrellas.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURUM3N6eEZBEAE"
+        },
+        {
+          "author": "Gianella Alexandra Sotelo Del Rio",
+          "rating": 1.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "Un asco sus jugos sin fruta encima no fue a mi solamente sino a mis compañeros que estuvieron conmigo su jugo de piña con demasiada agua y caliente encima, ni siquiera se disculparon y encima cobraron como sino pasará nada, mi primera experiencia y última",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURUM3BTT3lnRRAB"
+        },
+        {
+          "author": "William Richard Hilario Alvino",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUM5NjRHc1B3EAE"
+        },
+        {
+          "author": "Valentina la mejor alumna uwu",
+          "rating": 1.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 2,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNKdHVuQ2ZnEAE"
+        },
+        {
+          "author": "Aranda moreno",
+          "rating": 1.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "su comida es mala no tiene buen servicio y no",
+          "owner_response": "",
+          "helpful_count": 3,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKdHBERml3RRAB"
+        },
+        {
+          "author": "George Ore vasquez",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR4dmJIa0xnEAE"
+        },
+        {
+          "author": "mika linea",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "le doy 5 estrellas por la rica comida🤤…",
+          "owner_response": "",
+          "helpful_count": 3,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR4M2Qyby1nRRAB"
+        },
+        {
+          "author": "pdrx_",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "Solo le doy 5 estrellas por Leonardo Achón",
+          "owner_response": "",
+          "helpful_count": 5,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR4M1kzQUtREAE"
+        },
+        {
+          "author": "JOSUE BALTA PORTELLA",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNoN1ltZGdBRRAB"
+        }
+      ],
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6Hngg37Z_uFamoW0bQdVn4jWSgfNQDi76QdKepcvNurW5eCU=w36-h36-p-rp-mo-br100",
+      "limited": false
+    },
+    "hours": "",
+    "phone": "",
+    "rating": 3.3,
+    "review_total": 13,
+    "rating_counts": {
+      "5": 6,
+      "4": 2,
+      "3": 0,
+      "2": 0,
+      "1": 5
+    },
+    "photo_total": 0,
+    "main_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6Hngg37Z_uFamoW0bQdVn4jWSgfNQDi76QdKepcvNurW5eCU=w36-h36-p-rp-mo-br100",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-28T19:55:39.904Z",
+    "updated_at": "2026-11-28T19:55:39.904Z"
   }
 },
 {
@@ -138762,6 +138988,240 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10502,
+  "fields": {
+    "client": 35,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ORFNXbFFURXgyYVRKb2MzWlNTM2x5VkZGek5WRRAB",
+    "author": "Suki",
+    "rating": 4,
+    "date": "2026-04-02",
+    "date_text": "Hace 8 meses",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10503,
+  "fields": {
+    "client": 35,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psUVYzRmFWblJIVERSdVUxWlFjVGxZVDBwdFkwRRAB",
+    "author": "Mayte Castillo G.",
+    "rating": 5,
+    "date": "2026-02-01",
+    "date_text": "Hace 10 meses",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10504,
+  "fields": {
+    "client": 35,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnTURnenFpSmJ3EAE",
+    "author": "Emiliano Ezcurra",
+    "rating": 4,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Está bien ambientado el segundo nivel 👍🏼…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10505,
+  "fields": {
+    "client": 35,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNfN1BXR1VREAE",
+    "author": "mayra Gutiérrez",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10506,
+  "fields": {
+    "client": 35,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURUM3N6eEZBEAE",
+    "author": "Martin Taipe Paz",
+    "rating": 1,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "Sus jugos no son lo fuerte bastante agua y caliente, mala experiencia que tuve con mis compañeros y ni siquiera una disculpa del caso, mínimo no?, pero para cobrar si son rápidos y eficiente eso sí, ahí le doy 5 estrellas.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10507,
+  "fields": {
+    "client": 35,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURUM3BTT3lnRRAB",
+    "author": "Gianella Alexandra Sotelo Del Rio",
+    "rating": 1,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "Un asco sus jugos sin fruta encima no fue a mi solamente sino a mis compañeros que estuvieron conmigo su jugo de piña con demasiada agua y caliente encima, ni siquiera se disculparon y encima cobraron como sino pasará nada, mi primera experiencia y última",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10508,
+  "fields": {
+    "client": 35,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUM5NjRHc1B3EAE",
+    "author": "William Richard Hilario Alvino",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10509,
+  "fields": {
+    "client": 35,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNKdHVuQ2ZnEAE",
+    "author": "Valentina la mejor alumna uwu",
+    "rating": 1,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 2,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10510,
+  "fields": {
+    "client": 35,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKdHBERml3RRAB",
+    "author": "Aranda moreno",
+    "rating": 1,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "su comida es mala no tiene buen servicio y no",
+    "owner_response": "",
+    "helpful_count": 3,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10511,
+  "fields": {
+    "client": 35,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR4dmJIa0xnEAE",
+    "author": "George Ore vasquez",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10512,
+  "fields": {
+    "client": 35,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR4M2Qyby1nRRAB",
+    "author": "mika linea",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "le doy 5 estrellas por la rica comida🤤…",
+    "owner_response": "",
+    "helpful_count": 3,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10513,
+  "fields": {
+    "client": 35,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR4M1kzQUtREAE",
+    "author": "pdrx_",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "Solo le doy 5 estrellas por Leonardo Achón",
+    "owner_response": "",
+    "helpful_count": 5,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10514,
+  "fields": {
+    "client": 35,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNoN1ltZGdBRRAB",
+    "author": "JOSUE BALTA PORTELLA",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:55:39.914Z"
   }
 }
 ]
