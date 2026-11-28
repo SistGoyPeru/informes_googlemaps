@@ -1,6 +1,10 @@
 from datetime import date, timedelta
+from io import StringIO
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import MagicMock, patch
 
+from django.core.management import call_command
 from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
@@ -1180,4 +1184,24 @@ class ScrapingDisabledTests(TestCase):
         response = self.client.get(reverse("search"), {"q": "burger"})
         self.assertContains(response, "Burger Prueba")
         self.assertNotContains(response, "Prueba Render")
+
+
+class FixtureSyncTests(TestCase):
+    def test_exportar_y_sincronizar_deja_solo_lo_del_fixture(self):
+        Client.objects.create(
+            source_url="https://pc.test",
+            place_id="cliente-pc",
+            name="Cliente PC",
+        )
+        with TemporaryDirectory() as tmp:
+            fixture = Path(tmp) / "demo.json"
+            call_command("export_fixture", output=str(fixture), stdout=StringIO())
+            Client.objects.create(
+                source_url="https://viejo.test",
+                place_id="cliente-viejo",
+                name="Cliente viejo",
+            )
+            call_command("bootstrap_demo", fixture=str(fixture), stdout=StringIO())
+        self.assertTrue(Client.objects.filter(name="Cliente PC").exists())
+        self.assertFalse(Client.objects.filter(name="Cliente viejo").exists())
 

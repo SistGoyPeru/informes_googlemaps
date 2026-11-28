@@ -8,12 +8,19 @@ from core.models import Client
 
 
 class Command(BaseCommand):
-    help = "Carga los clientes y reseñas de ejemplo si falta alguno de los clientes demo."
+    help = "Sincroniza la base con core/fixtures/demo.json (lo que subiste a GitHub)."
+
+    def add_arguments(self, parser):
+        parser.add_argument(
+            "--fixture",
+            default=str(Path(__file__).resolve().parents[2] / "fixtures" / "demo.json"),
+            help="Ruta del fixture a sincronizar.",
+        )
 
     def handle(self, *args, **options):
-        fixture = Path(__file__).resolve().parents[2] / "fixtures" / "demo.json"
+        fixture = Path(options["fixture"])
         if not fixture.exists():
-            self.stdout.write("No existe core/fixtures/demo.json; se omite la carga.")
+            self.stdout.write("No existe el fixture; se omite la sincronización.")
             return
 
         with fixture.open(encoding="utf-8") as fh:
@@ -21,17 +28,13 @@ class Command(BaseCommand):
         expected_pks = {
             obj["pk"] for obj in data if obj.get("model") == "core.client"
         }
-        missing = [
-            pk for pk in expected_pks if not Client.objects.filter(pk=pk).exists()
-        ]
-        if not missing:
-            self.stdout.write("Los clientes de ejemplo ya están; no se recarga.")
-            return
 
-        # loaddata es idempotente por pk: actualiza los que existen y crea los que faltan.
+        # Lo que no esté en GitHub no debe verse en Render.
+        removed = Client.objects.exclude(pk__in=expected_pks).delete()[0]
+        # loaddata es idempotente por pk: actualiza los existentes y crea los nuevos.
         call_command("loaddata", str(fixture))
         self.stdout.write(
             self.style.SUCCESS(
-                f"Datos de ejemplo cargados ({len(missing)} clientes nuevos)."
+                f"Base sincronizada con GitHub. Clientes eliminados: {removed}."
             )
         )

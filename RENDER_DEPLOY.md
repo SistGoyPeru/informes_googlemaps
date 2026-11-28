@@ -43,6 +43,24 @@ Si cambias el nombre del servicio, actualiza `ALLOWED_HOSTS` en `render.yaml` co
 
 5. Pulsa **Create Web Service** y espera al despliegue.
 
+## Flujo: analizar en tu PC y publicar en Render
+
+1. **En tu PC** abre `http://127.0.0.1:8765/` y pega la URL del cliente. El análisis con Playwright funciona normalmente y guarda en tu SQLite local.
+2. **Exporta** lo que hay en tu PC:
+   ```bash
+   python manage.py export_fixture
+   ```
+   Esto sobrescribe `core/fixtures/demo.json` con tus clientes y reseñas actuales.
+3. **Sube a GitHub**:
+   ```bash
+   git add core/fixtures/demo.json
+   git commit -m "Actualizar clientes"
+   git push origin main
+   ```
+4. Render redespliega solo. En el build, `bootstrap_demo` sincroniza la base PostgreSQL con ese archivo: actualiza los clientes existentes, crea los nuevos y **elimina los que ya no estén**. Por tanto, en internet solo se ven los clientes que subiste.
+
+En Render el análisis con URL nueva está desactivado (el plan Free no tiene memoria para Chromium), pero sí puedes ver fichas, filtros y PDFs de los clientes publicados.
+
 ## La base de datos en Render
 
 `render.yaml` crea una base **PostgreSQL** llamada `sistgoy-db` en la misma cuenta de Render. Render inyecta automáticamente la URL de conexión en la variable `DATABASE_URL` del servicio web, y `config/settings.py` la usa en lugar de SQLite.
@@ -50,7 +68,7 @@ Si cambias el nombre del servicio, actualiza `ALLOWED_HOSTS` en `render.yaml` co
 Qué pasa en cada despliegue:
 
 1. `python manage.py migrate --noinput` crea las tablas si no existen.
-2. `python manage.py bootstrap_demo` carga `core/fixtures/demo.json` **solo si no hay ningún cliente**. No duplica datos en despliegues posteriores.
+2. `python manage.py bootstrap_demo` sincroniza la base con `core/fixtures/demo.json`: actualiza, crea y elimina clientes para que la web muestre exactamente lo que subiste a GitHub.
 3. Arranca Gunicorn.
 
 Los datos guardados en la base PostgreSQL **sobreviven a los redespliegues** (a diferencia de `db.sqlite3`, que es efímero).
