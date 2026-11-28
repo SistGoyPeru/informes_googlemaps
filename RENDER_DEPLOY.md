@@ -28,15 +28,14 @@ Si cambias el nombre del servicio, actualiza `ALLOWED_HOSTS` en `render.yaml` co
 1. **New → PostgreSQL** (plan Free). Crea la base, por ejemplo `sistgoy-db`.
 2. **New → Web Service** y conecta el mismo repositorio de GitHub.
 3. Configura:
-   - **Runtime:** Python 3.11
-   - **Build Command:**
-     `pip install -r requirements.txt && (playwright install chromium || true) && python manage.py collectstatic --noinput`
-   - **Start Command:**
-     `python manage.py migrate --noinput && python manage.py bootstrap_demo && gunicorn config.wsgi:application --bind 0.0.0.0:$PORT`
+   - **Runtime:** Python 3.11 (el repo incluye `runtime.txt`)
+   - **Build Command:** `bash build.sh`
+   - **Start Command:** `gunicorn config.wsgi:application --bind 0.0.0.0:$PORT`
 4. En **Environment**, añade:
 
    | Variable | Valor |
    | --- | --- |
+   | `PYTHON_VERSION` | `3.11.9` |
    | `DATABASE_URL` | La *Internal Database URL* de la base PostgreSQL creada |
    | `SECRET_KEY` | Genera una clave larga y aleatoria (ej. con `python -c "import secrets; print(secrets.token_urlsafe(50))"`) |
    | `DEBUG` | `0` |
@@ -80,6 +79,20 @@ Si por algún motivo no se cargaron, puedes forzar la carga:
 - Los PDF generados se guardan en `media/exports/`, que en Render es efímero. Se regeneran cada vez que abres la URL del informe.
 - El scraping con Playwright necesita Chromium. El build lo instala; si falla por dependencias del sistema, el resto de la app (dashboard y PDF) sigue funcionando. Para scraping completo, usa un plan de pago o un Docker con `playwright install --with-deps chromium`.
 - Después de cambiar código en GitHub, Render redespliega automáticamente.
+
+## Solución al error `ModuleNotFoundError: No module named 'app'`
+
+Eso significa que Render está ejecutando su comando por defecto `gunicorn app:app` en vez del `Start Command` del servicio (ocurre si creaste el Web Service a mano y no desde el Blueprint).
+
+Ya está corregido en el repo con `app.py`, que expone la app de Django con el nombre que Render espera. Aun así, revisa en tu servicio:
+
+1. **Settings → Build & Deploy → Build Command:** `bash build.sh`
+2. **Settings → Build & Deploy → Start Command:**
+   `gunicorn config.wsgi:application --bind 0.0.0.0:$PORT`
+3. **Environment:** `PYTHON_VERSION=3.11.9`, `DEBUG=0`, `DATABASE_URL`, `SECRET_KEY` y `ALLOWED_HOSTS`.
+4. Guarda y haz **Manual Deploy → Deploy latest commit**.
+
+Si no quieres tocar el Start Command, puedes dejar `gunicorn app:app`: con `app.py` en el repo ya funciona. Pero **sí cambia el Build Command** a `bash build.sh` para que se ejecuten `collectstatic`, `migrate` y `bootstrap_demo`.
 
 ## Comandos locales para comprobar antes de subir
 
