@@ -51,13 +51,14 @@ Si cambias el nombre del servicio, actualiza `ALLOWED_HOSTS` en `render.yaml` co
    python manage.py export_fixture
    ```
    Esto sobrescribe `core/fixtures/demo.json` con tus clientes y reseñas actuales.
-3. **Sube a GitHub**:
+3. **Sube a GitHub** con un solo comando:
    ```bash
-   git add core/fixtures/demo.json
-   git commit -m "Actualizar clientes"
-   git push origin main
+   python manage.py publicar
    ```
+   Ese comando exporta, hace `git add`, `commit` y `push`. Si no hay cambios, no hace nada.
 4. Render redespliega solo. En el build, `bootstrap_demo` sincroniza la base PostgreSQL con ese archivo: actualiza los clientes existentes, crea los nuevos y **elimina los que ya no estén**. Por tanto, en internet solo se ven los clientes que subiste.
+
+La exportación también es **automática**: cada vez que analizas un cliente o pulsas Actualizar en tu PC, se reescribe `core/fixtures/demo.json`. Tú solo ejecutas `python manage.py publicar` cuando quieras publicar. Si quieres desactivar la exportación automática, pon `AUTO_EXPORT_FIXTURE=0`.
 
 En Render el análisis con URL nueva está desactivado (el plan Free no tiene memoria para Chromium), pero sí puedes ver fichas, filtros y PDFs de los clientes publicados.
 

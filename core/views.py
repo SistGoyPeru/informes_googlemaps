@@ -1,11 +1,14 @@
 import calendar
+import io
 import math
 import re
+import sys
 from datetime import timedelta
 from urllib.parse import quote, urlencode
 
 from django.conf import settings
 from django.contrib import messages
+from django.core.management import call_command
 from django.db.models import Avg, Count
 from django.http import Http404, HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
@@ -1296,6 +1299,17 @@ def ranked_clients(queryset=None):
     return rows
 
 
+def _auto_export_fixture():
+    """Tras analizar en local, deja el fixture listo para subir a GitHub."""
+    if "test" in sys.argv or not settings.AUTO_EXPORT_FIXTURE:
+        return False
+    try:
+        call_command("export_fixture", stdout=io.StringIO())
+        return True
+    except Exception:
+        return False
+
+
 def _scraping_disabled(request):
     messages.error(
         request,
@@ -1317,7 +1331,16 @@ def search(request):
             if category:
                 client.category = category
                 client.save(update_fields=["category"])
-            messages.success(request, f"Análisis de {client.name} completado: {getattr(client, 'new_reviews_added', 0)} reseñas guardadas.")
+            exported = _auto_export_fixture()
+            messages.success(
+                request,
+                f"Análisis de {client.name} completado: "
+                f"{getattr(client, 'new_reviews_added', 0)} reseñas guardadas."
+                + (
+                    " Datos exportados: ejecuta python manage.py publicar para subirlos."
+                    if exported else ""
+                ),
+            )
             return redirect("dashboard", pk=client.pk)
         except Exception as error:
             messages.error(request, f"No se pudo analizar la URL: {error}")
@@ -1865,7 +1888,16 @@ def refresh(request, pk):
                 full=full,
             )
             added = getattr(updated, "new_reviews_added", 0)
-            messages.success(request, f"Datos de {updated.name} actualizados: {added} reseñas nuevas · {updated.reviews.count()} de {updated.review_total} guardadas.")
+            exported = _auto_export_fixture()
+            messages.success(
+                request,
+                f"Datos de {updated.name} actualizados: {added} reseñas nuevas · "
+                f"{updated.reviews.count()} de {updated.review_total} guardadas."
+                + (
+                    " Datos exportados: ejecuta python manage.py publicar para subirlos."
+                    if exported else ""
+                ),
+            )
         except Exception as error:
             messages.error(request, f"No se pudo actualizar: {error}")
         if request.POST.get("next") == reverse("search"):
@@ -1912,7 +1944,15 @@ def refresh_all(request):
                 added += getattr(result, "new_reviews_added", 0)
             except Exception as error:
                 messages.error(request, f"{client.name}: {error}")
-        messages.success(request, f"{updated} clientes actualizados · {added} reseñas nuevas.")
+        exported = _auto_export_fixture()
+        messages.success(
+            request,
+            f"{updated} clientes actualizados · {added} reseñas nuevas."
+            + (
+                " Datos exportados: ejecuta python manage.py publicar para subirlos."
+                if exported else ""
+            ),
+        )
         return redirect("search")
     return redirect("search")
 
