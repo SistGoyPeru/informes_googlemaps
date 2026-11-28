@@ -55404,7 +55404,7 @@
     "name": "Arakakys polleria",
     "address": "2 de Mayo 535, Ancón 15123, Perú",
     "country": "Perú",
-    "category": "",
+    "category": "Polleria",
     "categories": [],
     "description": "",
     "attributes": [],
@@ -55894,6 +55894,160 @@
     "limited_view": false,
     "created_at": "2026-11-28T19:51:24.767Z",
     "updated_at": "2026-11-28T19:51:24.767Z"
+  }
+},
+{
+  "model": "core.client",
+  "pk": 33,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/Restaunte+%26+Polleria+JONNY'S/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff386847e93:0x384b94a3bd887ab9!8m2!3d-11.7732718!4d-77.1749046!16s%2Fg%2F11f04lhthz?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=f15370e0-a754-45f5-80b9-3bdd5e2e6324&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/Restaunte+%26+Polleria+JONNY'S/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff386847e93:0x384b94a3bd887ab9!8m2!3d-11.7732718!4d-77.1749046!16s%2Fg%2F11f04lhthz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJk36EhvN_BpERuXqIvaOUSzg",
+    "name": "Restaunte & Polleria JONNY'S",
+    "address": "6RGG+M2X, Ancón 15123, Perú",
+    "country": "Perú",
+    "category": "",
+    "categories": [],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/Restaunte+%26+Polleria+JONNY'S/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff386847e93:0x384b94a3bd887ab9!8m2!3d-11.7732718!4d-77.1749046!16s%2Fg%2F11f04lhthz?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=f15370e0-a754-45f5-80b9-3bdd5e2e6324&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/Restaunte+%26+Polleria+JONNY'S/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff386847e93:0x384b94a3bd887ab9!8m2!3d-11.7732718!4d-77.1749046!16s%2Fg%2F11f04lhthz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJk36EhvN_BpERuXqIvaOUSzg",
+      "name": "Restaunte & Polleria JONNY'S",
+      "address": "6RGG+M2X, Ancón 15123, Perú",
+      "country": "Perú",
+      "category": "",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Ancón",
+      "hours": "sábado, De 8:00 a 23:00",
+      "phone": "+51 916 000 129",
+      "rating": 3.1,
+      "review_total": 7,
+      "rating_counts": {
+        "5": 2,
+        "4": 0,
+        "3": 0,
+        "2": 2,
+        "1": 0
+      },
+      "reviews": [
+        {
+          "author": "Alexandra Llerena",
+          "rating": 2.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Para los precios que tienen, te sirven muy poco y se demoran",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURmdnFieXV3RRAB"
+        },
+        {
+          "author": "Denisse Rodas",
+          "rating": 2.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "la maracuya en botella de plástico de 1lt tenía una sabor amargo HORRIBLE. El pollo sobre cocido por encima.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURmbnQteENREAE"
+        },
+        {
+          "author": "Leydi banesa Vasquez torres",
+          "rating": 1.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "Se demoran en atenderme y para colmo en servirme una pésimo restaurante",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNWOTZEYTR3RRAB"
+        },
+        {
+          "author": "Shirley Trucios Contreras",
+          "rating": 4.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Deberían dejar su numero de celular para ubicarlos",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURxajdhdHFnRRAB"
+        },
+        {
+          "author": "Valery Mariano Lavajos Rabanal",
+          "rating": 3.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNzbHNHd0tnEAE"
+        },
+        {
+          "author": "Jonathan Ramos Gutierrez",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNnM0xmeUVnEAE"
+        },
+        {
+          "author": "Jonny Ramos",
+          "rating": 5.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRN3VpN1hREAE"
+        }
+      ],
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU3VBLOJAwPdFJTyvI9LMWnFIzNYDSH7r8ptJzhs-nxSyiDDQUr=w36-h36-p-rp-mo-br100",
+      "limited": false
+    },
+    "hours": "sábado, De 8:00 a 23:00",
+    "phone": "+51 916 000 129",
+    "rating": 3.1,
+    "review_total": 7,
+    "rating_counts": {
+      "5": 2,
+      "4": 0,
+      "3": 0,
+      "2": 2,
+      "1": 0
+    },
+    "photo_total": 0,
+    "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU3VBLOJAwPdFJTyvI9LMWnFIzNYDSH7r8ptJzhs-nxSyiDDQUr=w36-h36-p-rp-mo-br100",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-28T19:53:14.568Z",
+    "updated_at": "2026-11-28T19:53:14.568Z"
   }
 },
 {
@@ -138082,6 +138236,132 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10484,
+  "fields": {
+    "client": 33,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURmdnFieXV3RRAB",
+    "author": "Alexandra Llerena",
+    "rating": 2,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Para los precios que tienen, te sirven muy poco y se demoran",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:53:14.585Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10485,
+  "fields": {
+    "client": 33,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURmbnQteENREAE",
+    "author": "Denisse Rodas",
+    "rating": 2,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "la maracuya en botella de plástico de 1lt tenía una sabor amargo HORRIBLE. El pollo sobre cocido por encima.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:53:14.585Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10486,
+  "fields": {
+    "client": 33,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNWOTZEYTR3RRAB",
+    "author": "Leydi banesa Vasquez torres",
+    "rating": 1,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "Se demoran en atenderme y para colmo en servirme una pésimo restaurante",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:53:14.585Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10487,
+  "fields": {
+    "client": 33,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURxajdhdHFnRRAB",
+    "author": "Shirley Trucios Contreras",
+    "rating": 4,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Deberían dejar su numero de celular para ubicarlos",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:53:14.585Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10488,
+  "fields": {
+    "client": 33,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNzbHNHd0tnEAE",
+    "author": "Valery Mariano Lavajos Rabanal",
+    "rating": 3,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:53:14.585Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10489,
+  "fields": {
+    "client": 33,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNnM0xmeUVnEAE",
+    "author": "Jonathan Ramos Gutierrez",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:53:14.585Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10490,
+  "fields": {
+    "client": 33,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRN3VpN1hREAE",
+    "author": "Jonny Ramos",
+    "rating": 5,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:53:14.585Z"
   }
 }
 ]
