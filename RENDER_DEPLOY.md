@@ -12,10 +12,10 @@ La aplicación ya está preparada para Render:
 
 1. Entra en https://dashboard.render.com y pulsa **New → Blueprint**.
 2. Conecta tu cuenta de GitHub y elige el repositorio `informes_googlemaps`.
-3. Render detectará `render.yaml`. Revisa el nombre del servicio (`sistgoy-seo-maps`) y pulsa **Apply**.
+3. Render detectará `render.yaml`. Revisa el nombre del servicio (`informes-googlemaps`) y pulsa **Apply**.
 4. Espera a que termine el despliegue (5-10 min la primera vez).
 5. Abre la URL que te da Render, por ejemplo:
-   `https://sistgoy-seo-maps.onrender.com`
+   `https://informes-googlemaps.onrender.com`
 6. Comprueba:
    - `/` → buscador con los clientes.
    - `/cliente/3/` → dashboard de La Quinta 615.
@@ -79,6 +79,20 @@ Si por algún motivo no se cargaron, puedes forzar la carga:
 - Los PDF generados se guardan en `media/exports/`, que en Render es efímero. Se regeneran cada vez que abres la URL del informe.
 - El scraping con Playwright necesita Chromium. El build lo instala; si falla por dependencias del sistema, el resto de la app (dashboard y PDF) sigue funcionando. Para scraping completo, usa un plan de pago o un Docker con `playwright install --with-deps chromium`.
 - Después de cambiar código en GitHub, Render redespliega automáticamente.
+
+## Solución al error `no such table: core_review`
+
+Significa que la app está usando **SQLite** (no PostgreSQL) y que además no se ejecutaron las migraciones. En el trace aparece `django/db/backends/sqlite3/base.py`.
+
+Corrígelo así:
+
+1. Crea la base **New → PostgreSQL** si aún no existe.
+2. Copia su **Internal Database URL** y pégala en el entorno del Web Service como `DATABASE_URL`.
+3. En **Build Command** pon `bash build.sh` (ese script ejecuta `migrate` y `bootstrap_demo`).
+4. Añade `PYTHON_VERSION=3.11.9` si Render sigue usando Python 3.14.
+5. Guarda y haz **Manual Deploy → Deploy latest commit**.
+
+Con `DATABASE_URL` presente, `settings.py` usa PostgreSQL y no SQLite. Si falta esa variable en Render, el arranque ahora falla con un mensaje claro en vez de crear una base SQLite vacía.
 
 ## Solución al error `ModuleNotFoundError: No module named 'app'`
 

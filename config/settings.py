@@ -2,6 +2,7 @@ import os
 from pathlib import Path
 
 import dj_database_url
+from django.core.exceptions import ImproperlyConfigured
 
 BASE_DIR = Path(__file__).resolve().parents[1]
 
@@ -63,6 +64,11 @@ TEMPLATES = [
 WSGI_APPLICATION = "config.wsgi.application"
 
 DATABASE_URL = os.environ.get("DATABASE_URL")
+if os.environ.get("RENDER") and not DATABASE_URL:
+    raise ImproperlyConfigured(
+        "Falta la variable DATABASE_URL en Render. Crea una base PostgreSQL "
+        "y copia su Internal Database URL en el entorno del servicio."
+    )
 if DATABASE_URL:
     DATABASES = {"default": dj_database_url.parse(DATABASE_URL, conn_max_age=600)}
 else:

@@ -6,7 +6,7 @@ databases:
 
 services:
   - type: web
-    name: sistgoy-seo-maps
+    name: informes-googlemaps
     runtime: python
     plan: free
     buildCommand: "bash build.sh"
@@ -23,4 +23,4 @@ services:
           name: sistgoy-db
           property: connectionString
       - key: ALLOWED_HOSTS
-        value: "sistgoy-seo-maps.onrender.com"
+        value: "informes-googlemaps.onrender.com"
