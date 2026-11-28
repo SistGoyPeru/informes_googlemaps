@@ -32,12 +32,7 @@ def _browser_channel():
     )
     if any(candidate.exists() for candidate in system_chrome):
         return "chrome"
-    browsers = Path(
-        os.environ.get("PLAYWRIGHT_BROWSERS_PATH", Path.home() / ".cache" / "ms-playwright")
-    )
-    if any(browsers.glob("chromium-*/chrome-linux/chrome")):
-        return "chromium"
-    return None
+    return "chromium"
 
 
 FEATURE_ID_RE = re.compile(r"!1s(0x[0-9a-f]{1,16}):(0x[0-9a-f]{1,16})", re.IGNORECASE)
