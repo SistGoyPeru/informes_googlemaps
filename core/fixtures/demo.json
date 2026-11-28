@@ -58526,7 +58526,7 @@
     "name": "Pollería \"Las Brasas de Haaroji\"",
     "address": "6RFM+CW7, Ancón 15123, Perú",
     "country": "Perú",
-    "category": "Restaurante",
+    "category": "Polleria",
     "categories": [
       "Restaurante"
     ],
@@ -68020,7 +68020,7 @@
     "name": "Restaurant \"La Fogata\"",
     "address": "6RFP+95J, Ancón 15123, Perú",
     "country": "Perú",
-    "category": "",
+    "category": "Polleria",
     "categories": [],
     "description": "",
     "attributes": [],
@@ -68750,6 +68750,224 @@
     "limited_view": false,
     "created_at": "2026-11-28T20:04:37.093Z",
     "updated_at": "2026-11-28T20:04:37.093Z"
+  }
+},
+{
+  "model": "core.client",
+  "pk": 39,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+Sabor+y+Gusto/@-11.7764117,-77.1674908,20.75z/data=!4m6!3m5!1s0x91067ffb6182f7b9:0x33727ec85cc03e5d!8m2!3d-11.7762732!4d-77.1671605!16s%2Fg%2F11kj099k7_?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=0dc40fa5-8692-42bf-b8a6-a01216c16b51&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/Poller%C3%ADa+Sabor+y+Gusto/@-11.7764117,-77.1674908,20z/data=!4m6!3m5!1s0x91067ffb6182f7b9:0x33727ec85cc03e5d!8m2!3d-11.7762732!4d-77.1671605!16s%2Fg%2F11kj099k7_?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJufeCYft_BpERXT7AXMh-cjM",
+    "name": "Pollería Sabor y Gusto",
+    "address": "6RFM+F4W, Ancón 15123, Perú",
+    "country": "Perú",
+    "category": "Restaurante",
+    "categories": [
+      "Restaurante"
+    ],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+Sabor+y+Gusto/@-11.7764117,-77.1674908,20.75z/data=!4m6!3m5!1s0x91067ffb6182f7b9:0x33727ec85cc03e5d!8m2!3d-11.7762732!4d-77.1671605!16s%2Fg%2F11kj099k7_?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=0dc40fa5-8692-42bf-b8a6-a01216c16b51&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/Poller%C3%ADa+Sabor+y+Gusto/@-11.7764117,-77.1674908,20z/data=!4m6!3m5!1s0x91067ffb6182f7b9:0x33727ec85cc03e5d!8m2!3d-11.7762732!4d-77.1671605!16s%2Fg%2F11kj099k7_?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJufeCYft_BpERXT7AXMh-cjM",
+      "name": "Pollería Sabor y Gusto",
+      "address": "6RFM+F4W, Ancón 15123, Perú",
+      "country": "Perú",
+      "category": "Restaurante",
+      "categories": [
+        "Restaurante"
+      ],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Ancón",
+      "hours": "sábado, Abierto 24 horas",
+      "phone": "+51 938 735 878",
+      "rating": 4.2,
+      "review_total": 12,
+      "rating_counts": {
+        "5": 8,
+        "4": 0,
+        "3": 0,
+        "2": 0,
+        "1": 0
+      },
+      "reviews": [
+        {
+          "author": "Jose Espinoza",
+          "rating": 5.0,
+          "date": "2026-11-07",
+          "date_text": "Hace 3 semanas",
+          "text": "delivery hasta la base",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SQ05scENlamh5WVZKU1FVRjZkbFIzTVdKUk9VRRAB"
+        },
+        {
+          "author": "chiara fernanda",
+          "rating": 1.0,
+          "date": "2026-07-31",
+          "date_text": "Hace 4 meses",
+          "text": "El trato del personal es horrible, le he han agua a los perros de la calle y los asustan con la escoba. La tipa que atiende lo hace hablando por el celular sin importarle el cliente. Si le pides más cremas te voltean los ojos, los platos…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sRFNYSjJiRzlQVlc0MmJuQnNlbTlKTUhSdE5XYxAB"
+        },
+        {
+          "author": "Alexander fpto",
+          "rating": 5.0,
+          "date": "2026-07-31",
+          "date_text": "Hace 4 meses",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaU1JGWllhRGx2WTNwaGFrRlpkSFkwTlhCaVJXYxAB"
+        },
+        {
+          "author": "Emerson Lopez abanto",
+          "rating": 5.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tJMWFrTjFSM2REYlhWVVVYSjFia2c1WmtwSk5sRRAB"
+        },
+        {
+          "author": "MCRS",
+          "rating": 5.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Excelente atención del mozo y la comida muy rica y atención muy rápida.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnTURnbXFlbm9nRRAB"
+        },
+        {
+          "author": "FUSTHER PUBLICIDAD & MARKETING",
+          "rating": 5.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "El mesero me atendió de buena manera el ambiente tranquilo y la comida está rica",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR2LWJLOGpBRRAB"
+        },
+        {
+          "author": "Sharon Castañeda",
+          "rating": 2.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNibUo3ZE1REAE"
+        },
+        {
+          "author": "U27 Ignacio22",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNEbTZIRDh3RRAB"
+        },
+        {
+          "author": "Frank pinedo del campo",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "Exelente",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM5MU1qRnN3RRAB"
+        },
+        {
+          "author": "Milagros Giulliana Ccayco Jayo",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNOdnRyWGpnRRAB"
+        },
+        {
+          "author": "Súann Mariel Léctor Guimaraes",
+          "rating": 3.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNsc2QzemN3EAE"
+        },
+        {
+          "author": "elbimar fernandez",
+          "rating": 4.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNGemZpVVFBEAE"
+        }
+      ],
+      "photo_total": 1,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2OP1GEPuoODI3PAolHIYJ1Y2QUzZ1w9jUCk2vfd3vWa5Xlwj1D3L8ua1MdM5rkgmEKYAWHcKG7mcIWZdvsC7Fx9bg-Jb8_eWyFIuiQ67IXNfU5rNhZN7ujIL1nFFzFA0a-PZWFApBorhI=w600-h450-p-k-no",
+      "limited": false
+    },
+    "hours": "sábado, Abierto 24 horas",
+    "phone": "+51 938 735 878",
+    "rating": 4.2,
+    "review_total": 12,
+    "rating_counts": {
+      "5": 8,
+      "4": 0,
+      "3": 0,
+      "2": 0,
+      "1": 0
+    },
+    "photo_total": 1,
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2OP1GEPuoODI3PAolHIYJ1Y2QUzZ1w9jUCk2vfd3vWa5Xlwj1D3L8ua1MdM5rkgmEKYAWHcKG7mcIWZdvsC7Fx9bg-Jb8_eWyFIuiQ67IXNfU5rNhZN7ujIL1nFFzFA0a-PZWFApBorhI=w600-h450-p-k-no",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-28T20:07:20.934Z",
+    "updated_at": "2026-11-28T20:07:20.934Z"
   }
 },
 {
@@ -169586,6 +169804,222 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11520,
+  "fields": {
+    "client": 39,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SQ05scENlamh5WVZKU1FVRjZkbFIzTVdKUk9VRRAB",
+    "author": "Jose Espinoza",
+    "rating": 5,
+    "date": "2026-11-07",
+    "date_text": "Hace 3 semanas",
+    "text": "delivery hasta la base",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11521,
+  "fields": {
+    "client": 39,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sRFNYSjJiRzlQVlc0MmJuQnNlbTlKTUhSdE5XYxAB",
+    "author": "chiara fernanda",
+    "rating": 1,
+    "date": "2026-07-31",
+    "date_text": "Hace 4 meses",
+    "text": "El trato del personal es horrible, le he han agua a los perros de la calle y los asustan con la escoba. La tipa que atiende lo hace hablando por el celular sin importarle el cliente. Si le pides más cremas te voltean los ojos, los platos…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11522,
+  "fields": {
+    "client": 39,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaU1JGWllhRGx2WTNwaGFrRlpkSFkwTlhCaVJXYxAB",
+    "author": "Alexander fpto",
+    "rating": 5,
+    "date": "2026-07-31",
+    "date_text": "Hace 4 meses",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11523,
+  "fields": {
+    "client": 39,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tJMWFrTjFSM2REYlhWVVVYSjFia2c1WmtwSk5sRRAB",
+    "author": "Emerson Lopez abanto",
+    "rating": 5,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11524,
+  "fields": {
+    "client": 39,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTURnbXFlbm9nRRAB",
+    "author": "MCRS",
+    "rating": 5,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Excelente atención del mozo y la comida muy rica y atención muy rápida.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11525,
+  "fields": {
+    "client": 39,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR2LWJLOGpBRRAB",
+    "author": "FUSTHER PUBLICIDAD & MARKETING",
+    "rating": 5,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "El mesero me atendió de buena manera el ambiente tranquilo y la comida está rica",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11526,
+  "fields": {
+    "client": 39,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNibUo3ZE1REAE",
+    "author": "Sharon Castañeda",
+    "rating": 2,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11527,
+  "fields": {
+    "client": 39,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNEbTZIRDh3RRAB",
+    "author": "U27 Ignacio22",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11528,
+  "fields": {
+    "client": 39,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM5MU1qRnN3RRAB",
+    "author": "Frank pinedo del campo",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "Exelente",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11529,
+  "fields": {
+    "client": 39,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNOdnRyWGpnRRAB",
+    "author": "Milagros Giulliana Ccayco Jayo",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11530,
+  "fields": {
+    "client": 39,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNsc2QzemN3EAE",
+    "author": "Súann Mariel Léctor Guimaraes",
+    "rating": 3,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11531,
+  "fields": {
+    "client": 39,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNGemZpVVFBEAE",
+    "author": "elbimar fernandez",
+    "rating": 4,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:07:20.941Z"
   }
 }
 ]
