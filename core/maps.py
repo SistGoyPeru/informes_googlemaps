@@ -1,5 +1,6 @@
 import base64
 import hashlib
+import os
 import re
 import struct
 import subprocess
@@ -11,6 +12,23 @@ from urllib.request import Request, urlopen
 
 from playwright.sync_api import Error as PlaywrightError
 from playwright.sync_api import sync_playwright
+
+
+def _browser_channel():
+    """Usa Chrome del sistema solo si existe; si no, el Chromium de Playwright."""
+    channel = os.environ.get("PLAYWRIGHT_CHANNEL", "").strip()
+    if channel:
+        return channel
+    candidates = (
+        Path("/opt/google/chrome/chrome"),
+        Path(os.environ.get("ProgramFiles", "")) / "Google/Chrome/Application/chrome.exe",
+        Path(os.environ.get("ProgramFiles(x86)", "")) / "Google/Chrome/Application/chrome.exe",
+        Path.home() / "AppData/Local/Google/Chrome/Application/chrome.exe",
+    )
+    if any(candidate.exists() for candidate in candidates):
+        return "chrome"
+    return None
+
 
 FEATURE_ID_RE = re.compile(r"!1s(0x[0-9a-f]{1,16}):(0x[0-9a-f]{1,16})", re.IGNORECASE)
 FTID_RE = re.compile(r"[?&]ftid=(0x[0-9a-f]{1,16}):(0x[0-9a-f]{1,16})", re.IGNORECASE)
@@ -681,13 +699,13 @@ def scrape_photo_counts(url, headless=True, user_data_dir=None, known_ids=None):
             close_stale_chrome(user_data_dir)
             Path(user_data_dir).mkdir(parents=True, exist_ok=True)
             context = playwright.chromium.launch_persistent_context(
-                str(user_data_dir), channel="chrome", headless=not bool(user_data_dir),
+                str(user_data_dir), channel=_browser_channel(), headless=not bool(user_data_dir),
                 args=STEALTH_ARGS, locale="es-ES", viewport={"width": 1400, "height": 1000},
                 user_agent=USER_AGENT, ignore_https_errors=True,
             )
             browser = None
         else:
-            browser = playwright.chromium.launch(channel="chrome", headless=headless, args=STEALTH_ARGS)
+            browser = playwright.chromium.launch(channel=_browser_channel(), headless=headless, args=STEALTH_ARGS)
             context = browser.new_context(
                 locale="es-ES", viewport={"width": 1400, "height": 1000},
                 user_agent=USER_AGENT, ignore_https_errors=True,
@@ -736,7 +754,7 @@ def scrape_place(url, headless=True, user_data_dir=None, known_review_ids=None, 
             Path(user_data_dir).mkdir(parents=True, exist_ok=True)
             context = playwright.chromium.launch_persistent_context(
                 str(user_data_dir),
-                channel="chrome",
+                channel=_browser_channel(),
                 headless=not bool(user_data_dir),
                 args=STEALTH_ARGS,
                 locale="es-ES",
@@ -745,7 +763,7 @@ def scrape_place(url, headless=True, user_data_dir=None, known_review_ids=None, 
                 ignore_https_errors=True,
             )
         else:
-            browser = playwright.chromium.launch(channel="chrome", headless=headless, args=STEALTH_ARGS)
+            browser = playwright.chromium.launch(channel=_browser_channel(), headless=headless, args=STEALTH_ARGS)
             context = browser.new_context(
                 locale="es-ES",
                 viewport={"width": 1400, "height": 1000},
@@ -849,13 +867,13 @@ def scrape_competitor_category(url, headless=True, user_data_dir=None):
             close_stale_chrome(user_data_dir)
             Path(user_data_dir).mkdir(parents=True, exist_ok=True)
             context = playwright.chromium.launch_persistent_context(
-                str(user_data_dir), channel="chrome", headless=not bool(user_data_dir),
+                str(user_data_dir), channel=_browser_channel(), headless=not bool(user_data_dir),
                 args=STEALTH_ARGS, locale="es-ES", viewport={"width": 1400, "height": 1000},
                 user_agent=USER_AGENT, ignore_https_errors=True,
             )
             browser = None
         else:
-            browser = playwright.chromium.launch(channel="chrome", headless=headless, args=STEALTH_ARGS)
+            browser = playwright.chromium.launch(channel=_browser_channel(), headless=headless, args=STEALTH_ARGS)
             context = browser.new_context(
                 locale="es-ES", viewport={"width": 1400, "height": 1000},
                 user_agent=USER_AGENT, ignore_https_errors=True,
@@ -891,7 +909,7 @@ def login_to_maps(url=None, user_data_dir=None, wait_seconds=900, done_file=None
     with sync_playwright() as playwright:
         context = playwright.chromium.launch_persistent_context(
             str(profile),
-            channel="chrome",
+            channel=_browser_channel(),
             headless=False,
             args=STEALTH_ARGS,
             locale="es-ES",
