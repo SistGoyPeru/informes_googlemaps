@@ -96,6 +96,7 @@ ENABLE_SCRAPING = os.environ.get(
     "ENABLE_SCRAPING", "0" if os.environ.get("RENDER") else "1"
 ) == "1"
 AUTO_EXPORT_FIXTURE = os.environ.get("AUTO_EXPORT_FIXTURE", "1") == "1"
+AUTO_PUSH_GITHUB = os.environ.get("AUTO_PUSH_GITHUB", "1") == "1"
 
 BRAND_NAME = "SistGoy Seo Maps"
 BRAND_TAGLINE = "Consultoría de posicionamiento local en Google Maps"

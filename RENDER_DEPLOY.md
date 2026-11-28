@@ -46,19 +46,16 @@ Si cambias el nombre del servicio, actualiza `ALLOWED_HOSTS` en `render.yaml` co
 ## Flujo: analizar en tu PC y publicar en Render
 
 1. **En tu PC** abre `http://127.0.0.1:8765/` y pega la URL del cliente. El análisis con Playwright funciona normalmente y guarda en tu SQLite local.
-2. **Exporta** lo que hay en tu PC:
-   ```bash
-   python manage.py export_fixture
-   ```
-   Esto sobrescribe `core/fixtures/demo.json` con tus clientes y reseñas actuales.
-3. **Sube a GitHub** con un solo comando:
-   ```bash
-   python manage.py publicar
-   ```
-   Ese comando exporta, hace `git add`, `commit` y `push`. Si no hay cambios, no hace nada.
-4. Render redespliega solo. En el build, `bootstrap_demo` sincroniza la base PostgreSQL con ese archivo: actualiza los clientes existentes, crea los nuevos y **elimina los que ya no estén**. Por tanto, en internet solo se ven los clientes que subiste.
+2. Al terminar la búsqueda o una actualización, la web **exporta y sube a GitHub sola**. Verás el mensaje: *“Datos publicados en GitHub; Render los desplegará automáticamente.”*
+3. Render redespliega solo (Auto Deploy activo). En el build, `bootstrap_demo` sincroniza la base PostgreSQL con `core/fixtures/demo.json`: actualiza los clientes existentes, crea los nuevos y **elimina los que ya no estén**. Por tanto, en internet solo se ven los clientes que subiste.
 
-La exportación también es **automática**: cada vez que analizas un cliente o pulsas Actualizar en tu PC, se reescribe `core/fixtures/demo.json`. Tú solo ejecutas `python manage.py publicar` cuando quieras publicar. Si quieres desactivar la exportación automática, pon `AUTO_EXPORT_FIXTURE=0`.
+Si el push automático falla (por ejemplo, Git pide credenciales) o Render tiene el Auto Deploy apagado, puedes publicar a mano:
+
+```bash
+python manage.py publicar
+```
+
+Ese comando exporta, hace `git add`, `commit` y `push` solo del fixture. Si no hay cambios, no hace nada. Para desactivar la publicación automática, pon `AUTO_PUSH_GITHUB=0` (o `AUTO_EXPORT_FIXTURE=0` para desactivar también la exportación).
 
 En Render el análisis con URL nueva está desactivado (el plan Free no tiene memoria para Chromium), pero sí puedes ver fichas, filtros y PDFs de los clientes publicados.
 

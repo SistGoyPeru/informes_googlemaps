@@ -21,15 +21,21 @@ class Command(BaseCommand):
         call_command("export_fixture", stdout=self.stdout)
         root = Path(__file__).resolve().parents[3]
 
-        self._run(["git", "add", "core/fixtures/demo.json"], root)
+        fixture = "core/fixtures/demo.json"
+        self._run(["git", "add", fixture], root)
         staged = subprocess.run(
-            ["git", "diff", "--cached", "--quiet"], cwd=root, capture_output=True
+            ["git", "diff", "--cached", "--quiet", "--", fixture],
+            cwd=root,
+            capture_output=True,
         )
         if staged.returncode == 0:
             self.stdout.write("No hay cambios nuevos; nada que subir.")
             return
 
-        self._run(["git", "commit", "-m", "Actualizar clientes desde local"], root)
+        self._run(
+            ["git", "commit", "-m", "Actualizar clientes desde local", "--", fixture],
+            root,
+        )
         self._run(["git", "push", "origin", "main"], root)
         self.stdout.write(
             self.style.SUCCESS("Publicado. Render redesplegará automáticamente.")

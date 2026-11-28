@@ -15,6 +15,8 @@ from .services import infer_category, ingest, scrape_lock
 from . import website
 from .views import (
     MONTHS,
+    _auto_publish,
+    _publish_notice,
     _verdict,
     build_report_payload,
     daily_series,
@@ -1204,4 +1206,33 @@ class FixtureSyncTests(TestCase):
             call_command("bootstrap_demo", fixture=str(fixture), stdout=StringIO())
         self.assertTrue(Client.objects.filter(name="Cliente PC").exists())
         self.assertFalse(Client.objects.filter(name="Cliente viejo").exists())
+
+
+class AutoPublishTests(TestCase):
+    @override_settings(AUTO_EXPORT_FIXTURE=True, AUTO_PUSH_GITHUB=True)
+    def test_publica_automaticamente_el_fixture(self):
+        with patch("core.views.sys.argv", ["manage.py"]), \
+             patch("core.views.call_command") as command:
+            result = _auto_publish()
+        self.assertTrue(result)
+        self.assertEqual(command.call_args.args[0], "publicar")
+        self.assertIn("Datos publicados en GitHub", _publish_notice(result))
+
+    @override_settings(AUTO_EXPORT_FIXTURE=True, AUTO_PUSH_GITHUB=True)
+    def test_aviso_cuando_el_push_falla(self):
+        with patch("core.views.sys.argv", ["manage.py"]), \
+             patch("core.views.logging.getLogger"), \
+             patch("core.views.call_command", side_effect=RuntimeError("git")):
+            result = _auto_publish()
+        self.assertFalse(result)
+        self.assertIn("No se pudo publicar", _publish_notice(result))
+
+    @override_settings(AUTO_EXPORT_FIXTURE=True, AUTO_PUSH_GITHUB=False)
+    def test_push_automatico_se_puede_desactivar(self):
+        with patch("core.views.sys.argv", ["manage.py"]), \
+             patch("core.views.call_command") as command:
+            result = _auto_publish()
+        self.assertIsNone(result)
+        command.assert_not_called()
+        self.assertEqual(_publish_notice(result), "")
 

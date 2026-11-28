@@ -1,5 +1,6 @@
 import calendar
 import io
+import logging
 import math
 import re
 import sys
@@ -1299,15 +1300,28 @@ def ranked_clients(queryset=None):
     return rows
 
 
-def _auto_export_fixture():
-    """Tras analizar en local, deja el fixture listo para subir a GitHub."""
-    if "test" in sys.argv or not settings.AUTO_EXPORT_FIXTURE:
-        return False
+def _auto_publish():
+    """Tras analizar en local, exporta y sube a GitHub automáticamente."""
+    if (
+        "test" in sys.argv
+        or not settings.AUTO_EXPORT_FIXTURE
+        or not settings.AUTO_PUSH_GITHUB
+    ):
+        return None
     try:
-        call_command("export_fixture", stdout=io.StringIO())
+        call_command("publicar", stdout=io.StringIO(), stderr=io.StringIO())
         return True
     except Exception:
+        logging.getLogger(__name__).exception("No se pudo publicar en GitHub")
         return False
+
+
+def _publish_notice(result):
+    if result is True:
+        return " Datos publicados en GitHub; Render los desplegará automáticamente."
+    if result is False:
+        return " No se pudo publicar en GitHub; revisa la consola local."
+    return ""
 
 
 def _scraping_disabled(request):
@@ -1331,15 +1345,12 @@ def search(request):
             if category:
                 client.category = category
                 client.save(update_fields=["category"])
-            exported = _auto_export_fixture()
+            published = _auto_publish()
             messages.success(
                 request,
                 f"Análisis de {client.name} completado: "
                 f"{getattr(client, 'new_reviews_added', 0)} reseñas guardadas."
-                + (
-                    " Datos exportados: ejecuta python manage.py publicar para subirlos."
-                    if exported else ""
-                ),
+                + _publish_notice(published),
             )
             return redirect("dashboard", pk=client.pk)
         except Exception as error:
@@ -1888,15 +1899,12 @@ def refresh(request, pk):
                 full=full,
             )
             added = getattr(updated, "new_reviews_added", 0)
-            exported = _auto_export_fixture()
+            published = _auto_publish()
             messages.success(
                 request,
                 f"Datos de {updated.name} actualizados: {added} reseñas nuevas · "
                 f"{updated.reviews.count()} de {updated.review_total} guardadas."
-                + (
-                    " Datos exportados: ejecuta python manage.py publicar para subirlos."
-                    if exported else ""
-                ),
+                + _publish_notice(published),
             )
         except Exception as error:
             messages.error(request, f"No se pudo actualizar: {error}")
@@ -1944,14 +1952,11 @@ def refresh_all(request):
                 added += getattr(result, "new_reviews_added", 0)
             except Exception as error:
                 messages.error(request, f"{client.name}: {error}")
-        exported = _auto_export_fixture()
+        published = _auto_publish()
         messages.success(
             request,
             f"{updated} clientes actualizados · {added} reseñas nuevas."
-            + (
-                " Datos exportados: ejecuta python manage.py publicar para subirlos."
-                if exported else ""
-            ),
+            + _publish_notice(published),
         )
         return redirect("search")
     return redirect("search")
