@@ -55906,7 +55906,7 @@
     "name": "Restaunte & Polleria JONNY'S",
     "address": "6RGG+M2X, Ancón 15123, Perú",
     "country": "Perú",
-    "category": "",
+    "category": "Polleria",
     "categories": [],
     "description": "",
     "attributes": [],
@@ -56048,6 +56048,208 @@
     "limited_view": false,
     "created_at": "2026-11-28T19:53:14.568Z",
     "updated_at": "2026-11-28T19:53:14.568Z"
+  }
+},
+{
+  "model": "core.client",
+  "pk": 34,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/D'mary+Chicken/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff47f848489:0xef98931e708c08f1!8m2!3d-11.7735957!4d-77.1745788!16s%2Fg%2F11v5yxnhmv?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=1f68750e-24a1-4347-a44b-6de7131fec83&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/D'mary+Chicken/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff47f848489:0xef98931e708c08f1!8m2!3d-11.7735957!4d-77.1745788!16s%2Fg%2F11v5yxnhmv?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJiYSEf_R_BpER8QiMcB6TmO8",
+    "name": "D'mary Chicken",
+    "address": "6RGG+H57, Abtao, Ancón 15123, Perú",
+    "country": "Perú",
+    "category": "",
+    "categories": [],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/D'mary+Chicken/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff47f848489:0xef98931e708c08f1!8m2!3d-11.7735957!4d-77.1745788!16s%2Fg%2F11v5yxnhmv?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=1f68750e-24a1-4347-a44b-6de7131fec83&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/D'mary+Chicken/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff47f848489:0xef98931e708c08f1!8m2!3d-11.7735957!4d-77.1745788!16s%2Fg%2F11v5yxnhmv?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJiYSEf_R_BpER8QiMcB6TmO8",
+      "name": "D'mary Chicken",
+      "address": "6RGG+H57, Abtao, Ancón 15123, Perú",
+      "country": "Perú",
+      "category": "",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Ancón",
+      "hours": "",
+      "phone": "",
+      "rating": 2.0,
+      "review_total": 11,
+      "rating_counts": {
+        "5": 0,
+        "4": 0,
+        "3": 2,
+        "2": 0,
+        "1": 7
+      },
+      "reviews": [
+        {
+          "author": "Angelina Zavala",
+          "rating": 1.0,
+          "date": "2026-08-30",
+          "date_text": "Hace 3 meses",
+          "text": "Buenas noches, después de un lindo chapuzón uno quiere comer. Fuimos a este restaurante atendieron rápido si, pero el sabor del pollo ala brasa no es pollo… definitivamente un insulto a la comida peruana… en fin. Mejoren el sabor, especies etc.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xVM1ZWUndVWGt6ZGxSWlZ6bG1MVzFrYVhKYVJIYxAB"
+        },
+        {
+          "author": "Jocelin Ortega",
+          "rating": 5.0,
+          "date": "2026-03-03",
+          "date_text": "Hace 9 meses",
+          "text": "Cuando fuimos no había tanta gente, nos atendieron al toque y aunque luego se llenó,siempre trataron de ser lo más atento posibles. La persona que nos atendió era el hijo de la cocinera, muy amable y muy atento.…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KUlYxb3pNMFpaYzBKbFYyZG5VV3hNTldnNVRVRRAB"
+        },
+        {
+          "author": "Anthoni Meza soto",
+          "rating": 1.0,
+          "date": "2026-07-31",
+          "date_text": "Hace 4 meses",
+          "text": "Pollo pequeño no bajen y encima feo",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taeWRrTXpjSE5zVTJzd1VHSktha0pwZWtSUFJYYxAB"
+        },
+        {
+          "author": "Isabella Alfaro",
+          "rating": 1.0,
+          "date": "2026-06-01",
+          "date_text": "Hace 6 meses",
+          "text": "Pésimo. Demoran demasiado en traer tu pedido. Más de 2 horas en espera. Además los precios son extremadamente caros",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sR2NXSkVhemhHTjFWZmNESnRaMlp2TUMxRFdIYxAB"
+        },
+        {
+          "author": "José Orellano",
+          "rating": 1.0,
+          "date": "2026-03-03",
+          "date_text": "Hace 9 meses",
+          "text": "Muy pésima atención, se demoran demasiado tiempo en traer tú pedido y ensima hasta se olvidan",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOTGJIcHNaVWhSTUZsbFFtVkVTelYxYms0M1gyYxAB"
+        },
+        {
+          "author": "Mayra Bazan",
+          "rating": 4.0,
+          "date": "2026-04-02",
+          "date_text": "Hace 8 meses",
+          "text": "Comimos pollo a la brasa, estaba rico",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pFNE5ucE1iSGh6Y2kwM1oxbFNSSHBYTFhSbGMwRRAB"
+        },
+        {
+          "author": "Josué Monrroy Pacco",
+          "rating": 1.0,
+          "date": "2026-06-01",
+          "date_text": "Hace 6 meses",
+          "text": "La comida es horrible, sin sabor.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKVlFubE1RVmhJWkVWNFIzcDBTRFJ2UXpKWFYwRRAB"
+        },
+        {
+          "author": "JOSE BECERRA",
+          "rating": 3.0,
+          "date": "2026-04-02",
+          "date_text": "Hace 8 meses",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kbWVsUlRUbWcxWDNsQmEwTjRiR3BDUWtoWWRrRRAB"
+        },
+        {
+          "author": "Jhojan6",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnTURBMGF2RGtRRRAB"
+        },
+        {
+          "author": "Angelica Rodriguez",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURfdF95amt3RRAB"
+        },
+        {
+          "author": "Rigøbertø Gømez",
+          "rating": 3.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNUbU9YaGJBEAE"
+        }
+      ],
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVVJKgOMyJ3LODPryJ-vyiP9m7q11ccvE5BfVDX15l8fs2GJzj5=w36-h36-p-rp-mo-br100",
+      "limited": false
+    },
+    "hours": "",
+    "phone": "",
+    "rating": 2.0,
+    "review_total": 11,
+    "rating_counts": {
+      "5": 0,
+      "4": 0,
+      "3": 2,
+      "2": 0,
+      "1": 7
+    },
+    "photo_total": 0,
+    "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVVJKgOMyJ3LODPryJ-vyiP9m7q11ccvE5BfVDX15l8fs2GJzj5=w36-h36-p-rp-mo-br100",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-28T19:54:14.641Z",
+    "updated_at": "2026-11-28T19:54:14.641Z"
   }
 },
 {
@@ -138362,6 +138564,204 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-28T19:53:14.585Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10491,
+  "fields": {
+    "client": 34,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xVM1ZWUndVWGt6ZGxSWlZ6bG1MVzFrYVhKYVJIYxAB",
+    "author": "Angelina Zavala",
+    "rating": 1,
+    "date": "2026-08-30",
+    "date_text": "Hace 3 meses",
+    "text": "Buenas noches, después de un lindo chapuzón uno quiere comer. Fuimos a este restaurante atendieron rápido si, pero el sabor del pollo ala brasa no es pollo… definitivamente un insulto a la comida peruana… en fin. Mejoren el sabor, especies etc.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10492,
+  "fields": {
+    "client": 34,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KUlYxb3pNMFpaYzBKbFYyZG5VV3hNTldnNVRVRRAB",
+    "author": "Jocelin Ortega",
+    "rating": 5,
+    "date": "2026-03-03",
+    "date_text": "Hace 9 meses",
+    "text": "Cuando fuimos no había tanta gente, nos atendieron al toque y aunque luego se llenó,siempre trataron de ser lo más atento posibles. La persona que nos atendió era el hijo de la cocinera, muy amable y muy atento.…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10493,
+  "fields": {
+    "client": 34,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taeWRrTXpjSE5zVTJzd1VHSktha0pwZWtSUFJYYxAB",
+    "author": "Anthoni Meza soto",
+    "rating": 1,
+    "date": "2026-07-31",
+    "date_text": "Hace 4 meses",
+    "text": "Pollo pequeño no bajen y encima feo",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10494,
+  "fields": {
+    "client": 34,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sR2NXSkVhemhHTjFWZmNESnRaMlp2TUMxRFdIYxAB",
+    "author": "Isabella Alfaro",
+    "rating": 1,
+    "date": "2026-06-01",
+    "date_text": "Hace 6 meses",
+    "text": "Pésimo. Demoran demasiado en traer tu pedido. Más de 2 horas en espera. Además los precios son extremadamente caros",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10495,
+  "fields": {
+    "client": 34,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOTGJIcHNaVWhSTUZsbFFtVkVTelYxYms0M1gyYxAB",
+    "author": "José Orellano",
+    "rating": 1,
+    "date": "2026-03-03",
+    "date_text": "Hace 9 meses",
+    "text": "Muy pésima atención, se demoran demasiado tiempo en traer tú pedido y ensima hasta se olvidan",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10496,
+  "fields": {
+    "client": 34,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pFNE5ucE1iSGh6Y2kwM1oxbFNSSHBYTFhSbGMwRRAB",
+    "author": "Mayra Bazan",
+    "rating": 4,
+    "date": "2026-04-02",
+    "date_text": "Hace 8 meses",
+    "text": "Comimos pollo a la brasa, estaba rico",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10497,
+  "fields": {
+    "client": 34,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKVlFubE1RVmhJWkVWNFIzcDBTRFJ2UXpKWFYwRRAB",
+    "author": "Josué Monrroy Pacco",
+    "rating": 1,
+    "date": "2026-06-01",
+    "date_text": "Hace 6 meses",
+    "text": "La comida es horrible, sin sabor.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10498,
+  "fields": {
+    "client": 34,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kbWVsUlRUbWcxWDNsQmEwTjRiR3BDUWtoWWRrRRAB",
+    "author": "JOSE BECERRA",
+    "rating": 3,
+    "date": "2026-04-02",
+    "date_text": "Hace 8 meses",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10499,
+  "fields": {
+    "client": 34,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTURBMGF2RGtRRRAB",
+    "author": "Jhojan6",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10500,
+  "fields": {
+    "client": 34,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURfdF95amt3RRAB",
+    "author": "Angelica Rodriguez",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10501,
+  "fields": {
+    "client": 34,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNUbU9YaGJBEAE",
+    "author": "Rigøbertø Gømez",
+    "rating": 3,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:54:14.656Z"
   }
 }
 ]
