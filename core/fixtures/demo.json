@@ -55142,7 +55142,7 @@
     "name": "Los Tronquitos Grill Restobar",
     "address": "15083, Ancón 15083, Perú",
     "country": "Perú",
-    "category": "Bar",
+    "category": "Restaurante",
     "categories": [
       "Bar"
     ],
@@ -55274,6 +55274,124 @@
     "limited_view": false,
     "created_at": "2026-11-28T19:46:04.849Z",
     "updated_at": "2026-11-28T19:46:04.849Z"
+  }
+},
+{
+  "model": "core.client",
+  "pk": 31,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/Yo+Pez+Causa/@-11.7735301,-77.1743308,20.25z/data=!4m6!3m5!1s0x91067ff37dfeeaf9:0xc3bec08d312815d9!8m2!3d-11.773542!4d-77.1740225!16s%2Fg%2F11v3mj5prt?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=ccd7c43c-f8e5-4fc2-9efe-9df0b40e0990&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/Yo+Pez+Causa/@-11.7735301,-77.1743308,20z/data=!4m6!3m5!1s0x91067ff37dfeeaf9:0xc3bec08d312815d9!8m2!3d-11.773542!4d-77.1740225!16s%2Fg%2F11v3mj5prt?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJ-er-ffN_BpER2RUoMY3AvsM",
+    "name": "Yo Pez Causa",
+    "address": "Ancón 15123, Perú",
+    "country": "Perú",
+    "category": "",
+    "categories": [],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/Yo+Pez+Causa/@-11.7735301,-77.1743308,20.25z/data=!4m6!3m5!1s0x91067ff37dfeeaf9:0xc3bec08d312815d9!8m2!3d-11.773542!4d-77.1740225!16s%2Fg%2F11v3mj5prt?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=ccd7c43c-f8e5-4fc2-9efe-9df0b40e0990&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/Yo+Pez+Causa/@-11.7735301,-77.1743308,20z/data=!4m6!3m5!1s0x91067ff37dfeeaf9:0xc3bec08d312815d9!8m2!3d-11.773542!4d-77.1740225!16s%2Fg%2F11v3mj5prt?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJ-er-ffN_BpER2RUoMY3AvsM",
+      "name": "Yo Pez Causa",
+      "address": "Ancón 15123, Perú",
+      "country": "Perú",
+      "category": "",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Ancón",
+      "hours": "",
+      "phone": "",
+      "rating": 4.0,
+      "review_total": 4,
+      "rating_counts": {
+        "5": 3,
+        "4": 0,
+        "3": 0,
+        "2": 0,
+        "1": 0
+      },
+      "reviews": [
+        {
+          "author": "Sky Blue",
+          "rating": 5.0,
+          "date": "2026-07-01",
+          "date_text": "Hace 5 meses",
+          "text": "Cuando fui todo estaba rico, pero no se sigue atendiendo 🥺🙏🏻…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205NlpqRklSbXR3VXprMExVeFRhR2RTUmtaQmRIYxAB"
+        },
+        {
+          "author": "Yuri Josue Soto leon",
+          "rating": 5.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNJbUlTOFh3EAE"
+        },
+        {
+          "author": "Yesenia Guerrero alva",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURqb0o2d3J3RRAB"
+        },
+        {
+          "author": "erick del rio",
+          "rating": 1.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "No emiten factura, demoran en atender 1 hora",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNaOF92V2pBRRAB"
+        }
+      ],
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVJU0LF8oLf6fq0udESsIni2XjeA01Nj-RVBIGFgIvE6WPg018sgQ=w36-h36-p-rp-mo-ba12-br100",
+      "limited": false
+    },
+    "hours": "",
+    "phone": "",
+    "rating": 4.0,
+    "review_total": 4,
+    "rating_counts": {
+      "5": 3,
+      "4": 0,
+      "3": 0,
+      "2": 0,
+      "1": 0
+    },
+    "photo_total": 0,
+    "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVJU0LF8oLf6fq0udESsIni2XjeA01Nj-RVBIGFgIvE6WPg018sgQ=w36-h36-p-rp-mo-ba12-br100",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-28T19:47:46.696Z",
+    "updated_at": "2026-11-28T19:47:46.696Z"
   }
 },
 {
@@ -136742,6 +136860,78 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-28T19:46:04.861Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10444,
+  "fields": {
+    "client": 31,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205NlpqRklSbXR3VXprMExVeFRhR2RTUmtaQmRIYxAB",
+    "author": "Sky Blue",
+    "rating": 5,
+    "date": "2026-07-01",
+    "date_text": "Hace 5 meses",
+    "text": "Cuando fui todo estaba rico, pero no se sigue atendiendo 🥺🙏🏻…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:47:46.705Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10445,
+  "fields": {
+    "client": 31,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNJbUlTOFh3EAE",
+    "author": "Yuri Josue Soto leon",
+    "rating": 5,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:47:46.705Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10446,
+  "fields": {
+    "client": 31,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURqb0o2d3J3RRAB",
+    "author": "Yesenia Guerrero alva",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:47:46.705Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10447,
+  "fields": {
+    "client": 31,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNaOF92V2pBRRAB",
+    "author": "erick del rio",
+    "rating": 1,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "No emiten factura, demoran en atender 1 hora",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:47:46.705Z"
   }
 }
 ]
