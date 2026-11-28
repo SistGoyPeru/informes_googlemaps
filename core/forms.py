@@ -3,19 +3,25 @@ from django import forms
 
 class ClientUrlForm(forms.Form):
     url = forms.URLField(
-        label="URL de Google Maps",
-        widget=forms.URLInput(attrs={"placeholder": "https://www.google.com/maps/place/...", "class": "url-input"}),
-        help_text="Pega la URL completa o el link corto de Google Maps y extraeremos todas las reseñas, fotos, notas y contacto.",
+        label="URL del cliente",
+        widget=forms.URLInput(
+            attrs={
+                "class": "neon-input",
+                "placeholder": "https://maps.app.goo.gl/e1KVQW9WXdg58e3bA",
+            }
+        ),
     )
-    country = forms.CharField(
-        label="País (opcional)",
+    category = forms.CharField(
+        label="Categoría (opcional)",
         required=False,
-        widget=forms.TextInput(attrs={"placeholder": "Ej. España", "class": "url-input"}),
-        help_text="Si lo dejas vacío, lo deducimos de la dirección.",
+        widget=forms.TextInput(
+            attrs={"class": "neon-input", "placeholder": "Ej. Bar de tapas"}
+        ),
     )
-    zone = forms.CharField(
-        label="Zona (opcional)",
-        required=False,
-        widget=forms.TextInput(attrs={"placeholder": "Ej. Barcelona", "class": "url-input"}),
-        help_text="Ciudad, distrito o zona comercial para agrupar el cliente.",
+
+
+class ClientCategoryForm(forms.Form):
+    category = forms.CharField(
+        label="Categoría",
+        widget=forms.TextInput(attrs={"class": "neon-input", "placeholder": "Bar de tapas"}),
     )

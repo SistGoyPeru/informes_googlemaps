@@ -3,14 +3,13 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
-    path("", views.home, name="home"),
-    path("nuevo/", views.new_client, name="new_client"),
-    path("cliente/<int:pk>/", views.client_report, name="client_report"),
-    path("cliente/<int:pk>/actualizar/", views.update_client, name="update_client"),
-    path("cliente/<int:pk>/agente/", views.agent_answer, name="agent_answer"),
-    path("cliente/<int:pk>/exportar/csv/", views.export_csv, name="export_csv"),
-    path("cliente/<int:pk>/exportar/ficha/txt/", views.export_brief_txt, name="export_brief_txt"),
-    path("cliente/<int:pk>/exportar/ficha/", views.export_brief, name="export_brief"),
-    path("cliente/<int:pk>/exportar/pdf/paquete/", views.export_pdf_package, name="export_pdf_package"),
-    path("cliente/<int:pk>/exportar/pdf/", views.export_pdf, name="export_pdf"),
+    path("", views.search, name="search"),
+    path("cliente/<int:pk>/", views.dashboard, name="dashboard"),
+    path("cliente/<int:pk>/informe/", views.report_router, name="report_router"),
+    path("cliente/<int:pk>/informe/<str:kind>/", views.report_pdf, name="report_pdf"),
+    path("cliente/<int:pk>/correo/", views.client_email_txt, name="client_email_txt"),
+    path("cliente/<int:pk>/actualizar/", views.refresh, name="refresh"),
+    path("clientes/actualizar/", views.refresh_all, name="refresh_all"),
+    path("cliente/<int:pk>/eliminar/", views.delete_client, name="delete_client"),
+    path("cliente/<int:pk>/categoria/", views.set_category, name="set_category"),
 ]

@@ -1,281 +1,234 @@
-import csv
-import json
-import re
-import unicodedata
-from datetime import datetime
-from pathlib import Path
-from urllib.error import URLError
-from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
-from urllib.request import Request, urlopen
+import os
+import subprocess
+import time
+from contextlib import contextmanager
 
+from django.db.models import Q
 from django.utils import timezone
-from django.utils.text import slugify
 
-from scraper import maps_scraper
-
-from .analytics import parse_date
+from . import maps, website
 from .models import Client, Review
 
-BASE_DIR = Path(__file__).resolve().parents[1]
-DATA_DIR = BASE_DIR / "data"
-
-COUNTRY_ALIASES = {
-    "España": ("españa", "espana", "spain"),
-    "Perú": ("perú", "peru"),
-    "México": ("méxico", "mexico"),
-    "Colombia": ("colombia",),
-    "Argentina": ("argentina",),
-    "Chile": ("chile",),
-    "Ecuador": ("ecuador",),
-    "Bolivia": ("bolivia",),
-    "Uruguay": ("uruguay",),
-    "Paraguay": ("paraguay",),
-    "Venezuela": ("venezuela",),
-    "Costa Rica": ("costa rica",),
-    "Guatemala": ("guatemala",),
-    "Panamá": ("panamá", "panama"),
-    "República Dominicana": ("republica dominicana", "república dominicana"),
-    "Portugal": ("portugal",),
-    "Estados Unidos": ("estados unidos", "united states", "eeuu"),
-}
-
-COUNTRY_TLDS = {
-    "es": "España", "pe": "Perú", "mx": "México", "co": "Colombia",
-    "ar": "Argentina", "cl": "Chile", "ec": "Ecuador", "bo": "Bolivia",
-    "uy": "Uruguay", "py": "Paraguay", "ve": "Venezuela", "cr": "Costa Rica",
-    "gt": "Guatemala", "pa": "Panamá", "do": "República Dominicana",
-    "pt": "Portugal", "us": "Estados Unidos",
-}
-
-ZONE_CANONICAL = {
-    "ancon": "Ancón",
-    "bocanegra": "Bocanegra",
-    "barcelona": "Barcelona",
-    "callao": "Callao",
-    "chorrillos": "Chorrillos",
-    "comas": "Comas",
-    "lima": "Lima",
-    "miraflores": "Miraflores",
-    "san isidro": "San Isidro",
-    "surco": "Surco",
-}
-
-ZONE_COUNTRY = {
-    "ancon": "Perú",
-    "bocanegra": "Perú",
-    "callao": "Perú",
-    "chorrillos": "Perú",
-    "comas": "Perú",
-    "lima": "Perú",
-    "miraflores": "Perú",
-    "san isidro": "Perú",
-    "surco": "Perú",
-    "barcelona": "España",
-    "bilbao": "España",
-    "madrid": "España",
-    "malaga": "España",
-    "sevilla": "España",
-    "valencia": "España",
-}
+LOCK_PATH = maps.PROFILE_DIR.parent / "scrape.lock"
 
 
-def _fold(value):
-    normalized = unicodedata.normalize("NFKD", value or "").lower()
-    return "".join(char for char in normalized if not unicodedata.combining(char)).strip()
-
-
-def normalize_country(value):
-    text = (value or "").strip()
-    folded = _fold(text)
-    if not folded or folded in ("sin pais", "sin pais."):
-        return "Sin país"
-    for name, aliases in COUNTRY_ALIASES.items():
-        if folded == _fold(name) or any(folded == _fold(alias) for alias in aliases):
-            return name
-    return text
-
-
-def normalize_zone(value):
-    text = (value or "").strip()
-    if not text:
-        return "Sin zona"
-    text = re.sub(r"\s+(mz|lt|urb)\b.*$", "", text, flags=re.IGNORECASE)
-    text = re.sub(r"^\s*(av|avenida|calle|cra|carrera)\.?\s+", "", text, flags=re.IGNORECASE)
-    text = re.sub(r"\s+\d{4,6}$", "", text).strip(" .,-")
-    if not text:
-        return "Sin zona"
-    folded = _fold(text)
-    if folded in ZONE_CANONICAL:
-        return ZONE_CANONICAL[folded]
-    return text.title() if text.islower() or text.isupper() else text
-
-
-def normalize_location(country, zone):
-    normalized_zone = normalize_zone(zone)
-    normalized_country = normalize_country(country)
-    if normalized_country == "Sin país":
-        normalized_country = ZONE_COUNTRY.get(_fold(normalized_zone), normalized_country)
-    return normalized_country, normalized_zone
-
-
-def _clean_zone_part(part):
-    return re.sub(r"^\d{4,6}[-\s]+", "", part.strip()).strip(" .-")
-
-
-def infer_location(address="", source_url=""):
-    text = (address or "").lower()
-    netloc = urlparse(source_url or "").netloc.lower().split(":")[0]
-    country = "Sin país"
-    for name, aliases in COUNTRY_ALIASES.items():
-        if any(alias in text for alias in aliases):
-            country = name
-            break
-    if country == "Sin país":
-        for tld, name in COUNTRY_TLDS.items():
-            if netloc.endswith(f".{tld}"):
-                country = name
-                break
-
-    parts = [_clean_zone_part(part) for part in (address or "").split(",")]
-    parts = [part for part in parts if part]
-    country_aliases = tuple(alias for aliases in COUNTRY_ALIASES.values() for alias in aliases)
-    parts = [part for part in parts if not any(alias in part.lower() for alias in country_aliases)]
-    return normalize_location(country, parts[-1] if parts else "Sin zona")
-
-
-def _is_google_short(url):
-    host = urlparse(url or "").netloc.lower()
-    return host == "goo.gl" or host.endswith(".goo.gl")
-
-
-def resolve_maps_url(url):
-    if not _is_google_short(url):
-        return url
-    request = Request(url, headers={"User-Agent": "Mozilla/5.0"})
+def _pid_alive(pid):
     try:
-        with urlopen(request, timeout=20) as response:
-            return response.geturl() or url
-    except (URLError, OSError):
-        return url
+        if os.name == "nt":
+            result = subprocess.run(
+                ["tasklist", "/FI", f"PID eq {pid}"],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            return str(pid) in result.stdout
+        os.kill(pid, 0)
+        return True
+    except (OSError, ValueError):
+        return False
 
 
-def normalize_url(value):
-    url = (value or "").strip()
-    if not url:
-        raise ValueError("Pega una URL de Google Maps.")
-    if not url.startswith(("http://", "https://")):
-        url = "https://" + url
-    parsed = urlparse(url)
-    host = parsed.netloc.lower()
-    path = parsed.path.lower()
-    maps_place = "google." in host and "maps" in path
-    maps_short = _is_google_short(url)
-    if not maps_place and not maps_short:
-        raise ValueError("La URL debe ser de Google Maps.")
-    query = dict(parse_qsl(parsed.query, keep_blank_values=True))
-    query.setdefault("hl", "es")
-    return urlunparse(parsed._replace(query=urlencode(query)))
+@contextmanager
+def scrape_lock():
+    if LOCK_PATH.exists():
+        content = LOCK_PATH.read_text().strip()
+        pid = int(content.split(":", 1)[-1]) if content else 0
+        if pid and _pid_alive(pid):
+            raise RuntimeError("Ya hay una actualización en curso. Espera a que termine y vuelve a intentarlo.")
+        LOCK_PATH.unlink(missing_ok=True)
+    LOCK_PATH.parent.mkdir(parents=True, exist_ok=True)
+    LOCK_PATH.write_text(f"{time.time()}:{os.getpid()}")
+    try:
+        yield
+    finally:
+        LOCK_PATH.unlink(missing_ok=True)
 
 
-def scrape_client(url):
-    url = normalize_url(resolve_maps_url(url))
-    place = maps_scraper.scrape_basic(url, headless=True)
-    reviews = maps_scraper.scrape_reviews(url, headless=False, wait_seconds=180)
-    return url, place, reviews
+def profile_dir():
+    return str(maps.PROFILE_DIR) if maps.PROFILE_DIR.exists() else None
 
 
-def save_snapshot(client, place, reviews):
-    folder = DATA_DIR / "clients" / slugify(client.place_id or client.name)
-    folder.mkdir(parents=True, exist_ok=True)
-    (folder / "place.json").write_text(json.dumps(place, ensure_ascii=False, indent=2), encoding="utf-8")
-    fields = maps_scraper.REVIEW_FIELDS
-    with (folder / "reviews.csv").open("w", newline="", encoding="utf-8-sig") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields)
-        writer.writeheader()
-        writer.writerows(reviews)
-    summary = {
-        "name": client.name,
-        "place_id": client.place_id,
-        "rating": client.rating,
-        "review_total": client.review_total,
-        "reviews_exported": len(reviews),
-        "rating_counts": client.rating_counts,
-        "photo_total": client.photo_total,
-        "owner_photos": client.owner_photos,
-        "customer_photos": client.customer_photos,
-        "address": client.address,
-        "country": client.country,
-        "zone": client.zone,
-        "phone": client.phone,
-        "hours": client.hours,
-        "source_url": client.source_url,
-    }
-    payload = {
-        "generated_at": datetime.now().isoformat(timespec="seconds"),
-        "source_url": client.source_url,
-        "summary": summary,
-        "place": place,
-        "reviews": reviews,
-    }
-    (folder / "dashboard.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    (DATA_DIR / "place.json").write_text(json.dumps(place, ensure_ascii=False, indent=2), encoding="utf-8")
-    (DATA_DIR / "reviews.csv").write_text((folder / "reviews.csv").read_text(encoding="utf-8-sig"), encoding="utf-8-sig")
-    (DATA_DIR / "dashboard.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    with (DATA_DIR / "resumen.csv").open("w", newline="", encoding="utf-8-sig") as handle:
-        writer = csv.writer(handle)
-        writer.writerow(["campo", "valor"])
-        for key, value in summary.items():
-            writer.writerow([key, json.dumps(value, ensure_ascii=False) if isinstance(value, dict) else value])
-    return folder
+CATEGORY_HINTS = (
+    ("cevicher", "Cevichería"),
+    ("hamburgues", "Hamburguesería"),
+    ("burger", "Hamburguesería"),
+    ("pizzer", "Pizzería"),
+    ("restaurante", "Restaurante"),
+    ("cafeter", "Cafetería"),
+    ("dentist", "Clínica dental"),
+    ("clínica", "Clínica"),
+    ("clinica", "Clínica"),
+    ("farmacia", "Farmacia"),
+    ("peluquer", "Peluquería"),
+    ("gimnasio", "Gimnasio"),
+    ("bar", "Bar"),
+    ("hotel", "Hotel"),
+    ("tienda", "Tienda"),
+    ("abogad", "Despacho de abogados"),
+)
 
 
-def sync_client(url, country="", zone=""):
-    url, place, reviews = scrape_client(url)
-    place_id = place.get("place_id") or maps_scraper.fallback_key(url)
-    defaults = {
-        "name": place.get("name") or "Cliente Google Maps",
-        "source_url": url,
-        "category": place.get("category", ""),
-        "rating": place.get("rating"),
-        "review_total": int(place.get("review_total") or len(reviews)),
-        "photo_total": int(place.get("photo_total") or 0),
-        "owner_photos": int(place.get("owner_photos") or 0),
-        "customer_photos": int(place.get("customer_photos") or 0),
-        "address": place.get("address", ""),
-        "country": country or "",
-        "zone": zone or "",
-        "phone": place.get("phone", ""),
-        "hours": place.get("hours", ""),
-        "rating_counts": place.get("rating_counts") or {},
-        "photos": place.get("photos") or [],
-        "login_required": bool(place.get("login_required")),
-        "last_scraped": timezone.now(),
-    }
-    existing = Client.objects.filter(place_id=place_id).first()
-    inferred_country, inferred_zone = infer_location(defaults["address"], url)
-    raw_country = country or (existing.country if existing and existing.country else inferred_country)
-    raw_zone = zone or (existing.zone if existing and existing.zone else inferred_zone)
-    defaults["country"], defaults["zone"] = normalize_location(raw_country, raw_zone)
-    client, _ = Client.objects.update_or_create(place_id=place_id, defaults=defaults)
-    for row in reviews:
-        review_id = row.get("review_id") or maps_scraper.fallback_key(
-            f"{row.get('author', '')}{row.get('date', '')}{row.get('text', '')}"
+def infer_category(name):
+    """Deduce una categoría del nombre cuando Google Maps no la devuelve."""
+    text = (name or "").casefold()
+    for hint, category in CATEGORY_HINTS:
+        if hint in text:
+            return category
+    return ""
+
+
+def validate_place(place, allow_empty_reviews=False):
+    name = (place.get("name") or "").strip().lower()
+    if name in {"google maps", "negocio sin nombre", ""}:
+        raise ValueError("Google devolvió una página genérica; se conservan los datos guardados.")
+    if (
+        not place.get("place_id")
+        or (not allow_empty_reviews and not place.get("reviews"))
+        or place.get("rating") is None
+    ):
+        raise ValueError("Google no devolvió datos válidos del negocio; se conservan los datos guardados.")
+
+
+def ingest(url, headless=True, user_data_dir=None, client=None, full=False):
+    with scrape_lock():
+        return _ingest(
+            url,
+            headless=headless,
+            user_data_dir=user_data_dir,
+            client=client,
+            full=full,
         )
-        Review.objects.update_or_create(
+
+
+def _ingest(url, headless=True, user_data_dir=None, client=None, full=False):
+    normalized = maps.normalize_url(url)
+    existing = client or Client.objects.filter(
+        Q(source_url=normalized) | Q(resolved_url=normalized)
+    ).first()
+    known_ids = set(existing.reviews.values_list("review_id", flat=True)) if existing else None
+    first_search = existing is None
+    place = maps.scrape_place(
+        maps.resolve_short_url(normalized),
+        headless=headless,
+        user_data_dir=user_data_dir,
+        known_review_ids=known_ids,
+        fallback_total=existing.review_total if existing else 0,
+        stop_at_known=not full,
+        full=full,
+    )
+    validate_place(place, allow_empty_reviews=known_ids is not None)
+    if not (place.get("category") or "").strip():
+        place["category"] = infer_category(
+            place.get("name") or (existing.name if existing else "")
+        )
+    photo_updates = place.pop("photo_updates", {})
+    snapshot = dict(place)
+    post_date = snapshot.get("last_post_date")
+    if hasattr(post_date, "isoformat"):
+        snapshot["last_post_date"] = post_date.isoformat()
+    merged = {}
+    for row in (existing.raw_data.get("reviews") if existing else None) or []:
+        merged[row.get("review_id") or hashlib_key(row)] = row
+    fresh_rows = []
+    for row in place["reviews"]:
+        review_id = row.get("review_id") or hashlib_key(row)
+        merged[review_id] = {
+            **row,
+            "date": row["date"].isoformat() if row.get("date") else None,
+        }
+        fresh_rows.append((review_id, row))
+    snapshot["reviews"] = list(merged.values())
+    client, _ = Client.objects.update_or_create(
+        place_id=place["place_id"],
+        defaults={
+            "source_url": place["source_url"],
+            "resolved_url": place["resolved_url"],
+            "name": place["name"],
+            "address": place["address"],
+            "country": place.get("country", ""),
+            "category": place["category"] or (existing.category if existing else ""),
+            "categories": place.get("categories")
+            or (existing.categories if existing else None)
+            or ([place["category"]] if place["category"] else []),
+            "description": place.get("description")
+            or (existing.description if existing else ""),
+            "attributes": place.get("attributes")
+            or (existing.attributes if existing else []),
+            "last_post_date": place.get("last_post_date")
+            or (existing.last_post_date if existing else None),
+            "website_url": (existing.website_url if existing else "")
+            or place.get("website_url", ""),
+            "zone": place["zone"],
+            "hours": place["hours"],
+            "phone": place["phone"],
+            "rating": place["rating"],
+            "review_total": place["review_total"],
+            "rating_counts": place.get("rating_counts")
+            or (existing.rating_counts if existing else {}),
+            "photo_total": place.get("photo_total") or (existing.photo_total if existing else 0),
+            "main_photo_url": place.get("main_photo_url") or (existing.main_photo_url if existing else ""),
+            "reviews_available": bool(place["reviews"]) or bool(merged),
+            "limited_view": bool(place.get("limited")),
+            "raw_data": snapshot,
+        },
+    )
+    new_reviews = [
+        Review(
             client=client,
             review_id=review_id,
-            defaults={
-                "author": row.get("author", ""),
-                "rating": row.get("rating"),
-                "date": parse_date(row.get("date")),
-                "text": row.get("text", ""),
-                "owner_response": row.get("owner_response", ""),
-            },
+            author=row.get("author", ""),
+            rating=row.get("rating"),
+            date=row.get("date"),
+            date_text=row.get("date_text", ""),
+            text=row.get("text", ""),
+            owner_response=row.get("owner_response", ""),
+            helpful_count=row.get("helpful_count", 0) or 0,
+            photo_count=row.get("photo_count", 0) or 0,
+            review_url=row.get("review_url", ""),
+            scraped_at=timezone.now(),
         )
-    save_snapshot(client, place, reviews)
+        for review_id, row in fresh_rows
+        if known_ids is None or review_id not in known_ids
+    ]
+    if new_reviews:
+        Review.objects.bulk_create(new_reviews, ignore_conflicts=True)
+    if photo_updates:
+        saved = {
+            review.review_id: review
+            for review in Review.objects.filter(client=client, review_id__in=photo_updates)
+        }
+        for review_id, review in saved.items():
+            review.photo_count = photo_updates.get(review_id, 0) or 0
+        Review.objects.bulk_update(saved.values(), ["photo_count"])
+    if first_search or full:
+        refresh_external_signals(client, user_data_dir=user_data_dir)
+    client.new_reviews_added = len(new_reviews)
     return client
 
 
-def refresh_client(client):
-    return sync_client(client.source_url)
+def refresh_external_signals(client, user_data_dir=None):
+    updates = {}
+    if client.website_url:
+        updates["website_check"] = website.inspect_website(
+            client.website_url, client.name, client.address, client.phone
+        )
+    if client.competitor_url:
+        try:
+            category = maps.scrape_competitor_category(
+                client.competitor_url, user_data_dir=user_data_dir
+            )
+            if category:
+                updates["competitor_category"] = category
+        except Exception:
+            pass
+    if updates:
+        for field, value in updates.items():
+            setattr(client, field, value)
+        client.save(update_fields=list(updates))
+
+
+def hashlib_key(row):
+    from hashlib import sha1
+
+    raw = f"{row.get('author', '')}|{row.get('date', '')}|{row.get('text', '')}"
+    return "r-" + sha1(raw.encode("utf-8")).hexdigest()[:24]

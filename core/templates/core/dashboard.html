@@ -1,124 +1,319 @@
 {% extends "core/base.html" %}
-{% load static %}
-{% block title %}Panel principal · Ranking de clientes{% endblock %}
+{% block title %}{{ client.name }} · SistGoy Seo Maps{% endblock %}
 {% block content %}
-<section class="hero">
-  <div class="hero-inner">
-    <div class="brand-line">
-      <img src="{% static 'assets/logo.jpg' %}" alt="Logo">
-      <div>
-        <div class="eyebrow">Panel principal de cartera</div>
-        <h1>Ranking de clientes y reputación</h1>
-        <p>{{ total_clients }} clientes conectados · {{ country_count }} países · {{ zone_count }} zonas · Datos actualizados de Google Maps</p>
-      </div>
+<section class="profile">
+  <a class="profile-back" href="{% url 'search' %}">← VOLVER AL BUSCADOR</a>
+
+  <header class="profile-head">
+    <span class="profile-kicker">FICHA DEL CLIENTE · #{{ client.pk|stringformat:"03d" }}</span>
+    <h1>{{ client.name }}</h1>
+    <p class="profile-sub">
+      <b>{{ client.rating|default_if_none:"—" }}</b> ★
+      <span>{{ client.review_total }} reseñas</span>
+      <span>{{ client.category|default:"SIN CATEGORÍA" }}</span>
+    </p>
+  </header>
+
+  <figure class="profile-photo{% if not client.main_photo_url %} photo-fallback{% endif %}" data-initial="{{ client.name|slice:':1' }}">
+    {% if client.main_photo_url %}<img src="{{ client.main_photo_url }}" alt="Foto principal de {{ client.name }}" loading="lazy" onerror="this.closest('.profile-photo').classList.add('photo-fallback');this.remove();">{% endif %}
+    <figcaption><span>FOTO PRINCIPAL</span><span>GOOGLE MAPS</span></figcaption>
+  </figure>
+
+  <div class="profile-grid">
+    <div class="profile-item">
+      <span class="profile-label">DIRECCIÓN</span>
+      <span class="profile-value">{{ client.address|default:"—" }}</span>
     </div>
-    <div class="score-box">
-      <div class="score-ring" style="--score:{{ portfolio_score.score|floatformat:0 }};--color:{{ portfolio_score.color }}"><span>{{ portfolio_score.score|floatformat:0 }}</span></div>
-      <div><strong>{{ portfolio_score.label }}</strong><small>Índice global de la cartera</small></div>
+    <div class="profile-item">
+      <span class="profile-label">CATEGORÍA</span>
+      {% if client.category or client.categories %}
+      <span class="profile-value">{% if client.category %}{{ client.category }}{% else %}{{ client.categories.0 }}{% endif %}</span>
+      {% else %}
+      <span class="profile-value profile-missing">SIN CATEGORÍA · indícala abajo</span>
+      {% endif %}
+    </div>
+    <div class="profile-item">
+      <span class="profile-label">HORARIO</span>
+      <span class="profile-value profile-multiline">{{ client.hours|default:"—"|linebreaksbr }}</span>
+    </div>
+    <div class="profile-item">
+      <span class="profile-label">TELÉFONO</span>
+      <span class="profile-value">{{ client.phone|default:"—" }}</span>
+    </div>
+    <div class="profile-item profile-wide">
+      <span class="profile-label">SITIO WEB</span>
+      {% if client.website_url %}<a class="profile-link" href="{{ client.website_url }}" target="_blank" rel="noopener">{{ client.website_url }}</a>{% else %}<span class="profile-value">—</span>{% endif %}
+    </div>
+    <div class="profile-item profile-wide">
+      <span class="profile-label">DESCRIPCIÓN</span>
+      <span class="profile-value profile-multiline">{{ client.description|default:"—" }}</span>
+    </div>
+    <div class="profile-item profile-wide">
+      <span class="profile-label">ATRIBUTOS</span>
+      <span class="profile-value">{{ client.attributes|join:" · "|default:"—" }}</span>
     </div>
   </div>
-  <div class="actions">
-    <a class="btn light" href="{{ new_client_url }}">+ Nuevo cliente</a>
-    <a class="btn ghost" href="https://wa.me/34624592398" target="_blank">Compartir resultados</a>
+
+  <form method="post" action="{% url 'set_category' client.pk %}" class="category-form">
+    {% csrf_token %}
+    <label for="id_category">CATEGORÍA DEL CLIENTE</label>
+    {{ category_form.category }}
+    <button type="submit">GUARDAR CATEGORÍA</button>
+    <small>Si Google Maps no la devuelve, puedes indicarla aquí.</small>
+  </form>
+
+  <form method="get" action="{% url 'report_router' client.pk %}" class="report-filter">
+    <label for="id_reporte">ELEGIR INFORME PDF</label>
+    <select id="id_reporte" name="reporte">
+      <option value="general">GENERAL · histórico completo</option>
+      <option value="anual">ANUAL · año completo</option>
+      <option value="mensual">MENSUAL · un mes</option>
+    </select>
+    <label for="id_anio">AÑO</label>
+    <select id="id_anio" name="anio">
+      {% for year in report_years %}
+      <option value="{{ year }}" {% if year == selected_year %}selected{% endif %}>{{ year }}</option>
+      {% endfor %}
+    </select>
+    <label for="id_mes">MES</label>
+    <select id="id_mes" name="mes">
+      {% for month in report_months %}
+      <option value="{{ month.value }}" {% if month.selected %}selected{% endif %}>{{ month.label }}</option>
+      {% endfor %}
+    </select>
+    <button type="submit">ABRIR / DESCARGAR PDF</button>
+    <small>Si eliges el año actual, solo aparecen los meses ya terminados.</small>
+  </form>
+
+  <div class="report-filter">
+    <label>CORREO PARA CAPTAR · TXT</label>
+    <a href="{% url 'client_email_txt' client.pk %}">DESCARGAR CORREO DEL CLIENTE</a>
+    <small>Texto listo para pegar con los datos de esta ficha. Firma únicamente SistGoy Seo Maps.</small>
   </div>
-</section>
 
-<section class="grid cards">
-  <div class="kpi"><small>Clientes</small><strong>{{ total_clients }}</strong><span>Fichas conectadas</span></div>
-  <div class="kpi"><small>Países</small><strong>{{ country_count }}</strong><span>Mercados activos</span></div>
-  <div class="kpi"><small>Zonas</small><strong>{{ zone_count }}</strong><span>Ciudades o distritos</span></div>
-  <div class="kpi"><small>Rating global</small><strong>{{ portfolio_kpis.average|floatformat:2 }}★</strong><span>Sobre 5 estrellas</span></div>
-  <div class="kpi good"><small>Satisfacción</small><strong>{{ portfolio_kpis.satisfaction|floatformat:1 }}%</strong><span>Rating convertido</span></div>
-  <div class="kpi good"><small>Excelencia 5★</small><strong>{{ portfolio_kpis.five_rate|floatformat:1 }}%</strong><span>{{ portfolio_kpis.five }} reseñas</span></div>
-  <div class="kpi"><small>Reseñas válidas</small><strong>{{ portfolio_kpis.total }}</strong><span>Reseñas guardadas</span></div>
-  <div class="kpi bad"><small>Incidencias</small><strong>{{ portfolio_kpis.negative }}</strong><span>{{ portfolio_kpis.negative_rate|floatformat:1 }}% del total</span></div>
-  <div class="kpi warn"><small>Respondidas</small><strong>{{ portfolio_kpis.response_rate|floatformat:1 }}%</strong><span>{{ portfolio_kpis.responses }} contestadas</span></div>
-  <div class="kpi bad"><small>Respuesta a 1-2★</small><strong>{{ portfolio_kpis.negative_response_rate|floatformat:1 }}%</strong><span>Oportunidad de venta</span></div>
-</section>
-
-<section class="panel">
-  <div class="section-head"><h2>1. Clientes por país y zona</h2><span>{{ country_count }} países · {{ zone_count }} zonas</span></div>
-  {% for country in locations %}
-    <div style="margin-top:16px">
-      <div class="section-head">
-        <strong style="font-size:16px">{{ country.name }}</strong>
-        <span>{{ country.summary.clients }} clientes · {{ country.summary.reviews }} reseñas · {{ country.summary.average|floatformat:2 }}★</span>
-      </div>
-      {% for zone in country.zones %}
-        <div style="margin:10px 0 16px">
-          <div class="section-head">
-            <strong>{{ zone.name }}</strong>
-            <span>{{ zone.summary.clients }} clientes · {{ zone.summary.average|floatformat:2 }}★</span>
-          </div>
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th>#</th><th>Cliente</th><th>Rating</th><th>Índice</th><th>Confianza</th><th>Reseñas</th><th>Acción</th></tr></thead>
-              <tbody>
-                {% for row in zone.rows %}
-                <tr>
-                  <td><strong>{{ row.rank }}</strong></td>
-                  <td><strong>{{ row.name }}</strong><br><span class="muted">{{ row.category|default:"Google Maps" }}</span></td>
-                  <td><strong>{{ row.average|floatformat:2 }}★</strong></td>
-                  <td><span class="pill" style="background:{{ row.color }}22;color:{{ row.color }}">{{ row.score|floatformat:0 }} · {{ row.label }}</span></td>
-                  <td>{{ row.confidence|floatformat:0 }}%</td>
-                  <td>{{ row.total }}</td>
-                  <td><a class="btn" href="{{ row.url }}">Ver informe</a></td>
-                </tr>
-                {% endfor %}
-              </tbody>
-            </table>
-          </div>
+  <section class="profile-score-breakdown" aria-label="Desglose del score SEO en la ficha principal">
+    <h3 class="profile-kpis-title">DESGLOSE DEL SCORE SEO</h3>
+    <p class="kpi-section-note">Estado actual de la ficha · semáforo por pilar · no depende del año seleccionado</p>
+    <div class="kpi-grid profile-kpis profile-pillars">
+      {% for pillar in pillars %}
+      <article class="kpi kpi-{{ pillar.tone }}">
+        <span class="kpi-glyph">{{ pillar.glyph }}</span>
+        <small>{{ pillar.label }}</small>
+        <strong>{{ pillar.value }}</strong>
+        <div class="pillar-signal pillar-{{ pillar.tone }}">
+          <span class="pillar-lights" aria-hidden="true"><i class="light-red"></i><i class="light-yellow"></i><i class="light-green"></i></span>
+          <b>{{ pillar.state }}</b>
         </div>
+        <div class="kpi-foot">{{ pillar.foot }}</div>
+      </article>
       {% endfor %}
     </div>
-  {% empty %}
-    <p class="muted">Todavía no hay clientes. Pega la URL del primero.</p>
-  {% endfor %}
-</section>
+  </section>
 
-<section class="panel">
-  <div class="section-head"><h2>2. Ranking de clientes</h2><span>Índice ajustado por volumen de reseñas</span></div>
-  {% if ranking_chart %}<div class="chart-card"><img src="data:image/png;base64,{{ ranking_chart }}" alt="Ranking ajustado por volumen"></div>{% endif %}
-  <div class="table-wrap" style="margin-top:14px">
-    <table>
-      <thead><tr><th>#</th><th>Cliente</th><th>Rating</th><th>Índice</th><th>Confianza</th><th>Reseñas</th><th>Satisfacción</th><th>5★</th><th>Incidencias</th><th>Respondidas</th><th>Ritmo/día</th><th>Mejor mes</th><th>Acción</th></tr></thead>
-      <tbody>
-        {% for row in rows %}
-        <tr>
-          <td><strong>{{ row.rank }}</strong></td>
-          <td><strong>{{ row.name }}</strong><br><span class="muted">{{ row.place_id }}</span></td>
-          <td><strong>{{ row.average|floatformat:2 }}★</strong></td>
-          <td><span class="pill" style="background:{{ row.color }}22;color:{{ row.color }}">{{ row.score|floatformat:0 }} · {{ row.label }}</span></td>
-          <td>{{ row.confidence|floatformat:0 }}%</td>
-          <td>{{ row.total }}</td>
-          <td>{{ row.positive_rate|floatformat:1 }}%</td>
-          <td>{{ row.five_rate|floatformat:1 }}%</td>
-          <td>{{ row.negative }} ({{ row.negative_rate|floatformat:1 }}%)</td>
-          <td>{{ row.response_rate|floatformat:1 }}%</td>
-          <td>{{ row.rhythm|floatformat:1 }}</td>
-          <td>{{ row.best_month }}</td>
-          <td><a class="btn" href="{{ row.url }}">Ver informe</a></td>
-        </tr>
-        {% empty %}
-        <tr><td colspan="13">Todavía no hay clientes. Pega la URL del primero.</td></tr>
-        {% endfor %}
-      </tbody>
-    </table>
-  </div>
-</section>
+  <h2 class="profile-kpis-title">INDICADORES CLAVE · LOCAL</h2>
+  <nav class="kpi-tabs" aria-label="Periodo de los indicadores">
+    <a class="kpi-tab{% if kpi_tab != 'year' %} is-active{% endif %}" href="?tab=general">GENERAL</a>
+    <a class="kpi-tab{% if kpi_tab == 'year' %} is-active{% endif %}" href="?tab=year&amp;anio={{ selected_year }}">POR AÑO</a>
+  </nav>
 
-<section class="panel">
-  <div class="section-head"><h2>3. KPIs que recomiendo vigilar</h2><span>Qué significan y por qué importan</span></div>
-  <div class="grid cards">
-    {% for item in guide %}
-      <div class="kpi"><small>{{ item.name }}</small><strong style="font-size:13px;line-height:1.3">{{ item.name }}</strong><span>{{ item.why }}</span></div>
+  {% if kpi_tab == 'year' %}
+  <form method="get" class="kpi-year-form">
+    <input type="hidden" name="tab" value="year">
+    <label for="kpi-year">AÑO</label>
+    <select id="kpi-year" name="anio" onchange="this.form.submit()">
+      {% for year in years %}<option value="{{ year }}"{% if year == selected_year %} selected{% endif %}>{{ year }}</option>{% endfor %}
+    </select>
+    <button type="submit">VER</button>
+  </form>
+  {% endif %}
+
+  <article class="verdict verdict-{{ verdict.tone }}">
+    <div class="verdict-head">
+      <span class="verdict-title">{{ verdict.title }}</span>
+      <strong class="verdict-label">{{ verdict.label }}</strong>
+    </div>
+    <p class="verdict-counts">
+      <span>{{ verdict.reds }} críticos</span>
+      <span>{{ verdict.yellows }} normales</span>
+      <span>{{ verdict.greens }} buenos</span>
+    </p>
+    <p class="verdict-recommendation"><b>RECOMENDACIÓN:</b> {{ verdict.recommendation }}</p>
+  </article>
+
+  <section class="kpi-grid profile-kpis" aria-label="Indicadores clave de SEO local">
+    {% for kpi in active_kpis %}
+    <article class="kpi kpi-{{ kpi.tone }}" tabindex="0">
+      <span class="kpi-glyph">{{ kpi.glyph }}</span>
+      <small>{{ kpi.label }}</small>
+      <strong>{{ kpi.value }}</strong>
+      <div class="kpi-foot">{{ kpi.foot }}</div>
+      <div class="kpi-hover" role="tooltip">
+        <span class="kpi-hover-purpose"><b>PARA QUÉ SIRVE</b>{{ kpi.purpose }}</span>
+        <span class="kpi-hover-title">{{ spark_title }}</span>
+        <div class="kpi-hover-chart">
+          <div class="kpi-hover-bars">
+            {% for point in kpi.spark.points %}
+            <span class="kpi-hover-col" title="{{ point.label }}: {{ point.display }}">
+              <span class="kpi-hover-track"><i style="height:{{ point.height }}%"></i></span>
+              <small>{{ point.label }}</small>
+              <b>{{ point.display }}</b>
+            </span>
+            {% endfor %}
+          </div>
+          <svg class="kpi-hover-line" viewBox="0 0 230 48" preserveAspectRatio="none" aria-hidden="true">
+            {% if kpi.spark.points|length > 1 %}
+            <polyline points="{{ kpi.spark.line }}" fill="none" stroke="currentColor" stroke-width="1.4" vector-effect="non-scaling-stroke"></polyline>
+            {% endif %}
+            {% for point in kpi.spark.points %}
+            <circle cx="{{ point.x }}" cy="{{ point.y }}" r="2.2" vector-effect="non-scaling-stroke"><title>{{ point.label }}: {{ point.display }}</title></circle>
+            {% endfor %}
+          </svg>
+        </div>
+        <span class="kpi-hover-note">{{ kpi.spark.note }}</span>
+      </div>
+    </article>
     {% endfor %}
-  </div>
-</section>
+  </section>
 
-<section class="cta-band">
-  <h2>Convierte el ranking en una conversación de venta</h2>
-  <p>Muestra al cliente dónde está, qué oportunidades tiene y qué acción concreta le vas a entregar este mes.</p>
-  <a class="btn good" href="{{ new_client_url }}">Añadir otro cliente</a>
+  <section class="analysis-panel" aria-label="Gráficos de análisis de la ficha">
+    <div class="panel-head">
+      <h2>PANEL DE ANÁLISIS · ÚLTIMOS 12 MESES</h2>
+      <span>BARRAS + LÍNEA</span>
+    </div>
+    <div class="analysis-grid">
+      {% for chart in analysis_charts %}
+      <article class="analysis-card">
+        <div class="analysis-head"><span>{{ chart.index }}</span><h3>{{ chart.title }}</h3>
+          <span class="chart-help" tabindex="0" aria-label="Para qué sirve este gráfico">?
+            <span class="chart-help-pop" role="tooltip">
+              <b>PARA QUÉ SIRVE</b><span>{{ chart.purpose }}</span>
+              <b>QUÉ HACER</b><span>{{ chart.action }}</span>
+            </span>
+          </span>
+        </div>
+        <p class="analysis-sub">{{ chart.subtitle }}</p>
+        <div class="analysis-chart">
+          <div class="analysis-bars">
+            {% for col in chart.columns %}
+            <span class="analysis-col" title="{{ col.tooltip }}">
+              <span class="analysis-stack">
+                {% for segment in col.segments %}{% if segment.height %}<i class="seg-{{ segment.key }}" style="height:{{ segment.height }}%"></i>{% endif %}{% endfor %}
+              </span>
+              <small>{{ col.label }}</small>
+            </span>
+            {% endfor %}
+          </div>
+          <svg class="analysis-line" viewBox="0 0 230 48" preserveAspectRatio="none" aria-hidden="true">
+            <polyline points="{{ chart.chart.line }}" fill="none" stroke="currentColor" stroke-width="1.4" vector-effect="non-scaling-stroke"></polyline>
+            {% for point in chart.chart.points %}
+            <circle cx="{{ point.x }}" cy="{{ point.y }}" r="2" vector-effect="non-scaling-stroke"><title>{{ point.display }}</title></circle>
+            {% endfor %}
+          </svg>
+        </div>
+        <div class="analysis-legend">
+          {% for item in chart.legend %}<span><i class="legend-{{ item.key }}"></i>{{ item.label }}</span>{% endfor %}
+        </div>
+        <p class="analysis-note">{{ chart.note }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="insight-panel" aria-label="Radar SEO, vocabulario y resumen final">
+    <div class="panel-head">
+      <h2>RADAR SEO · 5 EJES</h2>
+      <span>SCORE {{ seo.score }}/100 · OBJETIVO 80% POR EJE</span>
+    </div>
+    <div class="insight-grid">
+      <article class="radar-card">
+        <svg class="seo-radar" viewBox="0 0 200 200" role="img" aria-label="Radar SEO de 5 ejes">
+          {% for ring in seo_radar.grid %}<polygon class="radar-ring" points="{{ ring }}"></polygon>{% endfor %}
+          <polygon class="radar-target" points="{{ seo_radar.target }}"></polygon>
+          <polygon class="radar-shape" points="{{ seo_radar.points }}"></polygon>
+          {% for axis in seo_radar.axes %}
+          <line class="radar-spoke" x1="100" y1="100" x2="{{ axis.lx }}" y2="{{ axis.ly }}"></line>
+          <circle class="radar-dot" cx="{{ axis.x }}" cy="{{ axis.y }}" r="2.5"><title>{{ axis.label }}: {{ axis.value }}%</title></circle>
+          <text class="radar-label" x="{{ axis.lx }}" y="{{ axis.ly }}">{{ axis.label }}</text>
+          <text class="radar-value" x="{{ axis.lx }}" y="{{ axis.ly }}" dy="8">{{ axis.value }}%</text>
+          {% endfor %}
+        </svg>
+        <p class="radar-explain">Cada eje mide un punto clave de la ficha. La forma verde es el estado actual; el borde gris marca el objetivo del 80%. Si un eje está corto, ahí está la mejora más rentable.</p>
+      </article>
+
+      <article class="word-card">
+        <h3>VOCABULARIO DE RESEÑAS</h3>
+        <p class="word-explain">Lo que los clientes escriben de forma natural. Úsalo en la descripción y en las respuestas para reforzar el SEO local.</p>
+        <div class="word-columns">
+          <div class="word-group word-good">
+            <h4>PALABRAS BUENAS · RESEÑAS 4-5★</h4>
+            <ul>
+              {% for item in word_topics.positive %}
+              <li title="{{ item.word }}: {{ item.count }} apariciones">
+                <span>{{ item.word }}</span>
+                <i><b style="width:{{ item.pct }}%"></b></i>
+                <em>{{ item.count }}</em>
+              </li>
+              {% empty %}<li class="word-empty">Sin texto suficiente</li>{% endfor %}
+            </ul>
+          </div>
+          <div class="word-group word-bad">
+            <h4>PALABRAS MALAS · RESEÑAS 1-2★</h4>
+            <ul>
+              {% for item in word_topics.negative %}
+              <li title="{{ item.word }}: {{ item.count }} apariciones">
+                <span>{{ item.word }}</span>
+                <i><b style="width:{{ item.pct }}%"></b></i>
+                <em>{{ item.count }}</em>
+              </li>
+              {% empty %}<li class="word-empty">Sin texto suficiente</li>{% endfor %}
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="final-summary final-{{ final_summary.tone }}">
+        <div class="final-head">
+          <h3>RESUMEN FINAL · {{ final_summary.label }}</h3>
+          <span>VISTA RÁPIDA PARA DECIDIR</span>
+        </div>
+        <div class="final-grid">
+          <div class="final-block final-good">
+            <h4>LO BUENO</h4>
+            <ul>{% for item in final_summary.good %}<li>{{ item }}</li>{% endfor %}</ul>
+          </div>
+          <div class="final-block final-bad">
+            <h4>LO MALO</h4>
+            <ul>{% for item in final_summary.bad %}<li>{{ item }}</li>{% endfor %}</ul>
+          </div>
+          <div class="final-block final-improve">
+            <h4>CÓMO MEJORAR</h4>
+            <ul>{% for item in final_summary.improve %}<li>{{ item }}</li>{% endfor %}</ul>
+          </div>
+          <div class="final-block final-maintain">
+            <h4>CÓMO SEGUIR BIEN</h4>
+            <ul>{% for item in final_summary.maintain %}<li>{{ item }}</li>{% endfor %}</ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <h3 class="profile-kpis-title">PENDIENTES DE LA FICHA</h3>
+  <p class="kpi-section-note">{{ ficha_pending }} de {{ ficha_checks|length }} pendientes · completarlos eleva el score a 100/100</p>
+  <ul class="ficha-checklist">
+    {% for item in ficha_checks %}
+    <li class="{% if item.ok %}is-ok{% else %}is-pending{% endif %}">
+      <span class="ficha-check-icon">{% if item.ok %}✓{% else %}!{% endif %}</span>
+      <span class="ficha-check-label">{{ item.label }}</span>
+      <span class="ficha-check-value">{{ item.value }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <nav class="profile-actions">
+    <a class="profile-action" href="{{ client.resolved_url|default:client.source_url }}" target="_blank" rel="noopener">VER EN GOOGLE MAPS ↗</a>
+    <form method="post" action="{% url 'refresh' client.pk %}">{% csrf_token %}<button class="profile-action" type="submit">ACTUALIZAR DATOS</button></form>
+    <form method="post" action="{% url 'delete_client' client.pk %}" onsubmit="return confirm('¿Eliminar este cliente y sus reseñas?');">{% csrf_token %}<button class="profile-action profile-danger" type="submit">ELIMINAR</button></form>
+  </nav>
 </section>
 {% endblock %}

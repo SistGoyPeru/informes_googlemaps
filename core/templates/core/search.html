@@ -1,0 +1,129 @@
+{% extends "core/base.html" %}
+{% block title %}SistGoy Seo Maps · Buscar cliente{% endblock %}
+{% block content %}
+<section class="impact-hero">
+  <div class="impact-copy">
+    <div class="impact-eyebrow"><span></span> GOOGLE MAPS INTELLIGENCE</div>
+    <h1>Encuentra cualquier<br><em>negocio en el mapa</em></h1>
+    <p class="impact-lead">Pega la URL del cliente y situamos su ficha: nombre, dirección, categoría, país, zona, horario y reseñas reales.</p>
+
+    <form method="post" class="impact-form">
+      {% csrf_token %}
+      <label class="impact-label" for="id_url">URL DEL CLIENTE</label>
+      <div class="impact-input-row">
+        <span class="impact-search-icon"></span>
+        {{ form.url }}
+        <button class="impact-btn" type="submit"><span>Buscar</span></button>
+      </div>
+      {{ form.url.errors }}
+    </form>
+
+    <div class="impact-tags"><span>DIRECCIÓN</span><span>CATEGORÍA</span><span>HORARIO</span><span>RESEÑAS</span></div>
+  </div>
+
+  <div class="impact-visual" aria-hidden="true">
+    <div class="impact-scene">
+      <div class="impact-board">
+        <div class="iroad r1"></div><div class="iroad r2"></div>
+        <div class="iroad r3"></div><div class="iroad r4"></div>
+        <div class="ibuild b1"></div><div class="ibuild b2"></div>
+        <div class="ibuild b3"></div><div class="ibuild b4"></div>
+        <div class="ipark"></div><div class="iwater"></div>
+        <div class="iroute"></div>
+        <div class="ipin"><span></span><label>CLIENTE</label></div>
+        <div class="ipin pin-two"><span></span><label>ZONA</label></div>
+        <div class="icompass">N</div>
+      </div>
+      <div class="impact-float float-top">CLIENTE</div>
+      <div class="impact-float float-bottom">GOOGLE MAPS</div>
+    </div>
+  </div>
+</section>
+
+<section class="feature-strip">
+  <article class="feature-chip feature-blue static3d"><span class="chip-index">01</span><div><strong>IDENTIFICACIÓN</strong><small>Nombre, teléfono y categoría</small></div></article>
+  <article class="feature-chip feature-green static3d"><span class="chip-index">02</span><div><strong>UBICACIÓN</strong><small>País, zona y dirección exacta</small></div></article>
+  <article class="feature-chip feature-yellow static3d"><span class="chip-index">03</span><div><strong>HORARIO</strong><small>Franja de apertura</small></div></article>
+  <article class="feature-chip feature-red static3d"><span class="chip-index">04</span><div><strong>RESEÑAS</strong><small>Búsqueda por fecha y texto</small></div></article>
+</section>
+
+<section class="google-panel clients-panel static3d">
+  <div class="panel-head">
+    <h2>CLIENTES BUSCADOS · PAÍS / ZONA / CATEGORÍA</h2>
+    <div class="head-actions">
+      <span class="panel-count">{{ clients|length }} REGISTROS GUARDADOS</span>
+      {% if clients %}
+        <form method="post" action="{% url 'refresh_all' %}">{% csrf_token %}<button class="g-outline-btn" type="submit">ACTUALIZAR TODOS</button></form>
+      {% endif %}
+    </div>
+  </div>
+  <form method="get" class="filter-form">
+    <label>MÍNIMO RESEÑAS
+      <select name="min_resenas">
+        <option value="0" {% if min_reviews == 0 %}selected{% endif %}>TODAS</option>
+        <option value="10" {% if min_reviews == 10 %}selected{% endif %}>10+</option>
+        <option value="25" {% if min_reviews == 25 %}selected{% endif %}>25+</option>
+        <option value="50" {% if min_reviews == 50 %}selected{% endif %}>50+</option>
+        <option value="100" {% if min_reviews == 100 %}selected{% endif %}>100+</option>
+      </select>
+    </label>
+    <label>MEJOR VALORACIÓN
+      <select name="min_rating">
+        <option value="0" {% if min_rating == 0 %}selected{% endif %}>TODAS</option>
+        <option value="40" {% if min_rating == 4 %}selected{% endif %}>4.0★+</option>
+        <option value="43" {% if min_rating == 4.3 %}selected{% endif %}>4.3★+</option>
+        <option value="45" {% if min_rating == 4.5 %}selected{% endif %}>4.5★+</option>
+      </select>
+    </label>
+    <label>ORDENAR
+      <select name="orden">
+        <option value="reviews" {% if order == "reviews" %}selected{% endif %}>ESTADO · RESEÑAS Y VALORACIÓN</option>
+        <option value="rating" {% if order == "rating" %}selected{% endif %}>MEJOR VALORACIÓN</option>
+        <option value="grupo" {% if order == "grupo" %}selected{% endif %}>PAÍS / ZONA / CATEGORÍA</option>
+      </select>
+    </label>
+    <button class="g-outline-btn small" type="submit">FILTRAR</button>
+    <a class="filter-reset" href="{% url 'search' %}">LIMPIAR</a>
+  </form>
+  <p class="panel-note">Los clientes se agrupan por PAÍS / ZONA / CATEGORÍA para que las categorías repetidas queden juntas. Dentro de cada grupo: RECOMENDADO primero, luego por reseñas y valoración. CRÍTICO = menos de 3,8★; RECOMENDADO = 4,3★ o más con al menos 10 reseñas.</p>
+  {% if clients %}
+    <div class="client-grid">
+      {% for item in clients %}
+        {% ifchanged item.country %}<div class="group-label">PAÍS · {{ item.country|default:"SIN PAÍS" }}</div>{% endifchanged %}
+        {% ifchanged item.country|add:"/"|add:item.display_zone|add:"/"|add:item.category %}<div class="group-label group-sub group-cat">ZONA / CATEGORÍA · {{ item.display_zone|default:"SIN ZONA" }} · {{ item.category|default:"SIN CATEGORÍA" }}</div>{% endifchanged %}
+        <article class="place-card static3d">
+          <div class="place-card-head">
+            <span class="place-pin"></span>
+            <span class="place-code">#{{ item.pk|stringformat:"03d" }}</span>
+            <span class="place-seo {{ item.seo_state }}" title="Score SEO local">SEO {{ item.seo_score }}</span>
+            <span class="place-stars"><b>{{ item.rating|default_if_none:"—" }}</b> ★</span>
+          </div>
+          <h3>{{ item.name }}</h3>
+          <div class="rank-row">
+            <span class="rank-badge {{ item.rank_key }}">{{ item.rank_status }}</span>
+            {% if item.rank_low_sample %}<span class="rank-badge alert">ALERTA: POCAS RESEÑAS · {{ item.rank_count }}</span>{% endif %}
+            <span class="rank-rating">{{ item.rank_rating }}★ · {{ item.rank_count }} RESEÑAS ANALIZADAS</span>
+          </div>
+          <div class="place-traffic" aria-label="Semáforo del desglose SEO">
+            {% for pillar in item.seo_pillars %}
+            <span class="traffic-lamp {{ pillar.tone }}" title="{{ pillar.label }}: {{ pillar.percent }}% · {{ pillar.state }}">
+              <i aria-hidden="true"></i>
+              <b>{{ pillar.glyph }}</b>
+              <small>{{ pillar.percent }}%</small>
+            </span>
+            {% endfor %}
+          </div>
+          <p class="place-address">{{ item.address|default:"Sin dirección"|truncatechars:64 }}</p>
+          <div class="place-card-foot">
+            <a class="place-link" href="{% url 'dashboard' item.pk %}">VER FICHA →</a>
+            <form method="post" action="{% url 'refresh' item.pk %}">{% csrf_token %}<input type="hidden" name="next" value="{% url 'search' %}"><button class="g-mini-btn" type="submit">ACTUALIZAR</button><button class="g-mini-btn" type="submit" name="full" value="1">TODAS</button></form>
+            <form method="post" action="{% url 'delete_client' item.pk %}" onsubmit="return confirm('¿Eliminar {{ item.name }} y sus reseñas?');">{% csrf_token %}<button class="g-mini-btn danger" type="submit">ELIMINAR</button></form>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state"><div class="empty-pin"></div><h3>SIN CLIENTES REGISTRADOS</h3><p>Pega una URL de Google Maps arriba y el negocio aparecerá aquí con toda su información guardada.</p></div>
+  {% endif %}
+</section>
+{% endblock %}

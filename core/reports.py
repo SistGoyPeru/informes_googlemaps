@@ -1,656 +1,1032 @@
-import base64
-import csv
-import io
-import zipfile
-from datetime import datetime
+import math
+from io import BytesIO
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from django.conf import settings
-from django.utils.text import slugify
 from reportlab.lib import colors
-from reportlab.lib.enums import TA_CENTER
+from reportlab.lib.enums import TA_CENTER, TA_LEFT
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
+from reportlab.graphics.shapes import Circle, Drawing, Line, Polygon, Rect, String, Wedge
 from reportlab.lib.units import mm
 from reportlab.lib.utils import ImageReader
-from reportlab.platypus import Image, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
-
-from . import analytics, charts, briefs, insights
-from .models import Client, Review
-
-BASE_DIR = Path(__file__).resolve().parents[1]
-LOGO = BASE_DIR / "static" / "assets" / "logo.jpg"
-BRAND = "INFORMES GOOGLE MAPS"
-AUTHOR = "Alex Goyzueta"
-WHATSAPP = "+34 624 59 23 98"
-WHATSAPP_URL = "https://wa.me/34624592398"
-EMAIL = "alexgoyzueta2018@gmail.com"
-NAVY = colors.HexColor("#240C48")
-BLUE = colors.HexColor("#395B84")
-LIGHT_BLUE = colors.HexColor("#EEF2F8")
-GRID = colors.HexColor("#D7DEEA")
-GOOD = colors.HexColor("#10B981")
-BAD = colors.HexColor("#EF4444")
-WARN = colors.HexColor("#F59E0B")
+from reportlab.platypus import (
+    BaseDocTemplate,
+    Frame,
+    KeepTogether,
+    PageTemplate,
+    Image,
+    Paragraph,
+    Spacer,
+    Table,
+    TableStyle,
+)
 
 
-def _client_folder(client):
-    folder = Path(settings.MEDIA_ROOT) / "exports" / slugify(client.place_id or client.name)
-    folder.mkdir(parents=True, exist_ok=True)
-    return folder
+BLUE = colors.HexColor("#1a73e8")
+INK = colors.HexColor("#202124")
+MUTED = colors.HexColor("#5f6368")
+GREEN = colors.HexColor("#188038")
+YELLOW = colors.HexColor("#f9ab00")
+RED = colors.HexColor("#d93025")
+LIGHT = colors.HexColor("#f8f9fa")
+LINE = colors.HexColor("#dadce0")
+LOGO_PATH = Path(__file__).resolve().parent / "static" / "assets" / "logo.jpg"
+PAGE_WIDTH = A4[0] - 36 * mm
 
 
-def export_csv(client, kind, frame=None):
-    folder = _client_folder(client)
-    filename = f"{kind}_{datetime.now().strftime('%Y%m%d_%H%M%S')}.csv"
-    path = folder / filename
-    if kind == "resumen":
-        rows = [
-            {"campo": "Local", "valor": client.name},
-            {"campo": "URL", "valor": client.source_url},
-            {"campo": "Place ID", "valor": client.place_id},
-            {"campo": "Rating Google", "valor": client.rating},
-            {"campo": "Reseñas totales", "valor": client.review_total},
-            {"campo": "Fotos totales", "valor": client.photo_total},
-            {"campo": "Fotos del propietario", "valor": client.owner_photos},
-            {"campo": "Fotos de clientes", "valor": client.customer_photos},
-            {"campo": "Dirección", "valor": client.address},
-            {"campo": "Teléfono", "valor": client.phone},
-            {"campo": "Horario", "valor": client.hours},
-            {"campo": "Última actualización", "valor": client.last_scraped},
-        ]
-    elif kind == "resenas":
-        values = client.reviews.values("review_id", "author", "rating", "date", "text", "owner_response")
-        rows = [
-            {
-                "review_id": row["review_id"],
-                "autor": row["author"],
-                "fecha": row["date"].strftime("%Y-%m-%d") if row["date"] else "",
-                "rating": row["rating"],
-                "reseña": row["text"],
-                "respuesta_propietario": row["owner_response"],
-                "url": client.source_url,
-            }
-            for row in values
-        ]
-    else:
-        table_map = {
-            "mensual": analytics.monthly_table(frame),
-            "anual": analytics.yearly_table(frame),
-            "semanal": analytics.weekly_table(frame),
-            "diario": analytics.daily_table(frame),
-        }
-        rows = analytics.records(table_map[kind])
-    with path.open("w", newline="", encoding="utf-8-sig") as handle:
-        fieldnames = list(rows[0].keys()) if rows else ["campo", "valor"]
-        writer = csv.DictWriter(handle, fieldnames=fieldnames)
-        writer.writeheader()
-        writer.writerows(rows)
-    return path
+def _text(value, style):
+    return Paragraph(escape(str(value or "")), style)
+
+
+def _clip(value, size=46):
+    text = str(value or "")
+    return text if len(text) <= size else text[: size - 3] + "..."
+
+
+def _shade(color, factor):
+    return colors.Color(
+        min(1, color.red * factor),
+        min(1, color.green * factor),
+        min(1, color.blue * factor),
+    )
+
+
+def _alpha(color, value):
+    return colors.Color(color.red, color.green, color.blue, alpha=value)
+
+
+def _flat(points):
+    return [coordinate for point in points for coordinate in point]
+
+
+def _canvas_polygon(canvas, points, color):
+    path = canvas.beginPath()
+    path.moveTo(points[0][0], points[0][1])
+    for x, y in points[1:]:
+        path.lineTo(x, y)
+    path.close()
+    canvas.setFillColor(color)
+    canvas.drawPath(path, fill=1, stroke=0)
 
 
 def _styles():
     base = getSampleStyleSheet()
     return {
-        "title": ParagraphStyle("TitleEs", parent=base["Title"], fontSize=22, leading=26, textColor=NAVY, spaceAfter=2),
-        "subtitle": ParagraphStyle("SubEs", parent=base["Normal"], fontSize=10, leading=14, textColor=BLUE, spaceAfter=8),
-        "h2": ParagraphStyle("H2Es", parent=base["Heading2"], fontSize=13, leading=16, textColor=BLUE, spaceBefore=10, spaceAfter=5),
-        "h3": ParagraphStyle("H3Es", parent=base["Heading3"], fontSize=10.5, leading=13, textColor=NAVY, spaceBefore=4, spaceAfter=5),
-        "body": ParagraphStyle("BodyEs", parent=base["BodyText"], fontSize=9, leading=13),
-        "small": ParagraphStyle("SmallEs", parent=base["BodyText"], fontSize=7.4, leading=9.4),
-        "table_header": ParagraphStyle("TableHeaderEs", parent=base["BodyText"], fontName="Helvetica-Bold", fontSize=7.4, leading=9.4, textColor=colors.white),
-        "note": ParagraphStyle("NoteEs", parent=base["BodyText"], fontSize=8, leading=11, textColor=colors.HexColor("#475569"), backColor=colors.HexColor("#F5F8FC"), borderPadding=5, spaceBefore=3),
-        "center": ParagraphStyle("CenterEs", parent=base["BodyText"], alignment=TA_CENTER, fontSize=9, leading=12, textColor=BLUE),
-        "good": ParagraphStyle("GoodEs", parent=base["BodyText"], fontSize=9, leading=13, textColor=colors.HexColor("#065F46")),
-        "bad": ParagraphStyle("BadEs", parent=base["BodyText"], fontSize=9, leading=13, textColor=colors.HexColor("#991B1B")),
-        "white": ParagraphStyle("WhiteEs", parent=base["BodyText"], fontSize=9, leading=12, textColor=colors.white),
+        "eyebrow": ParagraphStyle("eyebrow", parent=base["Normal"], fontName="Helvetica-Bold", fontSize=8, textColor=BLUE, spaceAfter=2),
+        "title": ParagraphStyle("title", parent=base["Normal"], fontName="Helvetica-Bold", fontSize=19, leading=23, textColor=INK, spaceAfter=2),
+        "client": ParagraphStyle("client", parent=base["Normal"], fontName="Helvetica-Bold", fontSize=13, leading=17, textColor=BLUE, spaceAfter=4),
+        "body": ParagraphStyle("body", parent=base["Normal"], fontName="Helvetica", fontSize=9, leading=13, textColor=INK, spaceAfter=4),
+        "small": ParagraphStyle("small", parent=base["Normal"], fontName="Helvetica", fontSize=7.5, leading=10, textColor=MUTED),
+        "h2": ParagraphStyle("h2", parent=base["Normal"], fontName="Helvetica-Bold", fontSize=11, leading=14, textColor=INK, spaceBefore=10, spaceAfter=5),
+        "h3": ParagraphStyle("h3", parent=base["Normal"], fontName="Helvetica-Bold", fontSize=9, leading=12, textColor=BLUE, spaceBefore=5, spaceAfter=3),
+        "note": ParagraphStyle("note", parent=base["Normal"], fontName="Helvetica-Oblique", fontSize=8, leading=11, textColor=MUTED, spaceAfter=4),
+        "cell": ParagraphStyle("cell", parent=base["Normal"], fontName="Helvetica", fontSize=8, leading=11, textColor=INK),
+        "cell_small": ParagraphStyle("cell_small", parent=base["Normal"], fontName="Helvetica", fontSize=7.5, leading=10, textColor=INK),
+        "cell_bold": ParagraphStyle("cell_bold", parent=base["Normal"], fontName="Helvetica-Bold", fontSize=8, leading=11, textColor=INK),
+        "cell_center": ParagraphStyle("cell_center", parent=base["Normal"], fontName="Helvetica", fontSize=8, leading=11, textColor=INK, alignment=TA_CENTER),
+        "cell_badge": ParagraphStyle("cell_badge", parent=base["Normal"], fontName="Helvetica-Bold", fontSize=8, leading=11, textColor=colors.white, alignment=TA_CENTER),
+        "bullet": ParagraphStyle("bullet", parent=base["Normal"], fontName="Helvetica", fontSize=8.5, leading=12, textColor=INK, leftIndent=8, firstLineIndent=-8, spaceAfter=3),
     }
 
 
-def _para(text, style):
-    return Paragraph(escape(str(text)), style)
-
-
-def _decorate(canvas, doc, client, period):
-    width, height = A4
+def _decorate(canvas, doc, payload):
     canvas.saveState()
-    canvas.setFillColor(NAVY)
-    canvas.rect(0, height - 22 * mm, width, 22 * mm, fill=1, stroke=0)
-    if LOGO.exists():
-        canvas.drawImage(str(LOGO), 14 * mm, height - 18 * mm, 14 * mm, 14 * mm, preserveAspectRatio=True)
+    canvas.setFillColor(BLUE)
+    canvas.rect(0, A4[1] - 18 * mm, A4[0], 18 * mm, fill=1, stroke=0)
+    text_x = 18 * mm
+    if LOGO_PATH.exists():
+        canvas.drawImage(
+            ImageReader(str(LOGO_PATH)), 18 * mm, A4[1] - 14 * mm,
+            width=9 * mm, height=9 * mm, mask="auto",
+        )
+        text_x = 30 * mm
     canvas.setFillColor(colors.white)
-    canvas.setFont("Helvetica-Bold", 9.5)
-    canvas.drawString(32 * mm, height - 10 * mm, BRAND)
+    canvas.setFont("Helvetica-Bold", 9)
+    canvas.drawString(text_x, A4[1] - 11 * mm, "SISTGOY SEO MAPS · INTELIGENCIA LOCAL")
+    canvas.setFont("Helvetica", 8)
+    canvas.drawRightString(A4[0] - 18 * mm, A4[1] - 11 * mm, _clip(payload["client"]["name"]).upper())
+    if doc.page == 1:
+        accent = colors.Color(1, 1, 1, 0.14)
+        _canvas_polygon(canvas, [
+            (108 * mm, A4[1] - 17 * mm), (116 * mm, A4[1] - 12 * mm),
+            (124 * mm, A4[1] - 17 * mm), (116 * mm, A4[1] - 22 * mm),
+        ], accent)
+        _canvas_polygon(canvas, [
+            (128 * mm, A4[1] - 17 * mm), (136 * mm, A4[1] - 12 * mm),
+            (144 * mm, A4[1] - 17 * mm), (136 * mm, A4[1] - 22 * mm),
+        ], accent)
+    canvas.setStrokeColor(LINE)
+    canvas.line(18 * mm, 15 * mm, A4[0] - 18 * mm, 15 * mm)
+    canvas.setFillColor(MUTED)
     canvas.setFont("Helvetica", 7.5)
-    canvas.drawString(32 * mm, height - 15 * mm, f"{client.name[:62]} · {period[:62]}")
-    canvas.setStrokeColor(GRID)
-    canvas.line(16 * mm, 15 * mm, width - 16 * mm, 15 * mm)
-    canvas.setFillColor(colors.HexColor("#64748B"))
-    canvas.setFont("Helvetica", 7)
-    canvas.drawString(16 * mm, 10 * mm, f"WhatsApp {WHATSAPP} · {EMAIL}")
-    canvas.drawRightString(width - 16 * mm, 10 * mm, f"Página {doc.page}")
+    brand = payload["brand"]
+    canvas.drawString(18 * mm, 11 * mm, f"{brand['name']} · {brand.get('tagline', '')}")
+    canvas.setFont("Helvetica-Bold", 7.5)
+    canvas.drawString(18 * mm, 7 * mm, f"WhatsApp {brand['whatsapp']} · {brand['email']}")
+    canvas.setFont("Helvetica", 7.5)
+    canvas.drawRightString(A4[0] - 18 * mm, 7 * mm, f"PÁGINA {doc.page}")
     canvas.restoreState()
 
 
-def _table(records, styles, col_widths=None, max_rows=None):
-    if not records:
-        return _para("Sin datos para este periodo.", styles["body"])
-    rows = records[:max_rows] if max_rows else records
-    header = [_para(key, styles["table_header"]) for key in rows[0].keys()]
-    body = [[_para(value, styles["small"]) for value in row.values()] for row in rows]
-    table = Table([header] + body, colWidths=col_widths, repeatRows=1, hAlign="LEFT")
-    style = [
-        ("BACKGROUND", (0, 0), (-1, 0), NAVY),
+def _kpi_3d(kpis):
+    drawing = Drawing(PAGE_WIDTH, 32 * mm)
+    tones = {"good": GREEN, "warn": YELLOW, "bad": RED, "info": BLUE}
+    gap = 4 * mm
+    tile = (PAGE_WIDTH - gap * (len(kpis) - 1)) / len(kpis)
+    depth = 4 * mm
+    face_y = 5 * mm
+    face_h = 20 * mm
+    for index, kpi in enumerate(kpis):
+        x = index * (tile + gap)
+        tone = tones.get(kpi.get("tone"), BLUE)
+        drawing.add(Rect(x, face_y, tile, face_h, fillColor=LIGHT, strokeColor=LINE, strokeWidth=0.4))
+        drawing.add(Polygon(
+            [x + tile, face_y, x + tile + depth, face_y + depth,
+             x + tile + depth, face_y + face_h + depth, x + tile, face_y + face_h],
+            fillColor=_shade(tone, 0.72), strokeColor=None,
+        ))
+        drawing.add(Polygon(
+            [x, face_y + face_h, x + depth, face_y + face_h + depth,
+             x + tile + depth, face_y + face_h + depth, x + tile, face_y + face_h],
+            fillColor=_shade(tone, 1.25), strokeColor=None,
+        ))
+        drawing.add(String(
+            x + tile / 2, face_y + face_h - 6 * mm, _clip(kpi["label"], 24),
+            fontName="Helvetica-Bold", fontSize=6.5, fillColor=MUTED, textAnchor="middle",
+        ))
+        drawing.add(String(
+            x + tile / 2, face_y + 4 * mm, str(kpi["value"]),
+            fontName="Helvetica-Bold", fontSize=15, fillColor=tone, textAnchor="middle",
+        ))
+    return drawing
+
+
+def _iso_chart(rows, color, height=48 * mm):
+    selected = rows[:12]
+    drawing = Drawing(PAGE_WIDTH, height)
+    count = max(1, len(selected))
+    slot = PAGE_WIDTH / count
+    bar_w = min(14 * mm, slot * 0.55)
+    depth = 3 * mm
+    base_y = 12 * mm
+    max_h = height - base_y - 10 * mm
+    peak = max([row.get("value", 0) for row in selected] or [0]) or 1
+    drawing.add(Line(4 * mm, base_y, PAGE_WIDTH - 4 * mm, base_y, strokeColor=LINE, strokeWidth=0.7))
+    for index, row in enumerate(selected):
+        value = row.get("value", 0)
+        bar_h = max(0.8 * mm, max_h * value / peak)
+        x = index * slot + (slot - bar_w) / 2
+        drawing.add(Rect(x, base_y, bar_w, bar_h, fillColor=color, strokeColor=None))
+        drawing.add(Polygon(
+            [x + bar_w, base_y, x + bar_w + depth, base_y + depth,
+             x + bar_w + depth, base_y + bar_h + depth, x + bar_w, base_y + bar_h],
+            fillColor=_shade(color, 0.68), strokeColor=None,
+        ))
+        drawing.add(Polygon(
+            [x, base_y + bar_h, x + depth, base_y + bar_h + depth,
+             x + bar_w + depth, base_y + bar_h + depth, x + bar_w, base_y + bar_h],
+            fillColor=_shade(color, 1.3), strokeColor=None,
+        ))
+        label_size = 6 if count > 8 else 7
+        drawing.add(String(
+            x + bar_w / 2, base_y - 5 * mm, _clip(row["label"], 9),
+            fontName="Helvetica-Bold", fontSize=label_size, fillColor=MUTED, textAnchor="middle",
+        ))
+        drawing.add(String(
+            x + bar_w / 2, base_y + bar_h + depth + 2 * mm, str(value),
+            fontName="Helvetica-Bold", fontSize=label_size, fillColor=INK, textAnchor="middle",
+        ))
+    return drawing
+
+
+def _radar_3d(rows, height=62 * mm):
+    drawing = Drawing(PAGE_WIDTH, height)
+    center_x = PAGE_WIDTH / 2
+    center_y = height / 2 + 2 * mm
+    radius = min(PAGE_WIDTH * 0.27, height * 0.33)
+    count = max(3, len(rows))
+
+    def point(index, ratio):
+        angle = -math.pi / 2 + 2 * math.pi * index / count
+        return (
+            center_x + math.cos(angle) * radius * ratio,
+            center_y + math.sin(angle) * radius * ratio,
+        )
+
+    for level in (0.25, 0.5, 0.75, 1):
+        drawing.add(Polygon(
+            _flat([point(index, level) for index in range(count)]),
+            fillColor=None, strokeColor=LINE, strokeWidth=0.35,
+        ))
+    for index, row in enumerate(rows):
+        end_x, end_y = point(index, 1)
+        drawing.add(Line(center_x, center_y, end_x, end_y, strokeColor=LINE, strokeWidth=0.35))
+        label_x, label_y = point(index, 1.2)
+        anchor = "middle"
+        if label_x > center_x + radius * 0.25:
+            anchor = "start"
+        elif label_x < center_x - radius * 0.25:
+            anchor = "end"
+        drawing.add(String(
+            label_x, label_y, _clip(row["label"], 18),
+            fontName="Helvetica-Bold", fontSize=6.2, fillColor=MUTED, textAnchor=anchor,
+        ))
+
+    for key, color, offset in (
+        ("portfolio", MUTED, (2, 2)),
+        ("current", BLUE, (0, 0)),
+    ):
+        points = [point(index, max(0, min(100, row.get(key, 0))) / 100) for index, row in enumerate(rows)]
+        if offset != (0, 0):
+            drawing.add(Polygon(
+                _flat([(x + offset[0], y + offset[1]) for x, y in points]),
+                fillColor=_alpha(MUTED, 0.18), strokeColor=None,
+            ))
+        drawing.add(Polygon(_flat(points), fillColor=_alpha(color, 0.2), strokeColor=color, strokeWidth=1.2))
+        for x, y in points:
+            drawing.add(Rect(x - 1.2, y - 1.2, 2.4, 2.4, fillColor=color, strokeColor=None))
+
+    drawing.add(String(4 * mm, 4 * mm, "● Cliente", fontName="Helvetica-Bold", fontSize=7, fillColor=BLUE))
+    drawing.add(String(28 * mm, 4 * mm, "● Cartera", fontName="Helvetica-Bold", fontSize=7, fillColor=MUTED))
+    return drawing
+
+
+def _sentiment_3d(rows, height=34 * mm):
+    drawing = Drawing(PAGE_WIDTH, height)
+    tones = {"Positivas": GREEN, "Neutras": YELLOW, "Negativas": RED}
+    count = max(1, len(rows))
+    slot = PAGE_WIDTH / count
+    bar_w = min(24 * mm, slot * 0.55)
+    depth = 3 * mm
+    base_y = 9 * mm
+    max_h = height - base_y - 8 * mm
+    for index, row in enumerate(rows):
+        percent = row.get("percent", 0)
+        bar_h = max(0.8 * mm, max_h * percent / 100)
+        x = index * slot + (slot - bar_w) / 2
+        color = tones.get(row["label"], BLUE)
+        drawing.add(Rect(x, base_y, bar_w, bar_h, fillColor=color, strokeColor=None))
+        drawing.add(Polygon(
+            _flat([(x + bar_w, base_y), (x + bar_w + depth, base_y + depth),
+                   (x + bar_w + depth, base_y + bar_h + depth), (x + bar_w, base_y + bar_h)]),
+            fillColor=_shade(color, 0.68), strokeColor=None,
+        ))
+        drawing.add(Polygon(
+            _flat([(x, base_y + bar_h), (x + depth, base_y + bar_h + depth),
+                   (x + bar_w + depth, base_y + bar_h + depth), (x + bar_w, base_y + bar_h)]),
+            fillColor=_shade(color, 1.3), strokeColor=None,
+        ))
+        drawing.add(String(
+            x + bar_w / 2, base_y + bar_h + depth + 2 * mm, f"{percent}%",
+            fontName="Helvetica-Bold", fontSize=9, fillColor=color, textAnchor="middle",
+        ))
+        drawing.add(String(
+            x + bar_w / 2, base_y - 5 * mm, _clip(row["label"], 12),
+            fontName="Helvetica-Bold", fontSize=7, fillColor=MUTED, textAnchor="middle",
+        ))
+        drawing.add(String(
+            x + bar_w / 2, 3 * mm, f"{row.get('value', 0)} reseñas",
+            fontName="Helvetica", fontSize=6.5, fillColor=MUTED, textAnchor="middle",
+        ))
+    return drawing
+
+
+def _funnel_3d(funnel, height=40 * mm):
+    drawing = Drawing(PAGE_WIDTH, height)
+    rows = [
+        ("Recibidas", funnel.get("received", 0), BLUE),
+        ("Respondidas", funnel.get("answered", 0), GREEN),
+        ("Pendientes", funnel.get("pending", 0), YELLOW),
+        ("Negativas sin responder", funnel.get("negative_pending", 0), RED),
+    ]
+    peak = max([row[1] for row in rows] or [1]) or 1
+    max_width = PAGE_WIDTH - 55 * mm
+    row_h = 6 * mm
+    gap = 3 * mm
+    depth = 2 * mm
+    for index, (label, value, color) in enumerate(rows):
+        y = height - 8 * mm - index * (row_h + gap)
+        bar_w = max(2 * mm, max_width * value / peak)
+        x = 38 * mm
+        drawing.add(Rect(x, y, bar_w, row_h, fillColor=color, strokeColor=None))
+        drawing.add(Polygon(
+            _flat([(x + bar_w, y), (x + bar_w + depth, y + depth),
+                   (x + bar_w + depth, y + row_h + depth), (x + bar_w, y + row_h)]),
+            fillColor=_shade(color, 0.68), strokeColor=None,
+        ))
+        drawing.add(Polygon(
+            _flat([(x, y + row_h), (x + depth, y + row_h + depth),
+                   (x + bar_w + depth, y + row_h + depth), (x + bar_w, y + row_h)]),
+            fillColor=_shade(color, 1.28), strokeColor=None,
+        ))
+        drawing.add(String(2 * mm, y + 2 * mm, _clip(label, 24), fontName="Helvetica-Bold", fontSize=7, fillColor=MUTED))
+        drawing.add(String(x + bar_w + depth + 2 * mm, y + 2 * mm, str(value), fontName="Helvetica-Bold", fontSize=8, fillColor=color))
+    return drawing
+
+
+def _pillar_table(pillars, styles):
+    data = [[
+        _text("Pilar", styles["cell_bold"]),
+        _text("Puntuación", styles["cell_bold"]),
+        _text("Diagnóstico", styles["cell_bold"]),
+    ]]
+    table_style = [
+        ("BACKGROUND", (0, 0), (-1, 0), BLUE),
         ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
-        ("GRID", (0, 0), (-1, -1), 0.4, GRID),
-        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#F5F8FC")]),
-        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("GRID", (0, 0), (-1, -1), 0.4, LINE),
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, LIGHT]),
+        ("LINEBEFORE", (0, 1), (0, -1), 2, BLUE),
+        ("BOX", (0, 0), (-1, -1), 0.7, BLUE),
         ("LEFTPADDING", (0, 0), (-1, -1), 4),
         ("RIGHTPADDING", (0, 0), (-1, -1), 4),
         ("TOPPADDING", (0, 0), (-1, -1), 3),
         ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
     ]
-    table.setStyle(TableStyle(style))
+    for index, pillar in enumerate(pillars, start=1):
+        tone = GREEN if pillar["percent"] >= 80 else YELLOW if pillar["percent"] >= 40 else RED
+        data.append([
+            _text(pillar["label"], styles["cell_bold"]),
+            _text(f"{pillar['score']}/{pillar['max']} · {pillar['percent']}%", styles["cell_center"]),
+            _text(pillar["diagnosis"], styles["cell_small"]),
+        ])
+        table_style.append(("TEXTCOLOR", (1, index), (1, index), tone))
+    table = Table(data, colWidths=[42 * mm, 30 * mm, 102 * mm])
+    table.setStyle(TableStyle(table_style))
     return table
 
 
-def _profile_table(client):
-    rows = [
-        ["Local", client.name],
-        ["Categoría", client.category or "Google Business Profile"],
-        ["Dirección", client.address or "No disponible"],
-        ["Teléfono", client.phone or "No disponible"],
-        ["Google", f"{client.rating or 0:.2f}★ · {client.review_total} reseñas · {client.photo_total} fotos · {client.customer_photos} de clientes"],
-        ["Ficha", client.source_url],
-        ["Actualizado", client.last_scraped.strftime("%d/%m/%Y %H:%M") if client.last_scraped else "Sin fecha"],
-    ]
-    table = Table([[_para(key, get_styles()["small"]), _para(value, get_styles()["small"])] for key, value in rows], colWidths=[30 * mm, 146 * mm])
-    table.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (0, -1), LIGHT_BLUE),
-        ("GRID", (0, 0), (-1, -1), 0.4, GRID),
+def _priority_table(priorities, styles):
+    data = [[
+        _text("Prio", styles["cell_bold"]),
+        _text("Hallazgo", styles["cell_bold"]),
+        _text("Acción recomendada", styles["cell_bold"]),
+        _text("Impacto", styles["cell_bold"]),
+        _text("Plato", styles["cell_bold"]),
+    ]]
+    table_style = [
+        ("BACKGROUND", (0, 0), (-1, 0), BLUE),
+        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+        ("GRID", (0, 0), (-1, -1), 0.4, LINE),
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("LEFTPADDING", (0, 0), (-1, -1), 5),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 5),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, LIGHT]),
+        ("BOX", (0, 0), (-1, -1), 0.7, BLUE),
+        ("LEFTPADDING", (0, 0), (-1, -1), 3),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 3),
+        ("TOPPADDING", (0, 0), (-1, -1), 3),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
+    ]
+    for index, item in enumerate(priorities, start=1):
+        tone = RED if item["priority"] == "P1" else YELLOW
+        data.append([
+            _text(item["priority"], styles["cell_badge"]),
+            _text(item["finding"], styles["cell_small"]),
+            _text(item["action"], styles["cell_small"]),
+            _text(item["impact"], styles["cell_center"]),
+            _text(item["effort"], styles["cell_center"]),
+        ])
+        table_style.extend([
+            ("BACKGROUND", (0, index), (0, index), tone),
+            ("TEXTCOLOR", (3, index), (3, index), RED if item["impact"] == "ALTO" else MUTED),
+        ])
+    table = Table(data, colWidths=[12 * mm, 48 * mm, 84 * mm, 16 * mm, 14 * mm])
+    table.setStyle(TableStyle(table_style))
+    return table
+
+
+def _plan_table(plan, styles):
+    data = [[
+        _text("30 DÍAS", styles["cell_bold"]),
+        _text("60 DÍAS", styles["cell_bold"]),
+        _text("90 DÍAS", styles["cell_bold"]),
+    ]]
+    data.append([
+        _text(plan["30"], styles["cell_small"]),
+        _text(plan["60"], styles["cell_small"]),
+        _text(plan["90"], styles["cell_small"]),
+    ])
+    table = Table(data, colWidths=[PAGE_WIDTH / 3] * 3)
+    table.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, 0), BLUE),
+        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+        ("GRID", (0, 0), (-1, -1), 0.4, LINE),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("BACKGROUND", (0, 1), (-1, 1), LIGHT),
+        ("LINEBEFORE", (0, 0), (0, -1), 2, GREEN),
+        ("BOX", (0, 0), (-1, -1), 0.7, BLUE),
+        ("LEFTPADDING", (0, 0), (-1, -1), 4),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 4),
         ("TOPPADDING", (0, 0), (-1, -1), 4),
         ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
     ]))
     return table
 
 
-def get_styles():
-    return _styles()
-
-
-def _kpi_table(kpis, score):
-    rows = [
-        ["Rating medio", f"{kpis['average']:.2f}★", "Índice reputación", f"{score['score']:.0f} · {score['label']}"],
-        ["Rating ajustado", f"{score.get('weighted_rating', kpis['average']):.2f}★", "Confianza por volumen", f"{score.get('confidence', 0):.0f}%"],
-        ["Satisfacción", f"{kpis['satisfaction']:.1f}%", "Reseñas analizadas", kpis["total"]],
-        ["Excelencia 5★", f"{kpis['five_rate']:.1f}%", "Positivas 4-5★", f"{kpis['positive_rate']:.1f}%"],
-        ["Incidencias 1-2★", kpis["negative"], "Respuesta a 1-2★", f"{kpis['negative_response_rate']:.1f}%"],
-        ["Saldo neto", f"+{kpis['balance']:.1f}", "Respuestas", f"{kpis['response_rate']:.1f}%"],
-    ]
-    styles = _styles()
-    data = [[_para(left, styles["small"]), _para(right, styles["small"]), _para(left2, styles["small"]), _para(right2, styles["small"])] for left, right, left2, right2 in rows]
-    table = Table(data, colWidths=[35 * mm, 40 * mm, 42 * mm, 59 * mm])
+def _insight_box(text, styles, color=BLUE):
+    table = Table([[_text(text, styles["body"])]], colWidths=[PAGE_WIDTH])
     table.setStyle(TableStyle([
-        ("GRID", (0, 0), (-1, -1), 0.5, GRID),
-        ("BACKGROUND", (0, 0), (0, -1), LIGHT_BLUE),
-        ("BACKGROUND", (2, 0), (2, -1), LIGHT_BLUE),
-        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("BACKGROUND", (0, 0), (-1, -1), LIGHT),
+        ("BOX", (0, 0), (-1, -1), 0.5, LINE),
+        ("LINEBEFORE", (0, 0), (0, -1), 3, color),
+        ("LEFTPADDING", (0, 0), (-1, -1), 7),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 7),
         ("TOPPADDING", (0, 0), (-1, -1), 5),
         ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
     ]))
     return table
 
 
-def _status_badge(score, styles):
-    color = colors.HexColor(score.get("color", "#64748B"))
-    table = Table([[
-        _para("ESTADO GENERAL", styles["white"]),
-        _para(f"{score['score']:.0f}/100 · {score['label']}", styles["white"]),
-    ]], colWidths=[45 * mm, 131 * mm])
+def _cover_letter(payload, styles):
+    letter = payload.get("cover_letter")
+    if not letter:
+        return Spacer(1, 0)
+    content = [
+        _text(letter["title"], styles["h3"]),
+        _text(letter["greeting"], styles["body"]),
+    ]
+    for paragraph in letter.get("paragraphs", []):
+        content.append(_text(paragraph, styles["body"]))
+    for service in letter.get("services", []):
+        content.append(Paragraph("&bull; " + escape(service), styles["bullet"]))
+    content.append(_text(letter.get("closing", ""), styles["body"]))
+    brand = payload["brand"]
+    content.append(_text(f"Atentamente, {letter.get('signature', brand['name'])}", styles["cell_bold"]))
+    content.append(_text(f"WhatsApp {brand['whatsapp']} · {brand['email']}", styles["small"]))
+    table = Table([[content]], colWidths=[PAGE_WIDTH])
     table.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (-1, -1), color),
+        ("BACKGROUND", (0, 0), (-1, -1), LIGHT),
+        ("BOX", (0, 0), (-1, -1), 0.7, BLUE),
+        ("LINEBEFORE", (0, 0), (0, -1), 3, GREEN),
         ("LEFTPADDING", (0, 0), (-1, -1), 8),
         ("RIGHTPADDING", (0, 0), (-1, -1), 8),
-        ("TOPPADDING", (0, 0), (-1, -1), 7),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 7),
+        ("TOPPADDING", (0, 0), (-1, -1), 6),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
     ]))
     return table
 
 
-def _benchmark_table(client):
-    peers = Client.objects.exclude(pk=client.pk)
-    if client.category:
-        by_category = peers.filter(category=client.category)
-        if by_category.exists():
-            peers = by_category
-            label = f"Compañeros de {client.category}"
-        else:
-            label = "Cartera guardada"
-    else:
-        label = "Cartera guardada"
-    result = analytics.benchmark(client, peers)
-    if result["label"] != "Sin comparables":
-        result["label"] = label
-    return result
-
-
-def _methodology_table(client, frame, period):
-    styles = _styles()
-    rows = [
-        {"Tema": "Fuente", "Detalle": "Google Maps · ficha pública del local"},
-        {"Tema": "URL analizada", "Detalle": client.source_url},
-        {"Tema": "Periodo", "Detalle": period},
-        {"Tema": "Muestra", "Detalle": f"{len(frame)} reseñas con fecha y valoración válidas"},
-        {"Tema": "Última extracción", "Detalle": client.last_scraped.strftime("%d/%m/%Y %H:%M") if client.last_scraped else "Sin fecha"},
-        {"Tema": "Regla de cierre", "Detalle": f"Mes incompleto excluido · último mes cerrado {analytics.month_label(analytics.last_complete_month())}"},
-        {"Tema": "Temas", "Detalle": "Clasificación por palabras clave sobre el texto literal de las reseñas"},
-        {"Tema": "Benchmark", "Detalle": "Promedio de la cartera guardada en este programa, no de todo Google Maps"},
-        {"Tema": "Limitación", "Detalle": "Reseñas sin fecha válida no entran en series temporales; el texto se resume sin alterar su sentido"},
+def _brand_cta(payload, styles):
+    brand = payload["brand"]
+    logo = Image(str(LOGO_PATH), width=20 * mm, height=20 * mm) if LOGO_PATH.exists() else ""
+    content = [
+        _text(brand["name"], styles["client"]),
+        _text(brand.get("tagline", ""), styles["body"]),
+        _text(f"WhatsApp {brand['whatsapp']} · {brand['email']}", styles["body"]),
+        _text(brand.get("cta", ""), styles["h3"]),
     ]
-    return _table(rows, styles, col_widths=[32 * mm, 144 * mm])
-
-
-def _recommendation_table(actions, styles):
-    rows = [
-        [_para(action.get("priority", ""), styles["small"]),
-         _para(action.get("title", ""), styles["small"]),
-         _para(action.get("detail", ""), styles["small"]),
-         _para(action.get("owner", "Responsable"), styles["small"]),
-         _para(action.get("deadline", "Por definir"), styles["small"]),
-         _para(f"{action.get('impact', 'Media')} / {action.get('effort', 'Medio')}", styles["small"]),
-         _para(action.get("kpi", ""), styles["small"])]
-        for action in actions
-    ]
-    data = [[
-        _para("Prioridad", styles["table_header"]),
-        _para("Acción", styles["table_header"]),
-        _para("Cómo hacerlo", styles["table_header"]),
-        _para("Responsable", styles["table_header"]),
-        _para("Plazo", styles["table_header"]),
-        _para("Impacto / esfuerzo", styles["table_header"]),
-        _para("KPI objetivo", styles["table_header"]),
-    ]] + rows
-    table = Table(data, colWidths=[14 * mm, 27 * mm, 52 * mm, 20 * mm, 16 * mm, 23 * mm, 24 * mm], repeatRows=1)
+    whatsapp_url = brand.get("whatsapp_url")
+    if whatsapp_url:
+        safe_url = escape(whatsapp_url, {'"': '&quot;'})
+        direct_url = f"https://wa.me/{str(brand['whatsapp']).lstrip('+')}"
+        safe_direct = escape(direct_url, {'"': '&quot;'})
+        content.append(_text("Consulta los precios por WhatsApp", styles["cell_bold"]))
+        content.append(Paragraph(
+            f'<link href="{safe_direct}">ENTRAR DIRECTO A WHATSAPP: {direct_url}</link>',
+            styles["cell_bold"],
+        ))
+        content.append(Paragraph(
+            f'<link href="{safe_url}">ABRIR CHAT CON MENSAJE PREESCRITO</link>',
+            styles["small"],
+        ))
+        content.append(_text(f"Mensaje: {brand.get('whatsapp_message', '')}", styles["small"]))
+    table = Table([[logo, content]], colWidths=[24 * mm, PAGE_WIDTH - 24 * mm])
     table.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (-1, 0), NAVY),
-        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
-        ("GRID", (0, 0), (-1, -1), 0.4, GRID),
-        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#F5F8FC")]),
-        ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("LEFTPADDING", (0, 0), (-1, -1), 4),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 4),
-        ("TOPPADDING", (0, 0), (-1, -1), 4),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+        ("BACKGROUND", (0, 0), (-1, -1), LIGHT),
+        ("BOX", (0, 0), (-1, -1), 0.8, BLUE),
+        ("LINEBEFORE", (0, 0), (0, -1), 3, BLUE),
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 6),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 6),
+        ("TOPPADDING", (0, 0), (-1, -1), 6),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
     ]))
     return table
 
 
-def _strategy_table(strategies, styles):
-    rows = [
-        [_para(item.get("phase", ""), styles["small"]),
-         _para(item.get("objective", ""), styles["small"]),
-         _para(item.get("move", ""), styles["small"]),
-         _para(item.get("kpi", ""), styles["small"])]
-        for item in strategies
-    ]
+def _signal_table(title, rows, styles, color, width):
     data = [[
-        _para("Fase", styles["table_header"]),
-        _para("Objetivo", styles["table_header"]),
-        _para("Movimiento recomendado", styles["table_header"]),
-        _para("Métrica", styles["table_header"]),
-    ]] + rows
-    table = Table(data, colWidths=[28 * mm, 48 * mm, 66 * mm, 34 * mm], repeatRows=1)
-    table.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (-1, 0), NAVY),
-        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
-        ("GRID", (0, 0), (-1, -1), 0.4, GRID),
-        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#F5F8FC")]),
-        ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("LEFTPADDING", (0, 0), (-1, -1), 4),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 4),
-        ("TOPPADDING", (0, 0), (-1, -1), 4),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
-    ]))
-    return table
-
-
-def _growth_table(growth, styles):
-    rows = []
-    for item in growth:
-        tactics = "\n".join(f"• {escape(tactic)}" for tactic in item.get("tactics", []))
-        rows.append([
-            _para(escape(item.get("title", "")), styles["small"]),
-            _para(escape(item.get("objective", "")), styles["small"]),
-            _para(tactics, styles["small"]),
-            _para(escape(item.get("kpi", "")), styles["small"]),
-            _para(f"{escape(item.get('owner', ''))}<br/>{escape(item.get('deadline', ''))}", styles["small"]),
+        _text(title, styles["cell_bold"]),
+        _text("VALOR", styles["cell_bold"]),
+        _text("POR QUÉ IMPORTA", styles["cell_bold"]),
+    ]]
+    for item in rows:
+        data.append([
+            _text(item["label"], styles["cell_small"]),
+            _text(item["value"], styles["cell_center"]),
+            _text(item["detail"], styles["cell_small"]),
         ])
+    table = Table(data, colWidths=[width * 0.28, width * 0.18, width * 0.54])
+    table.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, 0), color),
+        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+        ("GRID", (0, 0), (-1, -1), 0.4, LINE),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, LIGHT]),
+        ("LINEBEFORE", (0, 1), (0, -1), 2, color),
+        ("BOX", (0, 0), (-1, -1), 0.7, color),
+        ("LEFTPADDING", (0, 0), (-1, -1), 4),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 4),
+        ("TOPPADDING", (0, 0), (-1, -1), 3),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
+    ]))
+    return table
+
+
+def _positioning_table(rows, styles):
     data = [[
-        _para("Palanca", styles["table_header"]),
-        _para("Objetivo", styles["table_header"]),
-        _para("Tácticas", styles["table_header"]),
-        _para("Métrica", styles["table_header"]),
-        _para("Responsable", styles["table_header"]),
-    ]] + rows
-    table = Table(data, colWidths=[26 * mm, 36 * mm, 68 * mm, 30 * mm, 26 * mm], repeatRows=1)
+        _text("PASO", styles["cell_bold"]),
+        _text("ACCIÓN", styles["cell_bold"]),
+        _text("CÓMO HACERLO", styles["cell_bold"]),
+    ]]
+    for item in rows:
+        data.append([
+            _text(item["step"], styles["cell_badge"]),
+            _text(item["title"], styles["cell_bold"]),
+            _text(item["detail"], styles["cell_small"]),
+        ])
+    table = Table(data, colWidths=[14 * mm, 46 * mm, 114 * mm])
+    table_style = [
+        ("BACKGROUND", (0, 0), (-1, 0), BLUE),
+        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+        ("GRID", (0, 0), (-1, -1), 0.4, LINE),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, LIGHT]),
+        ("BOX", (0, 0), (-1, -1), 0.7, BLUE),
+        ("LEFTPADDING", (0, 0), (-1, -1), 4),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 4),
+        ("TOPPADDING", (0, 0), (-1, -1), 4),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+    ]
+    for index in range(1, len(data)):
+        table_style.append(("BACKGROUND", (0, index), (0, index), GREEN))
+    table.setStyle(TableStyle(table_style))
+    return table
+
+
+def _checks_table(checks, styles):
+    data = [[_text("Factor", styles["cell_bold"]), _text("Resultado", styles["cell_bold"]), _text("Puntos", styles["cell_bold"])]]
+    for check in checks[:6]:
+        data.append([
+            _text(check["label"], styles["cell"]),
+            _text(check["detail"], styles["cell_small"]),
+            _text(f"{check['points']}/{check['weight']}", styles["cell_center"]),
+        ])
+    table = Table(data, colWidths=[54 * mm, 96 * mm, 24 * mm])
     table.setStyle(TableStyle([
         ("BACKGROUND", (0, 0), (-1, 0), BLUE),
         ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
-        ("GRID", (0, 0), (-1, -1), 0.4, GRID),
-        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#F5F8FC")]),
-        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("GRID", (0, 0), (-1, -1), 0.4, LINE),
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, LIGHT]),
+        ("LINEBEFORE", (0, 1), (0, -1), 2, BLUE),
+        ("BOX", (0, 0), (-1, -1), 0.7, BLUE),
         ("LEFTPADDING", (0, 0), (-1, -1), 4),
         ("RIGHTPADDING", (0, 0), (-1, -1), 4),
-        ("TOPPADDING", (0, 0), (-1, -1), 4),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+        ("TOPPADDING", (0, 0), (-1, -1), 3),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
     ]))
     return table
 
 
-def _glossary_table(styles):
-    rows = [
-        {"KPI": "Rating medio", "Qué significa": "Nota de 1 a 5 estrellas que ve el cliente en Google", "Por qué importa": "Es la primera impresión del negocio"},
-        {"KPI": "Satisfacción", "Qué significa": "El rating convertido a porcentaje; 4,5★ son 90%", "Por qué importa": "Permite comparar meses aunque cambie el volumen"},
-        {"KPI": "Excelencia 5★", "Qué significa": "Porcentaje de clientes que dan la máxima nota", "Por qué importa": "Mide clientes encantados, no solo conformes"},
-        {"KPI": "Saldo neto", "Qué significa": "Positivas (4-5★) menos incidencias (1-2★)", "Por qué importa": "Resume si la reputación suma o pierde confianza"},
-        {"KPI": "Respuesta a 1-2★", "Qué significa": "Porcentaje de opiniones críticas contestadas", "Por qué importa": "Es la acción más rápida para recuperar confianza"},
-        {"KPI": "Ritmo de reseñas", "Qué significa": "Reseñas nuevas por día en los últimos 30 días", "Por qué importa": "Sin entradas nuevas, la ficha pierde frescura"},
-    ]
-    return _table(rows, styles, col_widths=[34 * mm, 80 * mm, 62 * mm])
-
-
-def _talk_script(diagnosis, kpis, styles):
-    actions = diagnosis.get("actions", [])
-    strategies = diagnosis.get("strategies", [])
-    strengths = diagnosis.get("strengths", [])
-    risks = diagnosis.get("risks", [])
-    return [
-        _para("Paso 1 · Lectura del periodo", styles["h3"]),
-        _para(diagnosis["headline"], styles["body"]),
-        _para("Paso 2 · Evidencia", styles["h3"]),
-        _para(strengths[0] if strengths else "Aún no hay evidencia suficiente en los comentarios.", styles["body"]),
-        _para(risks[0] if risks else f"La respuesta a opiniones críticas es del {kpis['negative_response_rate']:.1f}%.", styles["body"]),
-        _para("Paso 3 · Decisión", styles["h3"]),
-        _para(strategies[0]["move"] if strategies else (actions[0]["detail"] if actions else "Mantener el nivel actual y revisar el informe del próximo mes."), styles["body"]),
-        _para("Paso 4 · Cómo lo medimos", styles["h3"]),
-        _para(strategies[0]["kpi"] if strategies else "Revisar el informe del próximo mes.", styles["body"]),
-    ]
-
-
-def _image(value, width=440):
-    if not value:
-        return None
-    data = base64.b64decode(value)
-    reader = ImageReader(io.BytesIO(data))
-    pixel_width, pixel_height = reader.getSize()
-    height = width * pixel_height / pixel_width
-    return Image(io.BytesIO(data), width=width, height=height)
-
-
-def _chart_block(title, value, note, styles):
-    items = [_para(title, styles["h3"])]
-    image = _image(value)
-    if image:
-        items.append(image)
-    items.append(_para(note, styles["note"]))
-    return KeepTogether(items)
-
-
-def _scope(frame, month=None, year=None):
-    cutoff = analytics.last_complete_month()
-    note = f" · Datos hasta {analytics.month_label(cutoff)}"
-    if month:
-        subset = frame[frame["mes"] == month]
-        return subset, subset, "mensual", analytics.month_label(month), f"Informe mensual · {analytics.month_label(month)}"
-    if year:
-        subset = frame[frame["anio"] == year]
-        return subset, subset, "anual", f"Año {year}{note}", f"Informe anual · {year}"
-    return frame, frame, "general", "Histórico completo" + note, "Informe general de reputación"
-
-
-def export_brief(client, frame, month=None, year=None, filename=None):
-    data = briefs.email_brief(client, frame, month, year)
-    styles = _styles()
-    folder = _client_folder(client) / "fichas"
-    folder.mkdir(parents=True, exist_ok=True)
-    path = folder / (filename or f"ficha_envio_{datetime.now().strftime('%Y%m%d_%H%M%S')}.pdf")
-
-    story = [
-        Spacer(1, 4),
-        _para("Ficha para enviar por correo", styles["title"]),
-        _para(f"{client.name} · {data['period']} · Preparada por {briefs.AUTHOR}", styles["subtitle"]),
-        _profile_table(client),
-        Spacer(1, 8),
-        _para("Asunto sugerido", styles["h2"]),
-        _para(data["subject"], styles["note"]),
-        Spacer(1, 6),
-        _para("Comentario para el archivo adjunto", styles["h2"]),
-        _para(data["comment"], styles["note"]),
-        Spacer(1, 6),
-        _para("Texto listo para copiar en el correo", styles["h2"]),
-    ]
-    for line in data["body"].split("\n"):
-        if line:
-            story.append(_para(line, styles["body"]))
-        else:
-            story.append(Spacer(1, 4))
-    story.append(Spacer(1, 8))
-    story.append(_para("Archivos que acompañan esta ficha", styles["h2"]))
-    story.append(_table([
-        {"Archivo": "00_FICHA_DE_ENVIO.pdf", "Contenido": "Este resumen con el texto sugerido"},
-        {"Archivo": "01_informe_general.pdf", "Contenido": "Historial completo hasta el último mes cerrado"},
-        {"Archivo": "02_anio_*.pdf", "Contenido": "Informe por cada año"},
-        {"Archivo": "03_mes_*.pdf", "Contenido": "Informe mensual de cada mes"},
-    ], styles, col_widths=[55 * mm, 121 * mm]))
-    story.append(Spacer(1, 10))
-    cta = Table([[
-        _para("Siguiente paso", styles["white"]),
-        _para(f"Revisar el informe con el cliente y confirmar el plan de mejora. {briefs.WHATSAPP_URL} · {briefs.EMAIL}", styles["white"]),
-    ]], colWidths=[35 * mm, 141 * mm])
-    cta.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (-1, -1), NAVY),
-        ("LEFTPADDING", (0, 0), (-1, -1), 10),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 10),
-        ("TOPPADDING", (0, 0), (-1, -1), 10),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 10),
+def _reviews_table(reviews, styles, color=GREEN):
+    data = [[_text("Fecha", styles["cell_bold"]), _text("Autor", styles["cell_bold"]), _text("Nota", styles["cell_bold"]), _text("Reseña / respuesta", styles["cell_bold"])]]
+    for review in reviews[:6]:
+        detail = _clip(review.get("text"), 110)
+        if review.get("response"):
+            detail += " | Respuesta: " + _clip(review["response"], 60)
+        data.append([
+            _text(review.get("date"), styles["cell_small"]),
+            _text(_clip(review.get("author"), 24), styles["cell_small"]),
+            _text(review.get("rating", "-"), styles["cell_center"]),
+            _text(detail, styles["cell_small"]),
+        ])
+    table = Table(data, colWidths=[20 * mm, 30 * mm, 14 * mm, 110 * mm])
+    table.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, 0), BLUE),
+        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+        ("GRID", (0, 0), (-1, -1), 0.4, LINE),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, LIGHT]),
+        ("LINEBEFORE", (0, 1), (0, -1), 2, color),
+        ("BOX", (0, 0), (-1, -1), 0.7, color),
+        ("LEFTPADDING", (0, 0), (-1, -1), 4),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 4),
+        ("TOPPADDING", (0, 0), (-1, -1), 3),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
     ]))
-    story.append(cta)
-
-    doc = SimpleDocTemplate(
-        str(path),
-        pagesize=A4,
-        rightMargin=16 * mm,
-        leftMargin=16 * mm,
-        topMargin=28 * mm,
-        bottomMargin=20 * mm,
-        title=f"Ficha de envío · {client.name}",
-        author=f"{briefs.AUTHOR} · {BRAND}",
-    )
-    doc.build(story, onFirstPage=lambda canvas, document: _decorate(canvas, document, client, data["period"]), onLaterPages=lambda canvas, document: _decorate(canvas, document, client, data["period"]))
-    return path
+    return table
 
 
-def export_pdf(client, frame, month=None, year=None, filename=None):
-    subset, chart_source, kind, period, title = _scope(frame, month, year)
-    styles = _styles()
-    kpis = analytics.reputation_kpis(subset)
-    score = insights.scorecard(kpis)
-    diagnosis = insights.client_diagnosis(subset, client)
-    notes = insights.chart_notes(kind, chart_source, subset, kpis)
-    themes = analytics.themes(subset)
-    comparison = analytics.period_comparison(frame, month, year)
-    photos = analytics.photo_audit(client)
-    benchmark = _benchmark_table(client)
-
-    root = _client_folder(client)
-    subdir = {"mensual": "pdf_mensuales", "anual": "pdf_anuales", "general": "general"}[kind]
-    folder = root / subdir
-    folder.mkdir(parents=True, exist_ok=True)
-    if not filename:
-        stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        filename = f"informe_{kind}_{stamp}.pdf"
-    path = folder / filename
-
-    story = [
-        Spacer(1, 8),
-        _para(BRAND, styles["subtitle"]),
-        _para(title, styles["title"]),
-        _para(f"{client.name} · {period}", styles["subtitle"]),
-        _status_badge(score, styles),
-        Spacer(1, 8),
-        _profile_table(client),
-        Spacer(1, 8),
-        _para("Lectura rápida", styles["h2"]),
-        _para(diagnosis["headline"], styles["body"]),
-        Spacer(1, 4),
-        _kpi_table(kpis, score),
-        Spacer(1, 8),
-        _para(f"Generado el {datetime.now().strftime('%d/%m/%Y %H:%M')} · Fuente: Google Maps · Preparado por {AUTHOR}", styles["small"]),
-        PageBreak(),
-        _para("1. Resumen ejecutivo", styles["h2"]),
-        _para("Qué pasó", styles["h3"]),
+def _verdict_box(payload, styles):
+    verdict = payload.get("verdict")
+    if not verdict:
+        return Spacer(1, 0)
+    tone = {"red": RED, "yellow": YELLOW, "green": GREEN}.get(verdict["tone"], BLUE)
+    content = [
+        _text(verdict["title"], styles["h3"]),
+        _text(f"RESULTADO: {verdict['label']}", styles["client"]),
+        _text(verdict["recommendation"], styles["body"]),
+        _text(
+            f"Semáforo: {verdict['greens']} verdes · {verdict['yellows']} amarillos · {verdict['reds']} rojos",
+            styles["small"],
+        ),
     ]
-    for item in _talk_script(diagnosis, kpis, styles):
-        story.append(item)
-    story.append(Spacer(1, 6))
-    story.append(_para(f"Comparativa · {comparison['label']}", styles["h3"]))
-    story.append(_table(comparison["rows"], styles, col_widths=[42 * mm, 38 * mm, 42 * mm, 54 * mm]))
-    if not comparison["has_previous"]:
-        story.append(_para("No hay periodo anterior con datos; la comparativa se activará al acumular otro mes o año cerrado.", styles["note"]))
-
-    story.append(Spacer(1, 8))
-    story.append(_para("2. Fortalezas y prioridades de mejora", styles["h2"]))
-    story.append(_para("Lo que ya está funcionando", styles["h3"]))
-    for item in diagnosis["strengths"][:4]:
-        story.append(_para(item, styles["good"]))
-    story.append(_para("Prioridades de mejora", styles["h3"]))
-    for item in diagnosis["risks"][:4]:
-        story.append(_para(item, styles["bad"]))
-    story.append(Spacer(1, 4))
-    story.append(_para("Temas que aparecen en las reseñas", styles["h3"]))
-    theme_rows = []
-    for item in themes["good"]:
-        theme_rows.append({"Tipo": "Fortaleza", "Tema": item["label"], "Veces": str(item["count"]), "Acción sugerida": "Reforzar en respuestas y contenido visual."})
-    for item in themes["bad"]:
-        theme_rows.append({"Tipo": "Incidencia", "Tema": item["label"], "Veces": str(item["count"]), "Acción sugerida": item["action"].capitalize() + "."})
-    story.append(_table(theme_rows, styles, col_widths=[24 * mm, 52 * mm, 16 * mm, 84 * mm]))
-    story.append(_para(f"Fortalezas: {themes['good_text']}", styles["good"]))
-    story.append(_para(f"Incidencias: {themes['bad_text']}", styles["bad"]))
-
-    story.append(Spacer(1, 8))
-    story.append(_para("3. Fotos y benchmark", styles["h2"]))
-    story.append(_para("Prueba social en la ficha", styles["h3"]))
-    story.append(_table(photos["rows"], styles, col_widths=[40 * mm, 24 * mm, 112 * mm]))
-    story.append(Spacer(1, 5))
-    story.append(_para(f"Comparativa · {benchmark['label']}", styles["h3"]))
-    story.append(_table(benchmark["rows"], styles, col_widths=[50 * mm, 36 * mm, 46 * mm, 44 * mm]))
-    if not benchmark["rows"]:
-        story.append(_para("Aún no hay otros clientes guardados para comparar. Al importar más locales aparecerá el promedio de la cartera.", styles["note"]))
-    else:
-        story.append(_para("El benchmark usa solo la cartera de este programa; no representa a todos los competidores de Google Maps.", styles["note"]))
-
-    story.append(Spacer(1, 8))
-    story.append(_para("4. Gráficos con lectura", styles["h2"]))
-    if kind in ("general", "anual"):
-        story.append(_chart_block("Evolución mensual", charts.monthly(chart_source), notes["monthly"], styles))
-        story.append(_chart_block("Días de la semana", charts.weekday(chart_source), notes["weekday"], styles))
-    story.append(_chart_block("Distribución de valoraciones", charts.distribution(subset), notes["distribution"], styles))
-    story.append(_chart_block("Satisfechos vs incidencias", charts.sentiment(subset), notes["sentiment"], styles))
-    story.append(_chart_block("Respuesta del propietario", charts.response_by_rating(chart_source), notes["response"], styles))
-    if kind == "mensual":
-        story.append(_chart_block("Semanas del mes", charts.weekly(subset), notes["weekly"], styles))
-        story.append(_chart_block("Actividad diaria", charts.daily(subset), notes["daily"], styles))
-
-    story.append(PageBreak())
-    story.append(_para("5. Análisis temporal", styles["h2"]))
-    if kind == "mensual":
-        story.append(_para("Resumen semanal", styles["h3"]))
-        story.append(_table(analytics.records(analytics.weekly_table(subset)), styles))
-        story.append(Spacer(1, 6))
-        story.append(_para("Detalle diario", styles["h3"]))
-        story.append(_table(analytics.records(analytics.daily_table(subset)), styles, max_rows=30))
-    else:
-        story.append(_para("Resumen mensual", styles["h3"]))
-        story.append(_table(analytics.records(analytics.monthly_table(chart_source)), styles, max_rows=24))
-        story.append(Spacer(1, 6))
-        story.append(_para("Comparativa anual", styles["h3"]))
-        story.append(_table(analytics.records(analytics.yearly_table(frame)), styles))
-
-    story.append(Spacer(1, 8))
-    story.append(_para("6. Comentarios verificables", styles["h2"]))
-    for item in analytics.verbatims(subset, True):
-        story.append(_para(f"{item['date']} · {item['author']} · {item['rating']}★", styles["h3"]))
-        story.append(_para(item["text"], styles["good"]))
-    story.append(_para("Reseñas críticas a atender", styles["h3"]))
-    for item in analytics.verbatims(subset, False):
-        story.append(_para(f"{item['date']} · {item['author']} · {item['rating']}★", styles["h3"]))
-        story.append(_para(item["text"], styles["bad"]))
-
-    story.append(Spacer(1, 8))
-    story.append(_para("7. Estrategia y plan de acción", styles["h2"]))
-    story.append(_para("La estrategia ordena el esfuerzo en tres fases; el plan baja cada fase a tareas con responsable y plazo.", styles["body"]))
-    story.append(_strategy_table(diagnosis.get("strategies", []), styles))
-    story.append(Spacer(1, 8))
-    story.append(_para("Motor de crecimiento · reseñas y captación", styles["h3"]))
-    story.append(_growth_table(diagnosis.get("growth", []), styles))
-    story.append(Spacer(1, 6))
-    story.append(_recommendation_table(diagnosis["actions"], styles))
-
-    story.append(Spacer(1, 8))
-    story.append(_para("8. Trazabilidad y anexos", styles["h2"]))
-    story.append(_methodology_table(client, frame, period))
-    story.append(Spacer(1, 6))
-    story.append(_para("Glosario de KPIs", styles["h3"]))
-    story.append(_glossary_table(styles))
-
-    story.append(Spacer(1, 10))
-    story.append(_para("9. Próximo paso", styles["h2"]))
-    cta = Table([[
-        _para("Este informe se actualiza, no se rehace", styles["white"]),
-        _para(f"La URL y el histórico quedan guardados. Siguiente paso: {WHATSAPP_URL} · {EMAIL}", styles["white"]),
-    ]], colWidths=[70 * mm, 106 * mm])
-    cta.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (-1, -1), NAVY),
-        ("LEFTPADDING", (0, 0), (-1, -1), 10),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 10),
-        ("TOPPADDING", (0, 0), (-1, -1), 10),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 10),
+    table = Table([[content]], colWidths=[PAGE_WIDTH])
+    table.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, -1), LIGHT),
+        ("BOX", (0, 0), (-1, -1), 0.8, tone),
+        ("LINEBEFORE", (0, 0), (0, -1), 4, tone),
+        ("LEFTPADDING", (0, 0), (-1, -1), 8),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 8),
+        ("TOPPADDING", (0, 0), (-1, -1), 6),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
     ]))
-    story.append(cta)
+    return table
 
-    doc = SimpleDocTemplate(
-        str(path),
-        pagesize=A4,
-        rightMargin=16 * mm,
-        leftMargin=16 * mm,
-        topMargin=28 * mm,
-        bottomMargin=20 * mm,
-        title=f"{title} · {client.name}",
-        author=f"{AUTHOR} · {BRAND}",
+
+def _kpi_detail_table(kpis, styles):
+    data = [[
+        _text("#", styles["cell_bold"]),
+        _text("INDICADOR", styles["cell_bold"]),
+        _text("VALOR", styles["cell_bold"]),
+        _text("ESTADO", styles["cell_bold"]),
+        _text("PARA QUÉ SIRVE / META", styles["cell_bold"]),
+    ]]
+    table_style = [
+        ("BACKGROUND", (0, 0), (-1, 0), BLUE),
+        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+        ("GRID", (0, 0), (-1, -1), 0.4, LINE),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, LIGHT]),
+        ("BOX", (0, 0), (-1, -1), 0.7, BLUE),
+        ("LEFTPADDING", (0, 0), (-1, -1), 3),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 3),
+        ("TOPPADDING", (0, 0), (-1, -1), 3),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
+    ]
+    tones = {
+        "green": (GREEN, "VERDE", colors.white),
+        "yellow": (YELLOW, "AMARILLO", colors.black),
+        "red": (RED, "ROJO", colors.white),
+        "blue": (BLUE, "AZUL", colors.white),
+    }
+    for index, kpi in enumerate(kpis, start=1):
+        color, label, text_color = tones.get(kpi.get("tone"), (BLUE, "AZUL", colors.white))
+        data.append([
+            _text(kpi.get("glyph", f"{index:02d}"), styles["cell_center"]),
+            _text(kpi["label"], styles["cell_bold"]),
+            _text(kpi["value"], styles["cell_center"]),
+            _text(label, styles["cell_badge"]),
+            _text(
+                f"{kpi.get('purpose', '')} {kpi.get('foot', '')}".strip(),
+                styles["cell_small"],
+            ),
+        ])
+        table_style.append(("BACKGROUND", (3, index), (3, index), color))
+        table_style.append(("TEXTCOLOR", (3, index), (3, index), text_color))
+    table = Table(data, colWidths=[9 * mm, 46 * mm, 20 * mm, 20 * mm, PAGE_WIDTH - 95 * mm])
+    table.setStyle(TableStyle(table_style))
+    return table
+
+
+def _analysis_chart_drawing(chart):
+    drawing = Drawing(PAGE_WIDTH, 34 * mm)
+    baseline = 7 * mm
+    plot_h = 20 * mm
+    columns = chart.get("columns", [])
+    colors_by_key = {
+        "blue": BLUE, "green": GREEN, "red": RED, "yellow": YELLOW,
+    }
+    if columns:
+        col_w = PAGE_WIDTH / len(columns)
+        bar_w = min(col_w * 0.62, 5 * mm)
+        for index, column in enumerate(columns):
+            x = index * col_w + (col_w - bar_w) / 2
+            y = baseline
+            for segment in column.get("segments", []):
+                height = plot_h * max(0, min(100, segment.get("height", 0))) / 100
+                if height:
+                    drawing.add(Rect(
+                        x, y, bar_w, height,
+                        fillColor=colors_by_key.get(segment.get("key"), BLUE),
+                        strokeColor=None,
+                    ))
+                    y += height
+            if len(columns) <= 8 or index % 2 == 0:
+                drawing.add(String(
+                    x + bar_w / 2, baseline - 4 * mm, _clip(column.get("label"), 6),
+                    fontName="Helvetica-Bold", fontSize=5.5,
+                    textAnchor="middle", fillColor=MUTED,
+                ))
+    points = chart.get("chart", {}).get("points", [])
+    if len(points) > 1:
+        for first, second in zip(points, points[1:]):
+            drawing.add(Line(
+                first["x"] * PAGE_WIDTH / 230,
+                baseline + (first["y"] - 6) * plot_h / 38,
+                second["x"] * PAGE_WIDTH / 230,
+                baseline + (second["y"] - 6) * plot_h / 38,
+                strokeColor=INK, strokeWidth=1.1,
+            ))
+    legend = " · ".join(
+        f"{item['label']}" for item in chart.get("legend", [])
     )
-    doc.build(story, onFirstPage=lambda canvas, document: _decorate(canvas, document, client, period), onLaterPages=lambda canvas, document: _decorate(canvas, document, client, period))
-    return path
+    drawing.add(String(
+        0, 32 * mm, _clip(legend, 92),
+        fontName="Helvetica-Bold", fontSize=6.5, fillColor=MUTED,
+    ))
+    return drawing
 
 
-def export_pdf_package(client, frame):
-    root = _client_folder(client)
-    files = []
-    files.append(export_brief(client, frame, filename="00_FICHA_DE_ENVIO.pdf"))
-    files.append(export_pdf(client, frame, filename="01_informe_general.pdf"))
-    for year in sorted(frame["anio"].unique().tolist(), reverse=True) if not frame.empty else []:
-        files.append(export_pdf(client, frame, year=int(year), filename=f"02_anio_{int(year)}.pdf"))
-    for month in sorted(frame["mes"].unique().tolist()) if not frame.empty else []:
-        files.append(export_pdf(client, frame, month=month, filename=f"03_mes_{month}.pdf"))
-    zip_path = root / f"PAQUETE_PDF_{slugify(client.name)}.zip"
-    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as archive:
-        archive.writestr(
-            "LEEME.txt",
-            f"{BRAND}\n{AUTHOR}\nWhatsApp: {WHATSAPP}\nEmail: {EMAIL}\nCliente: {client.name}\nURL: {client.source_url}\nGenerado: {datetime.now().strftime('%d/%m/%Y %H:%M')}\n",
-        )
-        for path in files:
-            archive.write(path, str(path.relative_to(root)).replace("\\", "/"))
-    return zip_path, files
+def _analysis_block(chart, styles):
+    return KeepTogether([
+        _text(f"{chart['index']} · {chart['title']}", styles["h3"]),
+        _text(chart.get("subtitle", ""), styles["small"]),
+        _analysis_chart_drawing(chart),
+        _text("PARA QUÉ SIRVE: " + chart.get("purpose", ""), styles["small"]),
+        _text("ACCIÓN: " + chart.get("action", ""), styles["small"]),
+        _text(chart.get("note", ""), styles["small"]),
+        Spacer(1, 3 * mm),
+    ])
+
+
+def _seo_radar_5_drawing(radar, styles):
+    drawing = Drawing(PAGE_WIDTH, 62 * mm)
+    cx, cy, radius = 62 * mm, 30 * mm, 22 * mm
+
+    def polygon(points):
+        return [(
+            cx + (point[0] - 100) * radius / 70,
+            cy + (point[1] - 100) * radius / 70,
+        ) for point in points]
+
+    for percent in (25, 50, 75, 100):
+        ring = []
+        for index in range(5):
+            angle = -math.pi / 2 + index * 2 * math.pi / 5
+            ring.append((
+                100 + 70 * percent / 100 * math.cos(angle),
+                100 + 70 * percent / 100 * math.sin(angle),
+            ))
+        drawing.add(Polygon(
+            _flat(polygon(ring)), fillColor=None, strokeColor=LINE, strokeWidth=0.5,
+        ))
+    target = [(100 + (axis["x"] - 100) * 100 / max(axis["value"], 1),
+               100 + (axis["y"] - 100) * 100 / max(axis["value"], 1))
+              for axis in radar["axes"]]
+    drawing.add(Polygon(
+        _flat(polygon(target)), fillColor=_alpha(GREEN, 0.10),
+        strokeColor=GREEN, strokeWidth=0.9,
+    ))
+    actual = polygon([(axis["x"], axis["y"]) for axis in radar["axes"]])
+    drawing.add(Polygon(
+        _flat(actual), fillColor=_alpha(BLUE, 0.18), strokeColor=BLUE, strokeWidth=1.4,
+    ))
+    drawing.add(String(
+        cx + radius + 6 * mm, cy + radius - 2 * mm,
+        "OBJETIVO 80% · Ejes: categoría, descripción, atributos, respuesta y fotos",
+        fontName="Helvetica-Bold", fontSize=7, fillColor=MUTED,
+    ))
+    for axis in radar["axes"]:
+        point = polygon([(axis["x"], axis["y"])])[0]
+        drawing.add(Circle(point[0], point[1], 1.4 * mm, fillColor=BLUE, strokeColor=None))
+        label_x = cx + (axis["lx"] - 100) * radius * 1.32 / 70
+        label_y = cy + (axis["ly"] - 100) * radius * 1.32 / 70
+        drawing.add(String(
+            label_x, label_y, f"{axis['label']} {axis['value']}%",
+            fontName="Helvetica-Bold", fontSize=6.2,
+            textAnchor="middle", fillColor=MUTED,
+        ))
+    return drawing
+
+
+def _word_topics_table(topics, styles):
+    width = (PAGE_WIDTH - 5 * mm) / 2
+    blocks = []
+    for key, title, color in (
+        ("positive", "PALABRAS EN RESEÑAS 4-5★", GREEN),
+        ("negative", "PALABRAS EN RESEÑAS 1-2★", RED),
+    ):
+        data = [[
+            _text("PALABRA", styles["cell_bold"]),
+            _text("VECES", styles["cell_bold"]),
+            _text("%", styles["cell_bold"]),
+        ]]
+        rows = topics.get(key, [])
+        if not rows:
+            data.append([_text("Sin datos en el periodo", styles["cell_small"]), "", ""])
+        for item in rows:
+            data.append([
+                _text(item["word"], styles["cell_small"]),
+                _text(item["count"], styles["cell_center"]),
+                _text(f"{item['pct']}%", styles["cell_center"]),
+            ])
+        table = Table(data, colWidths=[width * 0.6, width * 0.2, width * 0.2])
+        table.setStyle(TableStyle([
+            ("BACKGROUND", (0, 0), (-1, 0), color),
+            ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+            ("GRID", (0, 0), (-1, -1), 0.4, LINE),
+            ("VALIGN", (0, 0), (-1, -1), "TOP"),
+            ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, LIGHT]),
+            ("BOX", (0, 0), (-1, -1), 0.7, color),
+            ("LEFTPADDING", (0, 0), (-1, -1), 3),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 3),
+            ("TOPPADDING", (0, 0), (-1, -1), 3),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
+        ]))
+        blocks.append([
+            _text(title, styles["h3"]),
+            table,
+        ])
+    return Table([[blocks[0], blocks[1]]], colWidths=[width, width])
+
+
+def _summary_table(summary, styles):
+    colors = {
+        "good": GREEN, "bad": RED, "improve": BLUE, "maintain": YELLOW,
+    }
+    titles = {
+        "good": "LO QUE YA FUNCIONA",
+        "bad": "LO QUE FALLA",
+        "improve": "CÓMO MEJORAR",
+        "maintain": "CÓMO MANTENERLO",
+    }
+    cells = []
+    for key in ("good", "bad", "improve", "maintain"):
+        content = [_text(titles[key], styles["h3"])]
+        for item in summary.get(key, []):
+            content.append(Paragraph("&bull; " + escape(item), styles["bullet"]))
+        cells.append(content)
+    table = Table([
+        [cells[0], cells[1]],
+        [cells[2], cells[3]],
+    ], colWidths=[PAGE_WIDTH / 2, PAGE_WIDTH / 2])
+    style = [
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("BACKGROUND", (0, 0), (-1, -1), LIGHT),
+        ("GRID", (0, 0), (-1, -1), 0.5, LINE),
+        ("LEFTPADDING", (0, 0), (-1, -1), 7),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 7),
+        ("TOPPADDING", (0, 0), (-1, -1), 5),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
+    ]
+    for index, key in enumerate(("good", "bad", "improve", "maintain")):
+        row, column = divmod(index, 2)
+        style.append(("LINEBEFORE", (column, row), (column, row), 3, colors[key]))
+    table.setStyle(TableStyle(style))
+    return table
+
+
+def build_pdf_report(payload, output=None):
+    buffer = output or BytesIO()
+    styles = _styles()
+    doc = BaseDocTemplate(
+        buffer,
+        pagesize=A4,
+        leftMargin=18 * mm,
+        rightMargin=18 * mm,
+        topMargin=30 * mm,
+        bottomMargin=20 * mm,
+        pageCompression=0,
+        title=f"Informe {payload['kind']} · {payload['client']['name']}",
+        author=payload["brand"]["name"],
+    )
+    frame = Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id="main")
+    doc.addPageTemplates([PageTemplate(id="main", frames=[frame], onPage=lambda canvas, document: _decorate(canvas, document, payload))])
+
+    client = payload["client"]
+    story = [
+        _text(payload["period_label"], styles["eyebrow"]),
+        Spacer(1, 2 * mm),
+        _text("Informe profesional de posicionamiento local", styles["title"]),
+        _text(client["name"], styles["client"]),
+        _text(f"{client['category']} · {client['zone']} · {client['country']}", styles["body"]),
+        _text(f"Generado el {payload['generated']} · Datos de Google Maps", styles["small"]),
+        Spacer(1, 3 * mm),
+        _cover_letter(payload, styles),
+        Spacer(1, 4 * mm),
+        _brand_cta(payload, styles),
+        Spacer(1, 4 * mm),
+        _kpi_3d(payload["kpis"]),
+        Spacer(1, 4 * mm),
+        _verdict_box(payload, styles),
+        Spacer(1, 4 * mm),
+        _text("Cuadro de mando · 13 indicadores explicados", styles["h2"]),
+        _kpi_detail_table(payload.get("kpi_table", []), styles),
+        Spacer(1, 4 * mm),
+        _text("Balance ejecutivo", styles["h2"]),
+        _text(payload["summary"], styles["body"]),
+    ]
+
+    for highlight in payload.get("highlights", []):
+        story.append(Paragraph("&bull; " + escape(highlight), styles["bullet"]))
+
+    signal_width = (PAGE_WIDTH - 4 * mm) / 2
+    story.append(KeepTogether([
+        _text("Altas y bajas del periodo", styles["h2"]),
+        Table(
+            [[
+                _signal_table("ALTAS · FORTALEZAS", payload.get("highs", []), styles, GREEN, signal_width),
+                _signal_table("BAJAS · RIESGOS", payload.get("lows", []), styles, RED, signal_width),
+            ]],
+            colWidths=[signal_width, signal_width],
+        ),
+    ]))
+    story.append(KeepTogether([
+        _text("Cómo posicionarse", styles["h2"]),
+        _positioning_table(payload.get("positioning", []), styles),
+    ]))
+
+    story.extend([
+        _insight_box(payload.get("analysis", payload["summary"]), styles),
+        _text("Distribución de la valoración", styles["h2"]),
+        _iso_chart(payload["distribution"], YELLOW, 42 * mm),
+        _text("Sentimiento del periodo", styles["h2"]),
+        _sentiment_3d(payload.get("sentiment", []), 34 * mm),
+        _text("Vocabulario de reseñas", styles["h2"]),
+        _word_topics_table(payload.get("word_topics", {}), styles),
+        _text(payload["evolution_title"], styles["h2"]),
+        _iso_chart(payload["evolution"], BLUE, 50 * mm),
+    ])
+
+    charts = payload.get("analysis_charts", [])
+    if charts:
+        story.append(_text("Panel de análisis · últimos 12 meses", styles["h2"]))
+        story.append(_text(
+            "Cada gráfico indica para qué sirve y la acción recomendada.", styles["small"]
+        ))
+        for chart in charts:
+            story.append(_analysis_block(chart, styles))
+
+    story.append(KeepTogether([
+        _text("Auditoría SEO local por pilares", styles["h2"]),
+        _text(
+            f"Puntuación actual: {payload['seo']['score']}/100 · {payload['seo']['state'].upper()}",
+            styles["body"],
+        ),
+        _pillar_table(payload.get("pillars", []), styles),
+    ]))
+    story.append(KeepTogether([
+        _text("Factores revisados", styles["h3"]),
+        _checks_table(payload["seo"]["checks"], styles),
+    ]))
+
+    story.extend([
+        _text("Embudo de interacción", styles["h2"]),
+        _funnel_3d(payload.get("funnel", {}), 40 * mm),
+        _text("Posicionamiento frente a la cartera", styles["h2"]),
+        _radar_3d(payload.get("radar", []), 62 * mm),
+        _text("Nota: el radar compara fortalezas relativas; 100 representa el mejor valor observado en la cartera.", styles["note"]),
+    ])
+    seo_radar_5 = payload.get("seo_radar_5")
+    if seo_radar_5:
+        story.append(KeepTogether([
+            _text("Radar SEO · 5 ejes de la ficha", styles["h2"]),
+            _seo_radar_5_drawing(seo_radar_5, styles),
+            _text(
+                "El azul es el estado actual y el verde el objetivo del 80%. "
+                "Cada eje corresponde a un factor que puedes mejorar.",
+                styles["note"],
+            ),
+        ]))
+
+    story.append(KeepTogether([
+        _text("Recomendaciones priorizadas", styles["h2"]),
+        _priority_table(payload.get("priorities", []), styles),
+    ]))
+    story.append(KeepTogether([
+        _text("Plan de ejecución", styles["h2"]),
+        _plan_table(payload.get("plan", {}), styles),
+    ]))
+
+    final_summary = payload.get("final_summary")
+    if final_summary:
+        story.append(KeepTogether([
+            _text("Resumen final", styles["h2"]),
+            _text(
+                f"Veredicto: {final_summary.get('label', '')} · "
+                f"lo que ya funciona, lo que falla, cómo mejorar y cómo mantenerlo.",
+                styles["body"],
+            ),
+            _summary_table(final_summary, styles),
+        ]))
+
+    if payload.get("reviews"):
+        story.extend([
+            _text("Reseñas destacadas del periodo", styles["h2"]),
+            _reviews_table(payload["reviews"], styles),
+        ])
+    if payload.get("bad_reviews"):
+        story.extend([
+            Spacer(1, 3 * mm),
+            _text("TOP RESEÑAS 1-2★ · LO QUE HAY QUE CORREGIR", styles["h2"]),
+            _reviews_table(payload["bad_reviews"], styles, RED),
+            _text(
+                "Prioriza estas reseñas: responde con empatía y una solución concreta.",
+                styles["note"],
+            ),
+        ])
+
+    doc.build(story)
+    return buffer.getvalue()

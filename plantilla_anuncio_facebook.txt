@@ -1,0 +1,108 @@
+GUÍA RÁPIDA · ANUNCIO EN FACEBOOK / INSTAGRAM (META ADS)
+Servicio: SistGoy Seo Maps · optimización de fichas de Google Maps para negocios locales.
+
+------------------------------------------------------------
+1) PREPARACIÓN (antes de crear el anuncio)
+------------------------------------------------------------
+- Crea o usa la Página de Facebook "SistGoy Seo Maps".
+- Entra en business.facebook.com (Meta Business Suite) y verifica la cuenta.
+- Vincula un WhatsApp Business al número +34 624 59 23 98.
+  Sin esto no podrás poner el botón "Enviar mensaje" a WhatsApp.
+- Si tienes web, instala el píxel de Meta. Si no, empieza con objetivo
+  "Mensajes" y mides las conversaciones directamente.
+
+------------------------------------------------------------
+2) CREAR LA CAMPAÑA EN ADS MANAGER
+------------------------------------------------------------
+- Ads Manager → Crear campaña.
+- Objetivo recomendado: MENSAJES (WhatsApp).
+  Alternativa: PROSPECCIÓN DE CLIENTES POTENCIALES (formulario instantáneo).
+- Nombre de campaña: SEO Local · [ZONA] · Mensajes
+- Presupuesto inicial: 5-10 €/día durante 7 días.
+  (En Perú, el equivalente en moneda local; empieza bajo y sube si funciona.)
+- No actives A/B testing al principio: una sola campaña, un solo anuncio.
+
+------------------------------------------------------------
+3) PÚBLICO (segmentación)
+------------------------------------------------------------
+- Ubicación: [ZONA] y 20-30 km a la redonda.
+  Ejemplo: Ancón / Lima, o Terrassa / Barcelona.
+- Edad: 25-60 años.
+- Intereses: Restaurantes, hostelería, google maps, marketing digital,
+  emprendimiento, pequeñas empresas.
+- Comportamientos: "Gestiona un negocio local".
+- Colocaciones: Facebook e Instagram (Feed e Historias).
+  Al principio deja "Ventajas de las ubicaciones" (automático).
+
+------------------------------------------------------------
+4) CREATIVIDAD
+------------------------------------------------------------
+- Imagen o carrusel: captura de una ficha de Google Maps con el score
+  antes/después (por ejemplo 38 → 75). Sin fotos de personas sin permiso.
+- Vídeo opcional: 15 segundos mostrando la ficha y los 3 problemas principales.
+- Botón del anuncio: "Enviar mensaje" o "Contactar".
+
+COPIA 1 · PARA WHATSAPP DIRECTO (recomendada)
+
+Texto principal:
+¿Tu restaurante aparece cuando alguien busca cerca de ti en Google Maps?
+Revisamos tu ficha sin coste y te decimos exactamente qué falla: reseñas sin
+responder, fotos, categorías y palabras clave locales.
+Sin permanencia. Solo trabajamos para que tu ficha convierta más búsquedas
+en clientes reales.
+Escríbenos por WhatsApp y te enviamos el informe:
+https://wa.me/34624592398?text=Hola%2C%20vengo%20del%20anuncio%20de%20Facebook%20de%20SistGoy%20Seo%20Maps.%20Quiero%20la%20revisi%C3%B3n%20sin%20coste%20de%20mi%20ficha.
+
+Titular: Revisión sin coste de tu ficha
+Descripción: Reseñas, fotos y más visitas en Google Maps
+CTA: Enviar mensaje
+
+COPIA 2 · PARA FORMULARIO DE CLIENTES POTENCIALES
+
+Texto principal:
+Gestionas un restaurante o negocio local en [ZONA].
+¿Sabes qué nota tiene tu ficha de Google Maps y cuántas reseñas 1-2★
+tienes sin responder?
+Te preparamos un informe PDF con 13 indicadores, gráficos y un plan
+de 30 días. La primera revisión es sin coste y sin permanencia.
+Deja tus datos y te contactamos por WhatsApp.
+
+Titular: Informe gratis de tu ficha en Google Maps
+Descripción: 13 indicadores + plan de 30 días
+CTA: Solicitar ahora
+
+Preguntas del formulario: Nombre del negocio, WhatsApp, Zona,
+¿Cuántas reseñas tienes? (opciones).
+
+COPIA 3 · PARA TRÁFICO A TU CORREO O PDF
+
+Texto principal:
+Descubre por qué tu ficha de Google Maps no aparece arriba.
+Analizamos reseñas, fotos, respuesta y keywords locales, y te entregamos
+un informe profesional con prioridades claras.
+Consulta los precios por WhatsApp: https://wa.me/34624592398
+
+Titular: Análisis de tu ficha de Google Maps
+Descripción: Informe detallado + prioridades
+CTA: Más información
+
+------------------------------------------------------------
+5) MEDIR Y MEJORAR
+------------------------------------------------------------
+- Revisa cada 48 horas: conversaciones iniciadas, coste por conversación
+  y mensajes respondidos.
+- Pausa el anuncio si el coste por conversación se va de tu presupuesto.
+- Tras 7 días, guarda a quienes interactuaron y crea un anuncio de
+  retargeting solo para esa audiencia.
+- Prueba después una segunda imagen antes de subir el presupuesto.
+
+------------------------------------------------------------
+REGLAS IMPORTANTES
+------------------------------------------------------------
+- No prometas "salir primero en Google" ni resultados garantizados.
+  Habla de mejoras medibles: respuesta, fotos, score y reseñas.
+- Sustituye [ZONA] por tu zona real (Ancón, Lima, Terrassa...).
+- Si Meta rechaza el anuncio, cambia "gratis" por "sin coste" y evita
+  usar el logotipo de Google en la creatividad.
+- Responde los WhatsApp en menos de 5 minutos: Meta puntúa la
+  rapidez de respuesta y baja el coste del anuncio.

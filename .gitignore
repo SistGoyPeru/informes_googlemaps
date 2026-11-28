@@ -10,3 +10,5 @@ data/chrome_profile_basic/
 data/clients/
 .DS_Store
 Thumbs.db
+check_srv.ps1
+staticfiles/
