@@ -53184,6 +53184,1708 @@
   }
 },
 {
+  "model": "core.client",
+  "pk": 28,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/Restaurant+Las+Terrazas+de+Anc%C3%B3n/@-11.772892,-77.1813765,17z/data=!4m7!3m6!1s0x91067ff4759dcd01:0x85232bce42a7de3!8m2!3d-11.7737636!4d-77.1756976!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEKcmVzdGF1cmFudJoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VObWIxbzJla0pCRUFF4AEA-gEECAAQKg!16s%2Fg%2F11c1xcdp4c?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=b5006a8d-3201-4a52-8308-17b343188f92&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/Restaurant+Las+Terrazas+de+Anc%C3%B3n/@-11.772892,-77.1813765,17z/data=!4m6!3m5!1s0x91067ff4759dcd01:0x85232bce42a7de3!8m2!3d-11.7737636!4d-77.1756976!16s%2Fg%2F11c1xcdp4c?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJAc2ddfR_BpER430q5LwyUgg",
+    "name": "Restaurant Las Terrazas de Ancón",
+    "address": "a, de, 2 de Mayo 396, Ancón, Perú",
+    "country": "Perú",
+    "category": "",
+    "categories": [],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/Restaurant+Las+Terrazas+de+Anc%C3%B3n/@-11.772892,-77.1813765,17z/data=!4m7!3m6!1s0x91067ff4759dcd01:0x85232bce42a7de3!8m2!3d-11.7737636!4d-77.1756976!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEKcmVzdGF1cmFudJoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VObWIxbzJla0pCRUFF4AEA-gEECAAQKg!16s%2Fg%2F11c1xcdp4c?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=b5006a8d-3201-4a52-8308-17b343188f92&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/Restaurant+Las+Terrazas+de+Anc%C3%B3n/@-11.772892,-77.1813765,17z/data=!4m6!3m5!1s0x91067ff4759dcd01:0x85232bce42a7de3!8m2!3d-11.7737636!4d-77.1756976!16s%2Fg%2F11c1xcdp4c?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJAc2ddfR_BpER430q5LwyUgg",
+      "name": "Restaurant Las Terrazas de Ancón",
+      "address": "a, de, 2 de Mayo 396, Ancón, Perú",
+      "country": "Perú",
+      "category": "",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Ancón",
+      "hours": "sábado, De 9:30 a 20:00",
+      "phone": "+51 1 4833042",
+      "rating": 3.6,
+      "review_total": 136,
+      "rating_counts": {
+        "5": 50,
+        "4": 32,
+        "3": 22,
+        "2": 8,
+        "1": 24
+      },
+      "reviews": [
+        {
+          "author": "Veronica Alvarez",
+          "rating": 1.0,
+          "date": "2026-11-23",
+          "date_text": "hace 5 días",
+          "text": "Totalmente decepcionada de este lugar, siempre vamos a otra cevichria en Ancón, pero hoy quisimos probar en este local, se demoraron bastante en la atención y preparacion de los platillos, la chicha morada con un mínimo de dulce, el pulpo…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGUE0xY3phemxzUkcxcVpsb3RSVVphTkhoT1QzYxAB"
+        },
+        {
+          "author": "Restobar lamovida",
+          "rating": 3.0,
+          "date": "2026-10-29",
+          "date_text": "Hace un mes",
+          "text": "Fui a esta cevichería por recomendación. Tengo que rescatar que el ambiente es muy bueno y el servicio es excelente, los chicos súper atentos y amables desde que entras.…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ZNGFubHlhRWN0TkVabWRIcENUamhOWW0xZmNHYxAB"
+        },
+        {
+          "author": "Araccelli Zevallos",
+          "rating": 5.0,
+          "date": "2026-08-30",
+          "date_text": "Hace 3 meses",
+          "text": "A mí me gustó, pa qué decirles que no si sí, la comida deliciosa y muy buena vista. Un poco altos los precios, pero la ración es proporcional. Muy rico todo :)",
+          "owner_response": "Muchas gracias por su visita, es un placer recibirlos",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoUFNUZHNYMWhPTlVGdldsRlJRUzE0U1hRdGEwRRAB"
+        },
+        {
+          "author": "Gerardo Crispin",
+          "rating": 1.0,
+          "date": "2026-07-31",
+          "date_text": "Hace 4 meses",
+          "text": "La atención demora demasiado, esperamos mucho y encima se olvidaron de 1 pedido, todos terminamos de comer y aún no llegaba el dúo, también pedimos las ají y mayonesa y la chica dijo que se demoraba porque la estaban preparando en la…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Zd1VGRllkbVoyZW5aM1VEZFhUVE5ITW1wM04zYxAB"
+        },
+        {
+          "author": "Luis Antonio Vela Tuesta",
+          "rating": 1.0,
+          "date": "2026-05-02",
+          "date_text": "Hace 7 meses",
+          "text": "A pesar de no haber gente, el pedido demoró y un pedido no lo pasaron.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkV1owTTNaalp5VjJvMVUyNDFRVGRUY1ROME5XYxAB"
+        },
+        {
+          "author": "Jennifer Fernandez",
+          "rating": 3.0,
+          "date": "2026-05-02",
+          "date_text": "Hace 7 meses",
+          "text": "Buena sazón, muy rico ceviche pero a los de mi pareja y mi hermana les faltó salcita, eso sí tienes que hacer cola, demoran mucho en traer la comida... Pedimos bebida y el ceviche para cuando llegó el ceviche ya nos habiamos terminado la bebida.. Así que si van vayan temprano porque van a salir un poco tarde de ahí",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWeE1qTnliWEJFVjNGS2RXbFpTVXBvZEdGbFJsRRAB"
+        },
+        {
+          "author": "yanira alatrista",
+          "rating": 5.0,
+          "date": "2026-04-02",
+          "date_text": "Hace 8 meses",
+          "text": "Excelente todo! Muy rico. Súper recomendable",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 3,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ZMVQwUlhlRE0zVjAxcWQyUXpSR05VYUMxamRuYxAB"
+        },
+        {
+          "author": "JOSE BECERRA",
+          "rating": 3.0,
+          "date": "2026-04-02",
+          "date_text": "Hace 8 meses",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkMllYSlRORFp2ZWpocVQzSlhWakJyWWtScE5WRRAB"
+        },
+        {
+          "author": "Carlos Marigorda",
+          "rating": 5.0,
+          "date": "2026-04-02",
+          "date_text": "Fecha de edición: Hace 8 meses",
+          "text": "muy rico todo el lugar es muy agradable fresco y limpio.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJdXZ2NDh3RRAB"
+        },
+        {
+          "author": "Makanaki Gaaa",
+          "rating": 5.0,
+          "date": "2026-03-03",
+          "date_text": "Hace 9 meses",
+          "text": "Muy buena experiencia el lugar agradable buena variedad de platillos amamos las conchas, hay gente que veo que le parece caro si no pueden costearselo no opinen mejor de precio porque a mi me parece un precio barato buena vista buen a comida vuelvo cada que voy a Ancon excelente sigan asi",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xaE5Ib3pWRVZGUzBkb04zWXdhMGxwVlhjM1RYYxAB"
+        },
+        {
+          "author": "Flor Martinez",
+          "rating": 2.0,
+          "date": "2026-02-01",
+          "date_text": "Hace 10 meses",
+          "text": "Se demoraron 1 hora en traernos nuestro pedido. Si bien fue feriado, siento que la espera tampoco valió la pena. El arroz con mariscos estaba seco y con poco sabor, el chicharrón de pescado tampoco tenía un buen sabor, pero el ceviche estuvo aceptable. El ambiente estaba bonito, sin embargo la experiencia no fue agradable.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKYU4zWXRRblY1T0ZwTU0xRk1VMHcwUWxKVVRVRRAB"
+        },
+        {
+          "author": "Luis Hernandez",
+          "rating": 4.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Bonito ambiente en el 2do piso. La comida es agradable, fresco el pescado. Los precios un poco más caro del promedio, pero aceptable. Aceptan tarjeta y efectivo.",
+          "owner_response": "Muy Amable, muchas Gracias por visitarnos",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205cmVtVmxPVlJHYWpSUlluQmpPVmw0TFUxcFRrRRAB"
+        },
+        {
+          "author": "Jaime Perez",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Lo único bueno es la vista",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwcWJtbDJOR0ZQZW5kMFJXVkpWVTFPVWxKWFMzYxAB"
+        },
+        {
+          "author": "Nathan",
+          "rating": 4.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "De todos los restaurantes de Ancón (en mi opinión), es el que mejor sirve... Si, es un poco caro, pero, si, diría que es el mejor. Se ubica en un 2do piso, se ven bonitas las instalaciones y la brisa del mar es buena.",
+          "owner_response": "Muchas Gracias por su comentario y su visita lo esperamos pronto",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkeWFXeHlZbTFMVnpaaVJGUmxjV3A1TkVaR05tYxAB"
+        },
+        {
+          "author": "Diego Opcional",
+          "rating": 5.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Me gustó mucha la atención, servicial y el ambiente en las terrazas muy hermoso junto con el clima de playa.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsMFRrdHdhRFZKZURsbFJEVk5Na1pCU2twWWQwRRAB"
+        },
+        {
+          "author": "Me Summer",
+          "rating": 3.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "La comida se sentía recalentada, la atención muy tarifa y 0 amabilidad, el establecimiento es muy bonito, sin embargo no va acorde a la comida y atención.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VObTN6S3Fpdm9pcjd3RRAB"
+        },
+        {
+          "author": "FABRICIO MERA",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Los platos mal presentados, la parihuela sin sabor, la tenaza de cangrejo era del taman̈o de un fréjol, la jalea ni que decir. Todo 1 de 10.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNZdEs2a09BEAE"
+        },
+        {
+          "author": "SALVADOR MERA",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "La comida estaba buena,pero los baños parece que no lo limpian,están todos mojados.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNZdE9iM3lBRRAB"
+        },
+        {
+          "author": "Wilder M",
+          "rating": 4.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnTURvMk5xdzBnRRAB"
+        },
+        {
+          "author": "Guillermo Soto Castañeda",
+          "rating": 3.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnTURROVp1UlpREAE"
+        },
+        {
+          "author": "Bruce Rengifo",
+          "rating": 2.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Bonita vista, buena atención, mala comida.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNmb1o2ekJBEAE"
+        },
+        {
+          "author": "DANILO ALONZO DE LA CRUZ FERRUZO",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "Excelente atención, buen sabor, ambiente espacioso.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQzbE9yaWl3RRAB"
+        },
+        {
+          "author": "Ivanna",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURUODhXX3lBRRAB"
+        },
+        {
+          "author": "Eduardo Aponte Ramos",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "Excelente 👍…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNkOVo2QkRBEAE"
+        },
+        {
+          "author": "The_Duke Zmr",
+          "rating": 2.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "Vista buena atención mala ,comida maso menos",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNsZ2Q2WE1BEAE"
+        },
+        {
+          "author": "Ficho Biker",
+          "rating": 2.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "Comida horrible sin sabor, nunca me sentí tan estafado con la comida, porque mejor no piden la plata sin dar nada? Es como abrir la billetera por nada botando la plata… cobras por el local? Los servicios no hay que negar esta ok…. tu…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURKOXU2LUVnEAE"
+        },
+        {
+          "author": "Rodrigo Valer",
+          "rating": 4.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKaWRURnRBRRAB"
+        },
+        {
+          "author": "Josselyn Elias",
+          "rating": 1.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURoeWZpelFnEAE"
+        },
+        {
+          "author": "Julio Garcia",
+          "rating": 1.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "La peor experiencia y producto de comida marina que pude haber probado en toda mí existencia",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURoNGZfNzh3RRAB"
+        },
+        {
+          "author": "NELSON OVIDIO C Y",
+          "rating": 3.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "Buen sabor, pero demasiada demora para la atención... 1 hora.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNoMDhMRUxREAE"
+        },
+        {
+          "author": "H2017 A",
+          "rating": 3.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNocmJMRmJREAE"
+        },
+        {
+          "author": "CARLA MODESTA HUERTA CABANA",
+          "rating": 1.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNoNHBib1hnEAE"
+        },
+        {
+          "author": "María del Carmen Fajardo Ruiz",
+          "rating": 1.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "La comida pésima, fui por la recomendación de un amigo pero nunca se ha visto que en un trio marino para llevar se junten los platos en un taper, cuando por logica y criterio se sabe que el ceviche es un plato frío y el arroz con mariscos y…",
+          "owner_response": "",
+          "helpful_count": 2,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURCOU5IeEdREAE"
+        },
+        {
+          "author": "Fernando Aparicio",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "Muy buen restaurante para comer marino ceviche fresquito y en su punto y un lenguado frito buenazo. La comida criolla regular. Buenas vistas desde sus calzones y buena atención Lo recomiendo",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURCNUtxRW53RRAB"
+        },
+        {
+          "author": "kassandra santa maria barreda",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQteGVtcDVnRRAB"
+        },
+        {
+          "author": "Karim Mujica Risco",
+          "rating": 4.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQtbU1MeHp3RRAB"
+        },
+        {
+          "author": "Christian Millones",
+          "rating": 3.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "La comida es buena aunque algo cara.",
+          "owner_response": "Muchas Gracias por visitarnos, un placer atenderlo",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURldGQyNnZnRRAB"
+        },
+        {
+          "author": "Augusto Gonzales",
+          "rating": 1.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Pesima atencion y su sazon de la peor.... no vale su comida para lo que cobra...",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNlaFpmNHNnRRAB"
+        },
+        {
+          "author": "jimmy guevara",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Comida de calidad poco pero bueno Quede satisfecho. Recomendable",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNlMnVLWk1nEAE"
+        },
+        {
+          "author": "Leydi Gonzales Perez",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Fecha de edición: Hace 4 años",
+          "text": "Uno de los mejores puntos para comer en familia. El ceviche estuve fresco, con sabor y picante, me encantó. La vista y la brisa, dado que es una terraza lo hace un lugar placentero. Nos gustó mucho sin duda regresaremos.",
+          "owner_response": "Muchas Gracias, un placer atenderla...",
+          "helpful_count": 5,
+          "photo_count": 2,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR1cHY2XzJRRRAB"
+        },
+        {
+          "author": "Angel Israel",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Fecha de edición: Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURncG9LSTd3RRAB"
+        },
+        {
+          "author": "Brigitte Fernández",
+          "rating": 3.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Bonita vista, en sabor un 8/10 pero en presentación 5/10 y en atención 7/10. Podría mejorar los productos con los que prepara los platos.",
+          "owner_response": "Muchas Gracias",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN1a3R1S3BnRRAB"
+        },
+        {
+          "author": "Giancarlo Jair Guillen Garro",
+          "rating": 1.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Muy poquito me han dado , me han estafado, y me dieron mi ceviche con más ceb olla que pescado, y mi marisco me vino cm si fuera entrada xd :v que mal me fui cn hambre tmr pero tiene una bonita vista por eso mi 1 estrellita",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNtcTdYRER3EAE"
+        },
+        {
+          "author": "r marcelo",
+          "rating": 1.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNteHVIWlVnEAE"
+        },
+        {
+          "author": "ingrid villanueva chavez",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Recibí una atención muy amable y rápida. La vista y el ambiente son agradables. Mis favoritos: Arroz con mariscos y Lenguado a la plancha! Muy rico💯…",
+          "owner_response": "",
+          "helpful_count": 3,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURHamNQMzR3RRAB"
+        },
+        {
+          "author": "Jaqueline Tenorio Rafael",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Excelente atención y Rica comida se los recomiendo",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHbVppSE9nEAE"
+        },
+        {
+          "author": "Luis Alberto Celis Zevallos",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Un excelente restaurante familiar y exquisito",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHdnZiVVBBEAE"
+        },
+        {
+          "author": "victor levano lujan",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Demaciada buena atención y buena comida a muy buen precio",
+          "owner_response": "Un honor atenderlos",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHN3JxRkNBEAE"
+        },
+        {
+          "author": "Vanessa Gonzalez",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHcnZfa0JREAE"
+        },
+        {
+          "author": "estrella Sáenz",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Muchas gracias",
+          "owner_response": "Muchas gracias",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURHOXB1SnpnRRAB"
+        },
+        {
+          "author": "maria laura galindez",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHOW9Tbk5BEAE"
+        },
+        {
+          "author": "Yess Lorenzo",
+          "rating": 1.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Solo puede decir que una vista bonita hacia el puerto, pero la sazón y la presentación de los platos malisimos, No volvería a ir",
+          "owner_response": "",
+          "helpful_count": 4,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNHbmZPM0lBEAE"
+        },
+        {
+          "author": "Wilber Alfredo Bravo Iruri",
+          "rating": 4.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Buena comida y excelente atención.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNHX3ZUdzBBRRAB"
+        },
+        {
+          "author": "paulo Conde",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Buenazo",
+          "owner_response": "Gracias por su preferencia",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2bjctOWpBRRAB"
+        },
+        {
+          "author": "Siltravel Mauri",
+          "rating": 4.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Bonito lugar.. Excelente vista de la plaza.. El arroz con marisco rico el ceviche no me gusto mucho 😔la atención buena 😘…",
+          "owner_response": "Gracias por su visita y preferencia...",
+          "helpful_count": 4,
+          "photo_count": 11,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2ejRDU253RRAB"
+        },
+        {
+          "author": "Cristina Vásquez",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Buena atención, deliciosa comida, linda vista.",
+          "owner_response": "Gracias A Ud.",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2bzZlZTlnRRAB"
+        },
+        {
+          "author": "Erik",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "¡Tercera visita y la calidad de la comida y el servicio siguen siendo excelentes! ¡Buen trabajo!",
+          "owner_response": "Gracias",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ2OFBhc1hBEAE"
+        },
+        {
+          "author": "Blanca Chamorro",
+          "rating": 4.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "El ceviche es agradable",
+          "owner_response": "Muchas Gracias, encantados con su preferencia.",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2dS1URjVBRRAB"
+        },
+        {
+          "author": "Tamara Mc Gregor Noel",
+          "rating": 1.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Fue el peor restaurante de comida de mar. El arroz con mariscos sabía a puro ajo y el chupe de camarones no valía lo que venía. Si tienen la oportunidad de ir a otro lado háganlo",
+          "owner_response": "Lamentamos que no fue de su agrado. Pero la mayoría de clientes no comparte su apreciación",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2aTRqVDFBRRAB"
+        },
+        {
+          "author": "Nelson Ramirez Bueno",
+          "rating": 4.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Muchas Gracias",
+          "owner_response": "Muchas Gracias",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUM2MHFpSVJBEAE"
+        },
+        {
+          "author": "GIOVANNA MARISOL CHAVESTA NOE",
+          "rating": 1.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "El restaurante tiene buena vista pero su personal de atención es pésimo, no traen cubiertos, llega la comida fría y demora demasiado, no saben ni sumar bien la cuenta... Ni más!!!",
+          "owner_response": "Lamentamos el retraso y tomamos su experiencia para seguir mejorando",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2bU1HUzNnRRAB"
+        },
+        {
+          "author": "Pablo Manuel Aguilar Rivera",
+          "rating": 3.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "El sabor y textura de la comida no es como el año pasado que vine espero puedan mejorar",
+          "owner_response": "Gracias por la apreciación y el énfasis en que tuvo una mejor experiencia, lo esperamos para darle nuestro mejor trabajo como Ud. Ya conoce, seguiremos mejorando gracias a sus comentarios constructivos",
+          "helpful_count": 3,
+          "photo_count": 2,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNhcmE2c2VREAE"
+        },
+        {
+          "author": "Sofia Galloso",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNhbXFteC1RRRAB"
+        },
+        {
+          "author": "Ana Mejia",
+          "rating": 3.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Excelente ceviche, muy buena atención, a las tres ya se va acabando el almuerzo 😁…",
+          "owner_response": "Gracias por su preferencia, Muy agradecidos con su visita...",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURxejdITVlREAE"
+        },
+        {
+          "author": "ERICK OZTOLAZA",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Gracias",
+          "owner_response": "Gracias",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURLdU1fdGd3RRAB"
+        },
+        {
+          "author": "SOLO AMOR POR LA CULTURA",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN5OXBYVVJ3EAE"
+        },
+        {
+          "author": "Luz Medina",
+          "rating": 3.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Elevado precio para la sin sazón.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURTcDc3bHZBRRAB"
+        },
+        {
+          "author": "Jormery Briceño M.",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURTaW9PeW9BRRAB"
+        },
+        {
+          "author": "Ale Fian",
+          "rating": 4.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Buen lugar, comida moderable, atención agradable.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURpcVpHYS13RRAB"
+        },
+        {
+          "author": "Eric Cruzalegui Arellano",
+          "rating": 4.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "La vista es buena desde la terraza, de 6 platos pedidos 4 fueron buenos, creo que podrían mejor en la atención",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 4,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURpNk5DZU5BEAE"
+        },
+        {
+          "author": "Mercedes Julca",
+          "rating": 5.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "Me encantó la comida el único detalle que la cerveza es muy cara.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNpaTVmQVJBEAE"
+        },
+        {
+          "author": "Jenny Quispe",
+          "rating": 4.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "Buen lugar, buena comida y protocólos de prevención Covid 19. Muy bien!",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNpc19QRHNRRRAB"
+        },
+        {
+          "author": "Davis Velasquez",
+          "rating": 4.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "La comida estaba buena, el único problema es que el chupe estaba medio frió y en la parte del balcón casi cerca a la muni corre demasiado aire",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNpM0tyaUNBEAE"
+        },
+        {
+          "author": "Martin Garcia",
+          "rating": 5.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "Exelente atención y muy rico y sabrosa la comida mi familia se quedo contentos muy bueno",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNpdU1ydVVnEAE"
+        },
+        {
+          "author": "Eddison Duran",
+          "rating": 4.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "En cuanto a comida muy bueno, el chupe de pescado contundente, el arroz chaufa de mariscos bien servido y de buena sabor, conchitas a la parmesana muy buena pero ligeramente saladas pero igual sabrosas, la atención un poco lenta debido a que preparan el plato en el momento y habia muchas personas esperando",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNDNlBha1RBEAE"
+        },
+        {
+          "author": "BRO SHIRO",
+          "rating": 5.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "Este local es bastante aceptable para celebraciones y reuniones tanto familiares y de trabajo, aceptables platos y acorde al precio, hecho para la gente alegre que gustan de celebraciones, la atención es buena así como la limpieza.",
+          "owner_response": "",
+          "helpful_count": 3,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURza3FQa05BEAE"
+        },
+        {
+          "author": "carlos correa",
+          "rating": 1.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "Bonita vista pero la relación sabor cantidad y precio nada q ver, el sabor no es tan bueno, el arroz con mariscos demasiado condimentado, la cantidad no es un plato para 32 soles, para completar la atención muy demorada a pesar de estar…",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNzamRqZHJnRRAB"
+        },
+        {
+          "author": "Israel Calmet",
+          "rating": 2.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "Buena ubicación, pésima comidad",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURNNW9xUUVnEAE"
+        },
+        {
+          "author": "Emilio Faucet",
+          "rating": 5.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNNLTdyQXBnRRAB"
+        },
+        {
+          "author": "alonso esquerre acevedo",
+          "rating": 5.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "Muy buena atención, buen ambiente",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNNMDktckNnEAE"
+        },
+        {
+          "author": "leonel marquina",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Buena vista, cálido y rico 👍🏻…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 2,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQwNmUtU01BEAE"
+        },
+        {
+          "author": "Wilder Flores Capillo",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQwbHByX19RRRAB"
+        },
+        {
+          "author": "Ricardo Alarcon",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Si buscan un agradable y buen trato, pues este lugar es ideal. Con vista al parque de Ancon y la playa, un rico viento en septiembre pero con un cálido abrigo (mantita) que te ofrecen gratis ayuda a pasar tu estadía. La comida fresca y a…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMwa2NIUjV3RRAB"
+        },
+        {
+          "author": "Alicia MC",
+          "rating": 3.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Rico pero me gustaría que tengan más frescos sus alimentos",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURVNDQzVFN3EAE"
+        },
+        {
+          "author": "luis ricardo muñante meneses",
+          "rating": 4.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURVc0x1OXhnRRAB"
+        },
+        {
+          "author": "Oscar Eduardo Alcalde Medina",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Buena calidad y tambien su atencion",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNVNDhxU1B3EAE"
+        },
+        {
+          "author": "Cèsar Balarezo",
+          "rating": 1.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Restaurante",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURrZzRYdGhRRRAB"
+        },
+        {
+          "author": "Melita Vasquez",
+          "rating": 4.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURrbGV5cnlBRRAB"
+        },
+        {
+          "author": "Henry Rojas",
+          "rating": 3.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURrMllxd3VnRRAB"
+        },
+        {
+          "author": "Monica Luz Ayala Llalleri",
+          "rating": 4.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURZZ3QtTjRBRRAB"
+        },
+        {
+          "author": "Jacinto Hidalgo Muñoz",
+          "rating": 3.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNZNjZ2TFB3EAE"
+        },
+        {
+          "author": "Michael Hinojosa Vilchez",
+          "rating": 1.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Buena vista, aparte de ello la comida no tiene buen sabor, no es lo que uno espera, la parihuela no tenía sabor, era insípida, y para espesar tenía mandioca que se notaba, nada de mariscos, uno espera encontrar un concentrado de mariscos,…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 2,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNZaTlUZmdRRRAB"
+        },
+        {
+          "author": "Jessica Romero",
+          "rating": 4.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURvN0lmMWJREAE"
+        },
+        {
+          "author": "Jeff Huarcaya",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Buen sitio",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNvcy1lcHlBRRAB"
+        },
+        {
+          "author": "antonio carasas",
+          "rating": 1.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Solo el local es bonito la comida es muy mala...la fuente familiar de cebiche con chicharron salado dicen que es cojinova pero dificil de creer horrible sin sabor",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNvdmUzOVdREAE"
+        },
+        {
+          "author": "Carlos Santisteban Laura",
+          "rating": 3.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Agradable, se demoran mucho",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNvNnVPN1JBEAE"
+        },
+        {
+          "author": "J.M. J.O.",
+          "rating": 1.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Tremenda ESTAFA. Pedimos un trío de 60so y de lejos la peor comida marina que he probado. El arroz con mariscos con sabor a ají especial, el ceviche y el chicharrón sin sabor. La chicha de sobre. La leche de tigre, un punto aparte, fue una…",
+          "owner_response": "",
+          "helpful_count": 2,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURJcjRyMkpREAE"
+        },
+        {
+          "author": "miguel Marigorda Galloso",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJMDRpaGxRRRAB"
+        },
+        {
+          "author": "Liz Morales",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Excelente",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURJcmRYOFdnEAE"
+        },
+        {
+          "author": "javier alexander rojas paredes",
+          "rating": 3.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJLXRhVDhnRRAB"
+        },
+        {
+          "author": "Giussepi Mazzotti del Aguila",
+          "rating": 3.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "La comida es buena, pero en una comparación Precio vs. Cantidad no compensa. Además en mi cuenta me quisieron inflar un 20% si no reviso me cobraban más, por lo demás todo bien",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJLW9iZzhBRRAB"
+        },
+        {
+          "author": "OSIVAN DUVAR",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Excelente",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJM0ttdTZnRRAB"
+        },
+        {
+          "author": "Leonardo Romero",
+          "rating": 3.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "Bonito paisaje, pero me sirvieron un ceviche guardado en la refrigeración ... Sin sabor",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNJZ2R2bmdBRRAB"
+        },
+        {
+          "author": "Cesar Augusto Leon Pulache",
+          "rating": 2.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR3ai1DOWVREAE"
+        },
+        {
+          "author": "Leonardo Romero",
+          "rating": 2.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "Mejor El Renso",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3cjRyaFlBEAE"
+        },
+        {
+          "author": "Luis Manuel Chuquillanqui Huaman",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNBZzgtZkt3EAE"
+        },
+        {
+          "author": "Betsabet Portal Loaiza",
+          "rating": 4.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURRMHBxc2d3RRAB"
+        },
+        {
+          "author": "Eric ponce",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3OXVha0JnEAE"
+        },
+        {
+          "author": "Pedro Orlando Lenci Pizarro",
+          "rating": 3.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNnMTdDN2JnEAE"
+        },
+        {
+          "author": "Ede Arcayo",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "Playa Ancón",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 11,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3ajZlYUtBEAE"
+        },
+        {
+          "author": "Romulo Eduardo Morales Aguirre",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRcVktOVBBEAE"
+        },
+        {
+          "author": "Daniel Cazorla",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURnOWFUeTFBRRAB"
+        },
+        {
+          "author": "Charly Calle",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "Buena atención, excelente vista",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURnZ0l1UGlnRRAB"
+        },
+        {
+          "author": "Luis Salazar vargas (Luis)",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURBNzRYYmpnRRAB"
+        },
+        {
+          "author": "Dayanna Sanchez Calzada",
+          "rating": 4.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURnX2UzVndRRRAB"
+        },
+        {
+          "author": "Deimi Gaudilia Cabello Llanos",
+          "rating": 1.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNndkpYakRnEAE"
+        },
+        {
+          "author": "Juan Aparcana",
+          "rating": 4.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "Buen servicio y sabor, comida fresca !!",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3dTVlYmJBEAE"
+        },
+        {
+          "author": "Ginoluis Chingaguerrro",
+          "rating": 3.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRNXNIZEJ3EAE"
+        },
+        {
+          "author": "Christian Morales",
+          "rating": 4.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNRcF8ydDFRRRAB"
+        },
+        {
+          "author": "Tanea Campos",
+          "rating": 1.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNBek03bTl3RRAB"
+        },
+        {
+          "author": "Rosa Peredo",
+          "rating": 4.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRLVp2NlJ3EAE"
+        },
+        {
+          "author": "Diego Antonio Díaz Gómez",
+          "rating": 4.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNnXzlhTEhBEAE"
+        },
+        {
+          "author": "gabriel Srt",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURBc095bkh3EAE"
+        },
+        {
+          "author": "Nilton Amaya",
+          "rating": 4.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNncHRlajh3RRAB"
+        },
+        {
+          "author": "puerto 39",
+          "rating": 4.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "Excelente lugar y atención",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURRcmM2QW1BRRAB"
+        },
+        {
+          "author": "Jose Castro",
+          "rating": 4.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "El segundo piso con vista al mar y la plaza",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNRcmMySi1BRRAB"
+        },
+        {
+          "author": "Paulo Juarez",
+          "rating": 4.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "Muy buena comida y acogedor",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRdXZlSkh3EAE"
+        },
+        {
+          "author": "martin DQ",
+          "rating": 2.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "bien.",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN3aF9TVWh3RRAB"
+        },
+        {
+          "author": "Carlos Emilio Galloso Suruchaqui",
+          "rating": 5.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "Muy buena comida. exelente atencion y buena vista hacia el mar.",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNBaHZYTTRRRRAB"
+        },
+        {
+          "author": "El Centinela Tzofeh",
+          "rating": 4.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURBekpDYWR3EAE"
+        },
+        {
+          "author": "Miguel Morales",
+          "rating": 4.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "Buena comida",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3ejUyX2ZREAE"
+        },
+        {
+          "author": "Mary Castro Traductora",
+          "rating": 4.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "El restaurante está en medio de la plaza de Ancon, muy fácil de llegar y su comida es rica. Los precios están sobre los 30 soles a mayo del 2017. Por la vista y limpieza está bien.",
+          "owner_response": "",
+          "helpful_count": 2,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNBbllMdTRBRRAB"
+        },
+        {
+          "author": "Carolina Grimaldo",
+          "rating": 4.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "Platos ricos, el lugar es bonito las mesas están en el balcón, los precios son un poco altos pero lo vale.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 2,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRb2UtSENnEAE"
+        },
+        {
+          "author": "Yuri Zambrano",
+          "rating": 3.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "Económico",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURnX19icGV3EAE"
+        },
+        {
+          "author": "Erick Alessandro Fernández Mestanza (ShaZal)",
+          "rating": 5.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURna0xYLV9RRRAB"
+        },
+        {
+          "author": "Luis Cordova Aldana",
+          "rating": 1.0,
+          "date": "2016-11-30",
+          "date_text": "Hace 10 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURna2FQUUJnEAE"
+        }
+      ],
+      "photo_total": 4,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSK-flCzJM60ptG2oM36XSW-EUwaaNYIKhI-wV5jRcB-mg68tWcpDsyZz9JZGvcnM8Mqh0Mzmqadq0n1B_hsLsClcgsJS1IvBXWpvfqOpZ8HPcOh5jY75xTTjYC1JHGyueaMTgNu6BbNQ=w600-h450-p-k-no",
+      "limited": false
+    },
+    "hours": "sábado, De 9:30 a 20:00",
+    "phone": "+51 1 4833042",
+    "rating": 3.6,
+    "review_total": 136,
+    "rating_counts": {
+      "5": 50,
+      "4": 32,
+      "3": 22,
+      "2": 8,
+      "1": 24
+    },
+    "photo_total": 4,
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSK-flCzJM60ptG2oM36XSW-EUwaaNYIKhI-wV5jRcB-mg68tWcpDsyZz9JZGvcnM8Mqh0Mzmqadq0n1B_hsLsClcgsJS1IvBXWpvfqOpZ8HPcOh5jY75xTTjYC1JHGyueaMTgNu6BbNQ=w600-h450-p-k-no",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-28T19:41:40.373Z",
+    "updated_at": "2026-11-28T19:41:40.373Z"
+  }
+},
+{
   "model": "core.review",
   "pk": 7,
   "fields": {
@@ -131841,6 +133543,2454 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-28T19:35:45.278Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10288,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGUE0xY3phemxzUkcxcVpsb3RSVVphTkhoT1QzYxAB",
+    "author": "Veronica Alvarez",
+    "rating": 1,
+    "date": "2026-11-23",
+    "date_text": "hace 5 días",
+    "text": "Totalmente decepcionada de este lugar, siempre vamos a otra cevichria en Ancón, pero hoy quisimos probar en este local, se demoraron bastante en la atención y preparacion de los platillos, la chicha morada con un mínimo de dulce, el pulpo…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10289,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ZNGFubHlhRWN0TkVabWRIcENUamhOWW0xZmNHYxAB",
+    "author": "Restobar lamovida",
+    "rating": 3,
+    "date": "2026-10-29",
+    "date_text": "Hace un mes",
+    "text": "Fui a esta cevichería por recomendación. Tengo que rescatar que el ambiente es muy bueno y el servicio es excelente, los chicos súper atentos y amables desde que entras.…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10290,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoUFNUZHNYMWhPTlVGdldsRlJRUzE0U1hRdGEwRRAB",
+    "author": "Araccelli Zevallos",
+    "rating": 5,
+    "date": "2026-08-30",
+    "date_text": "Hace 3 meses",
+    "text": "A mí me gustó, pa qué decirles que no si sí, la comida deliciosa y muy buena vista. Un poco altos los precios, pero la ración es proporcional. Muy rico todo :)",
+    "owner_response": "Muchas gracias por su visita, es un placer recibirlos",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10291,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Zd1VGRllkbVoyZW5aM1VEZFhUVE5ITW1wM04zYxAB",
+    "author": "Gerardo Crispin",
+    "rating": 1,
+    "date": "2026-07-31",
+    "date_text": "Hace 4 meses",
+    "text": "La atención demora demasiado, esperamos mucho y encima se olvidaron de 1 pedido, todos terminamos de comer y aún no llegaba el dúo, también pedimos las ají y mayonesa y la chica dijo que se demoraba porque la estaban preparando en la…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10292,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkV1owTTNaalp5VjJvMVUyNDFRVGRUY1ROME5XYxAB",
+    "author": "Luis Antonio Vela Tuesta",
+    "rating": 1,
+    "date": "2026-05-02",
+    "date_text": "Hace 7 meses",
+    "text": "A pesar de no haber gente, el pedido demoró y un pedido no lo pasaron.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10293,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWeE1qTnliWEJFVjNGS2RXbFpTVXBvZEdGbFJsRRAB",
+    "author": "Jennifer Fernandez",
+    "rating": 3,
+    "date": "2026-05-02",
+    "date_text": "Hace 7 meses",
+    "text": "Buena sazón, muy rico ceviche pero a los de mi pareja y mi hermana les faltó salcita, eso sí tienes que hacer cola, demoran mucho en traer la comida... Pedimos bebida y el ceviche para cuando llegó el ceviche ya nos habiamos terminado la bebida.. Así que si van vayan temprano porque van a salir un poco tarde de ahí",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10294,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ZMVQwUlhlRE0zVjAxcWQyUXpSR05VYUMxamRuYxAB",
+    "author": "yanira alatrista",
+    "rating": 5,
+    "date": "2026-04-02",
+    "date_text": "Hace 8 meses",
+    "text": "Excelente todo! Muy rico. Súper recomendable",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 3,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10295,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkMllYSlRORFp2ZWpocVQzSlhWakJyWWtScE5WRRAB",
+    "author": "JOSE BECERRA",
+    "rating": 3,
+    "date": "2026-04-02",
+    "date_text": "Hace 8 meses",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10296,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJdXZ2NDh3RRAB",
+    "author": "Carlos Marigorda",
+    "rating": 5,
+    "date": "2026-04-02",
+    "date_text": "Fecha de edición: Hace 8 meses",
+    "text": "muy rico todo el lugar es muy agradable fresco y limpio.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10297,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xaE5Ib3pWRVZGUzBkb04zWXdhMGxwVlhjM1RYYxAB",
+    "author": "Makanaki Gaaa",
+    "rating": 5,
+    "date": "2026-03-03",
+    "date_text": "Hace 9 meses",
+    "text": "Muy buena experiencia el lugar agradable buena variedad de platillos amamos las conchas, hay gente que veo que le parece caro si no pueden costearselo no opinen mejor de precio porque a mi me parece un precio barato buena vista buen a comida vuelvo cada que voy a Ancon excelente sigan asi",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10298,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKYU4zWXRRblY1T0ZwTU0xRk1VMHcwUWxKVVRVRRAB",
+    "author": "Flor Martinez",
+    "rating": 2,
+    "date": "2026-02-01",
+    "date_text": "Hace 10 meses",
+    "text": "Se demoraron 1 hora en traernos nuestro pedido. Si bien fue feriado, siento que la espera tampoco valió la pena. El arroz con mariscos estaba seco y con poco sabor, el chicharrón de pescado tampoco tenía un buen sabor, pero el ceviche estuvo aceptable. El ambiente estaba bonito, sin embargo la experiencia no fue agradable.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10299,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205cmVtVmxPVlJHYWpSUlluQmpPVmw0TFUxcFRrRRAB",
+    "author": "Luis Hernandez",
+    "rating": 4,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Bonito ambiente en el 2do piso. La comida es agradable, fresco el pescado. Los precios un poco más caro del promedio, pero aceptable. Aceptan tarjeta y efectivo.",
+    "owner_response": "Muy Amable, muchas Gracias por visitarnos",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10300,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwcWJtbDJOR0ZQZW5kMFJXVkpWVTFPVWxKWFMzYxAB",
+    "author": "Jaime Perez",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Lo único bueno es la vista",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10301,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkeWFXeHlZbTFMVnpaaVJGUmxjV3A1TkVaR05tYxAB",
+    "author": "Nathan",
+    "rating": 4,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "De todos los restaurantes de Ancón (en mi opinión), es el que mejor sirve... Si, es un poco caro, pero, si, diría que es el mejor. Se ubica en un 2do piso, se ven bonitas las instalaciones y la brisa del mar es buena.",
+    "owner_response": "Muchas Gracias por su comentario y su visita lo esperamos pronto",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10302,
+  "fields": {
+    "client": 28,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsMFRrdHdhRFZKZURsbFJEVk5Na1pCU2twWWQwRRAB",
+    "author": "Diego Opcional",
+    "rating": 5,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Me gustó mucha la atención, servicial y el ambiente en las terrazas muy hermoso junto con el clima de playa.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10303,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VObTN6S3Fpdm9pcjd3RRAB",
+    "author": "Me Summer",
+    "rating": 3,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "La comida se sentía recalentada, la atención muy tarifa y 0 amabilidad, el establecimiento es muy bonito, sin embargo no va acorde a la comida y atención.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10304,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNZdEs2a09BEAE",
+    "author": "FABRICIO MERA",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Los platos mal presentados, la parihuela sin sabor, la tenaza de cangrejo era del taman̈o de un fréjol, la jalea ni que decir. Todo 1 de 10.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10305,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNZdE9iM3lBRRAB",
+    "author": "SALVADOR MERA",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "La comida estaba buena,pero los baños parece que no lo limpian,están todos mojados.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10306,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTURvMk5xdzBnRRAB",
+    "author": "Wilder M",
+    "rating": 4,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10307,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnTURROVp1UlpREAE",
+    "author": "Guillermo Soto Castañeda",
+    "rating": 3,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10308,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNmb1o2ekJBEAE",
+    "author": "Bruce Rengifo",
+    "rating": 2,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Bonita vista, buena atención, mala comida.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10309,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQzbE9yaWl3RRAB",
+    "author": "DANILO ALONZO DE LA CRUZ FERRUZO",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "Excelente atención, buen sabor, ambiente espacioso.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10310,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURUODhXX3lBRRAB",
+    "author": "Ivanna",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.377Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10311,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNkOVo2QkRBEAE",
+    "author": "Eduardo Aponte Ramos",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "Excelente 👍…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10312,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNsZ2Q2WE1BEAE",
+    "author": "The_Duke Zmr",
+    "rating": 2,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "Vista buena atención mala ,comida maso menos",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10313,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURKOXU2LUVnEAE",
+    "author": "Ficho Biker",
+    "rating": 2,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "Comida horrible sin sabor, nunca me sentí tan estafado con la comida, porque mejor no piden la plata sin dar nada? Es como abrir la billetera por nada botando la plata… cobras por el local? Los servicios no hay que negar esta ok…. tu…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10314,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKaWRURnRBRRAB",
+    "author": "Rodrigo Valer",
+    "rating": 4,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10315,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURoeWZpelFnEAE",
+    "author": "Josselyn Elias",
+    "rating": 1,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10316,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURoNGZfNzh3RRAB",
+    "author": "Julio Garcia",
+    "rating": 1,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "La peor experiencia y producto de comida marina que pude haber probado en toda mí existencia",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10317,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNoMDhMRUxREAE",
+    "author": "NELSON OVIDIO C Y",
+    "rating": 3,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "Buen sabor, pero demasiada demora para la atención... 1 hora.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10318,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNocmJMRmJREAE",
+    "author": "H2017 A",
+    "rating": 3,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10319,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNoNHBib1hnEAE",
+    "author": "CARLA MODESTA HUERTA CABANA",
+    "rating": 1,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10320,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURCOU5IeEdREAE",
+    "author": "María del Carmen Fajardo Ruiz",
+    "rating": 1,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "La comida pésima, fui por la recomendación de un amigo pero nunca se ha visto que en un trio marino para llevar se junten los platos en un taper, cuando por logica y criterio se sabe que el ceviche es un plato frío y el arroz con mariscos y…",
+    "owner_response": "",
+    "helpful_count": 2,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10321,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURCNUtxRW53RRAB",
+    "author": "Fernando Aparicio",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "Muy buen restaurante para comer marino ceviche fresquito y en su punto y un lenguado frito buenazo. La comida criolla regular. Buenas vistas desde sus calzones y buena atención Lo recomiendo",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10322,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQteGVtcDVnRRAB",
+    "author": "kassandra santa maria barreda",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10323,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQtbU1MeHp3RRAB",
+    "author": "Karim Mujica Risco",
+    "rating": 4,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10324,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURldGQyNnZnRRAB",
+    "author": "Christian Millones",
+    "rating": 3,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "La comida es buena aunque algo cara.",
+    "owner_response": "Muchas Gracias por visitarnos, un placer atenderlo",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10325,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNlaFpmNHNnRRAB",
+    "author": "Augusto Gonzales",
+    "rating": 1,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Pesima atencion y su sazon de la peor.... no vale su comida para lo que cobra...",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10326,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNlMnVLWk1nEAE",
+    "author": "jimmy guevara",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Comida de calidad poco pero bueno Quede satisfecho. Recomendable",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10327,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR1cHY2XzJRRRAB",
+    "author": "Leydi Gonzales Perez",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Fecha de edición: Hace 4 años",
+    "text": "Uno de los mejores puntos para comer en familia. El ceviche estuve fresco, con sabor y picante, me encantó. La vista y la brisa, dado que es una terraza lo hace un lugar placentero. Nos gustó mucho sin duda regresaremos.",
+    "owner_response": "Muchas Gracias, un placer atenderla...",
+    "helpful_count": 5,
+    "photo_count": 2,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10328,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURncG9LSTd3RRAB",
+    "author": "Angel Israel",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Fecha de edición: Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10329,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN1a3R1S3BnRRAB",
+    "author": "Brigitte Fernández",
+    "rating": 3,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Bonita vista, en sabor un 8/10 pero en presentación 5/10 y en atención 7/10. Podría mejorar los productos con los que prepara los platos.",
+    "owner_response": "Muchas Gracias",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10330,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNtcTdYRER3EAE",
+    "author": "Giancarlo Jair Guillen Garro",
+    "rating": 1,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Muy poquito me han dado , me han estafado, y me dieron mi ceviche con más ceb olla que pescado, y mi marisco me vino cm si fuera entrada xd :v que mal me fui cn hambre tmr pero tiene una bonita vista por eso mi 1 estrellita",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10331,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNteHVIWlVnEAE",
+    "author": "r marcelo",
+    "rating": 1,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10332,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURHamNQMzR3RRAB",
+    "author": "ingrid villanueva chavez",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Recibí una atención muy amable y rápida. La vista y el ambiente son agradables. Mis favoritos: Arroz con mariscos y Lenguado a la plancha! Muy rico💯…",
+    "owner_response": "",
+    "helpful_count": 3,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10333,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHbVppSE9nEAE",
+    "author": "Jaqueline Tenorio Rafael",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Excelente atención y Rica comida se los recomiendo",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10334,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHdnZiVVBBEAE",
+    "author": "Luis Alberto Celis Zevallos",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Un excelente restaurante familiar y exquisito",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10335,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHN3JxRkNBEAE",
+    "author": "victor levano lujan",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Demaciada buena atención y buena comida a muy buen precio",
+    "owner_response": "Un honor atenderlos",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10336,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHcnZfa0JREAE",
+    "author": "Vanessa Gonzalez",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10337,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURHOXB1SnpnRRAB",
+    "author": "estrella Sáenz",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Muchas gracias",
+    "owner_response": "Muchas gracias",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10338,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHOW9Tbk5BEAE",
+    "author": "maria laura galindez",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10339,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNHbmZPM0lBEAE",
+    "author": "Yess Lorenzo",
+    "rating": 1,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Solo puede decir que una vista bonita hacia el puerto, pero la sazón y la presentación de los platos malisimos, No volvería a ir",
+    "owner_response": "",
+    "helpful_count": 4,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10340,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNHX3ZUdzBBRRAB",
+    "author": "Wilber Alfredo Bravo Iruri",
+    "rating": 4,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Buena comida y excelente atención.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10341,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2bjctOWpBRRAB",
+    "author": "paulo Conde",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Buenazo",
+    "owner_response": "Gracias por su preferencia",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10342,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2ejRDU253RRAB",
+    "author": "Siltravel Mauri",
+    "rating": 4,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Bonito lugar.. Excelente vista de la plaza.. El arroz con marisco rico el ceviche no me gusto mucho 😔la atención buena 😘…",
+    "owner_response": "Gracias por su visita y preferencia...",
+    "helpful_count": 4,
+    "photo_count": 11,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10343,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2bzZlZTlnRRAB",
+    "author": "Cristina Vásquez",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Buena atención, deliciosa comida, linda vista.",
+    "owner_response": "Gracias A Ud.",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10344,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ2OFBhc1hBEAE",
+    "author": "Erik",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "¡Tercera visita y la calidad de la comida y el servicio siguen siendo excelentes! ¡Buen trabajo!",
+    "owner_response": "Gracias",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10345,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2dS1URjVBRRAB",
+    "author": "Blanca Chamorro",
+    "rating": 4,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "El ceviche es agradable",
+    "owner_response": "Muchas Gracias, encantados con su preferencia.",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10346,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2aTRqVDFBRRAB",
+    "author": "Tamara Mc Gregor Noel",
+    "rating": 1,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Fue el peor restaurante de comida de mar. El arroz con mariscos sabía a puro ajo y el chupe de camarones no valía lo que venía. Si tienen la oportunidad de ir a otro lado háganlo",
+    "owner_response": "Lamentamos que no fue de su agrado. Pero la mayoría de clientes no comparte su apreciación",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10347,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUM2MHFpSVJBEAE",
+    "author": "Nelson Ramirez Bueno",
+    "rating": 4,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Muchas Gracias",
+    "owner_response": "Muchas Gracias",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10348,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2bU1HUzNnRRAB",
+    "author": "GIOVANNA MARISOL CHAVESTA NOE",
+    "rating": 1,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "El restaurante tiene buena vista pero su personal de atención es pésimo, no traen cubiertos, llega la comida fría y demora demasiado, no saben ni sumar bien la cuenta... Ni más!!!",
+    "owner_response": "Lamentamos el retraso y tomamos su experiencia para seguir mejorando",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10349,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNhcmE2c2VREAE",
+    "author": "Pablo Manuel Aguilar Rivera",
+    "rating": 3,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "El sabor y textura de la comida no es como el año pasado que vine espero puedan mejorar",
+    "owner_response": "Gracias por la apreciación y el énfasis en que tuvo una mejor experiencia, lo esperamos para darle nuestro mejor trabajo como Ud. Ya conoce, seguiremos mejorando gracias a sus comentarios constructivos",
+    "helpful_count": 3,
+    "photo_count": 2,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10350,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNhbXFteC1RRRAB",
+    "author": "Sofia Galloso",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10351,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURxejdITVlREAE",
+    "author": "Ana Mejia",
+    "rating": 3,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Excelente ceviche, muy buena atención, a las tres ya se va acabando el almuerzo 😁…",
+    "owner_response": "Gracias por su preferencia, Muy agradecidos con su visita...",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10352,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURLdU1fdGd3RRAB",
+    "author": "ERICK OZTOLAZA",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Gracias",
+    "owner_response": "Gracias",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10353,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN5OXBYVVJ3EAE",
+    "author": "SOLO AMOR POR LA CULTURA",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10354,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURTcDc3bHZBRRAB",
+    "author": "Luz Medina",
+    "rating": 3,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Elevado precio para la sin sazón.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10355,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURTaW9PeW9BRRAB",
+    "author": "Jormery Briceño M.",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10356,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURpcVpHYS13RRAB",
+    "author": "Ale Fian",
+    "rating": 4,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Buen lugar, comida moderable, atención agradable.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10357,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURpNk5DZU5BEAE",
+    "author": "Eric Cruzalegui Arellano",
+    "rating": 4,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "La vista es buena desde la terraza, de 6 platos pedidos 4 fueron buenos, creo que podrían mejor en la atención",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 4,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10358,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNpaTVmQVJBEAE",
+    "author": "Mercedes Julca",
+    "rating": 5,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "Me encantó la comida el único detalle que la cerveza es muy cara.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10359,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNpc19QRHNRRRAB",
+    "author": "Jenny Quispe",
+    "rating": 4,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "Buen lugar, buena comida y protocólos de prevención Covid 19. Muy bien!",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10360,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNpM0tyaUNBEAE",
+    "author": "Davis Velasquez",
+    "rating": 4,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "La comida estaba buena, el único problema es que el chupe estaba medio frió y en la parte del balcón casi cerca a la muni corre demasiado aire",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10361,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNpdU1ydVVnEAE",
+    "author": "Martin Garcia",
+    "rating": 5,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "Exelente atención y muy rico y sabrosa la comida mi familia se quedo contentos muy bueno",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10362,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNDNlBha1RBEAE",
+    "author": "Eddison Duran",
+    "rating": 4,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "En cuanto a comida muy bueno, el chupe de pescado contundente, el arroz chaufa de mariscos bien servido y de buena sabor, conchitas a la parmesana muy buena pero ligeramente saladas pero igual sabrosas, la atención un poco lenta debido a que preparan el plato en el momento y habia muchas personas esperando",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10363,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURza3FQa05BEAE",
+    "author": "BRO SHIRO",
+    "rating": 5,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "Este local es bastante aceptable para celebraciones y reuniones tanto familiares y de trabajo, aceptables platos y acorde al precio, hecho para la gente alegre que gustan de celebraciones, la atención es buena así como la limpieza.",
+    "owner_response": "",
+    "helpful_count": 3,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10364,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNzamRqZHJnRRAB",
+    "author": "carlos correa",
+    "rating": 1,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "Bonita vista pero la relación sabor cantidad y precio nada q ver, el sabor no es tan bueno, el arroz con mariscos demasiado condimentado, la cantidad no es un plato para 32 soles, para completar la atención muy demorada a pesar de estar…",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10365,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURNNW9xUUVnEAE",
+    "author": "Israel Calmet",
+    "rating": 2,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "Buena ubicación, pésima comidad",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10366,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNNLTdyQXBnRRAB",
+    "author": "Emilio Faucet",
+    "rating": 5,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10367,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNNMDktckNnEAE",
+    "author": "alonso esquerre acevedo",
+    "rating": 5,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "Muy buena atención, buen ambiente",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10368,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQwNmUtU01BEAE",
+    "author": "leonel marquina",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Buena vista, cálido y rico 👍🏻…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 2,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10369,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQwbHByX19RRRAB",
+    "author": "Wilder Flores Capillo",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10370,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMwa2NIUjV3RRAB",
+    "author": "Ricardo Alarcon",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Si buscan un agradable y buen trato, pues este lugar es ideal. Con vista al parque de Ancon y la playa, un rico viento en septiembre pero con un cálido abrigo (mantita) que te ofrecen gratis ayuda a pasar tu estadía. La comida fresca y a…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10371,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURVNDQzVFN3EAE",
+    "author": "Alicia MC",
+    "rating": 3,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Rico pero me gustaría que tengan más frescos sus alimentos",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10372,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURVc0x1OXhnRRAB",
+    "author": "luis ricardo muñante meneses",
+    "rating": 4,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10373,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNVNDhxU1B3EAE",
+    "author": "Oscar Eduardo Alcalde Medina",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Buena calidad y tambien su atencion",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10374,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURrZzRYdGhRRRAB",
+    "author": "Cèsar Balarezo",
+    "rating": 1,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Restaurante",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10375,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURrbGV5cnlBRRAB",
+    "author": "Melita Vasquez",
+    "rating": 4,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10376,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURrMllxd3VnRRAB",
+    "author": "Henry Rojas",
+    "rating": 3,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10377,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURZZ3QtTjRBRRAB",
+    "author": "Monica Luz Ayala Llalleri",
+    "rating": 4,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10378,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNZNjZ2TFB3EAE",
+    "author": "Jacinto Hidalgo Muñoz",
+    "rating": 3,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10379,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNZaTlUZmdRRRAB",
+    "author": "Michael Hinojosa Vilchez",
+    "rating": 1,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Buena vista, aparte de ello la comida no tiene buen sabor, no es lo que uno espera, la parihuela no tenía sabor, era insípida, y para espesar tenía mandioca que se notaba, nada de mariscos, uno espera encontrar un concentrado de mariscos,…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 2,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10380,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURvN0lmMWJREAE",
+    "author": "Jessica Romero",
+    "rating": 4,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10381,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNvcy1lcHlBRRAB",
+    "author": "Jeff Huarcaya",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Buen sitio",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10382,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNvdmUzOVdREAE",
+    "author": "antonio carasas",
+    "rating": 1,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Solo el local es bonito la comida es muy mala...la fuente familiar de cebiche con chicharron salado dicen que es cojinova pero dificil de creer horrible sin sabor",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10383,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNvNnVPN1JBEAE",
+    "author": "Carlos Santisteban Laura",
+    "rating": 3,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Agradable, se demoran mucho",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10384,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURJcjRyMkpREAE",
+    "author": "J.M. J.O.",
+    "rating": 1,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Tremenda ESTAFA. Pedimos un trío de 60so y de lejos la peor comida marina que he probado. El arroz con mariscos con sabor a ají especial, el ceviche y el chicharrón sin sabor. La chicha de sobre. La leche de tigre, un punto aparte, fue una…",
+    "owner_response": "",
+    "helpful_count": 2,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10385,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJMDRpaGxRRRAB",
+    "author": "miguel Marigorda Galloso",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10386,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURJcmRYOFdnEAE",
+    "author": "Liz Morales",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Excelente",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10387,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJLXRhVDhnRRAB",
+    "author": "javier alexander rojas paredes",
+    "rating": 3,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10388,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJLW9iZzhBRRAB",
+    "author": "Giussepi Mazzotti del Aguila",
+    "rating": 3,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "La comida es buena, pero en una comparación Precio vs. Cantidad no compensa. Además en mi cuenta me quisieron inflar un 20% si no reviso me cobraban más, por lo demás todo bien",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10389,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJM0ttdTZnRRAB",
+    "author": "OSIVAN DUVAR",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Excelente",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10390,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNJZ2R2bmdBRRAB",
+    "author": "Leonardo Romero",
+    "rating": 3,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "Bonito paisaje, pero me sirvieron un ceviche guardado en la refrigeración ... Sin sabor",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10391,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR3ai1DOWVREAE",
+    "author": "Cesar Augusto Leon Pulache",
+    "rating": 2,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10392,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3cjRyaFlBEAE",
+    "author": "Leonardo Romero",
+    "rating": 2,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "Mejor El Renso",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10393,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNBZzgtZkt3EAE",
+    "author": "Luis Manuel Chuquillanqui Huaman",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10394,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURRMHBxc2d3RRAB",
+    "author": "Betsabet Portal Loaiza",
+    "rating": 4,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10395,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3OXVha0JnEAE",
+    "author": "Eric ponce",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10396,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNnMTdDN2JnEAE",
+    "author": "Pedro Orlando Lenci Pizarro",
+    "rating": 3,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10397,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3ajZlYUtBEAE",
+    "author": "Ede Arcayo",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "Playa Ancón",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 11,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10398,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRcVktOVBBEAE",
+    "author": "Romulo Eduardo Morales Aguirre",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10399,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURnOWFUeTFBRRAB",
+    "author": "Daniel Cazorla",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10400,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURnZ0l1UGlnRRAB",
+    "author": "Charly Calle",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "Buena atención, excelente vista",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10401,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURBNzRYYmpnRRAB",
+    "author": "Luis Salazar vargas (Luis)",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10402,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURnX2UzVndRRRAB",
+    "author": "Dayanna Sanchez Calzada",
+    "rating": 4,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10403,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNndkpYakRnEAE",
+    "author": "Deimi Gaudilia Cabello Llanos",
+    "rating": 1,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10404,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3dTVlYmJBEAE",
+    "author": "Juan Aparcana",
+    "rating": 4,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "Buen servicio y sabor, comida fresca !!",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10405,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRNXNIZEJ3EAE",
+    "author": "Ginoluis Chingaguerrro",
+    "rating": 3,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10406,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNRcF8ydDFRRRAB",
+    "author": "Christian Morales",
+    "rating": 4,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10407,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNBek03bTl3RRAB",
+    "author": "Tanea Campos",
+    "rating": 1,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10408,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRLVp2NlJ3EAE",
+    "author": "Rosa Peredo",
+    "rating": 4,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10409,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNnXzlhTEhBEAE",
+    "author": "Diego Antonio Díaz Gómez",
+    "rating": 4,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10410,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURBc095bkh3EAE",
+    "author": "gabriel Srt",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10411,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNncHRlajh3RRAB",
+    "author": "Nilton Amaya",
+    "rating": 4,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10412,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURRcmM2QW1BRRAB",
+    "author": "puerto 39",
+    "rating": 4,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "Excelente lugar y atención",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10413,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNRcmMySi1BRRAB",
+    "author": "Jose Castro",
+    "rating": 4,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "El segundo piso con vista al mar y la plaza",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10414,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRdXZlSkh3EAE",
+    "author": "Paulo Juarez",
+    "rating": 4,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "Muy buena comida y acogedor",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10415,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN3aF9TVWh3RRAB",
+    "author": "martin DQ",
+    "rating": 2,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "bien.",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10416,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNBaHZYTTRRRRAB",
+    "author": "Carlos Emilio Galloso Suruchaqui",
+    "rating": 5,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "Muy buena comida. exelente atencion y buena vista hacia el mar.",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10417,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURBekpDYWR3EAE",
+    "author": "El Centinela Tzofeh",
+    "rating": 4,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10418,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3ejUyX2ZREAE",
+    "author": "Miguel Morales",
+    "rating": 4,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "Buena comida",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10419,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNBbllMdTRBRRAB",
+    "author": "Mary Castro Traductora",
+    "rating": 4,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "El restaurante está en medio de la plaza de Ancon, muy fácil de llegar y su comida es rica. Los precios están sobre los 30 soles a mayo del 2017. Por la vista y limpieza está bien.",
+    "owner_response": "",
+    "helpful_count": 2,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10420,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRb2UtSENnEAE",
+    "author": "Carolina Grimaldo",
+    "rating": 4,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "Platos ricos, el lugar es bonito las mesas están en el balcón, los precios son un poco altos pero lo vale.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 2,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.385Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10421,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURnX19icGV3EAE",
+    "author": "Yuri Zambrano",
+    "rating": 3,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "Económico",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.387Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10422,
+  "fields": {
+    "client": 28,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURna0xYLV9RRRAB",
+    "author": "Erick Alessandro Fernández Mestanza (ShaZal)",
+    "rating": 5,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.387Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10423,
+  "fields": {
+    "client": 28,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURna2FQUUJnEAE",
+    "author": "Luis Cordova Aldana",
+    "rating": 1,
+    "date": "2016-11-30",
+    "date_text": "Hace 10 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:41:40.387Z"
   }
 }
 ]
