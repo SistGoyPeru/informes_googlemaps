@@ -53193,7 +53193,7 @@
     "name": "Restaurant Las Terrazas de Ancón",
     "address": "a, de, 2 de Mayo 396, Ancón, Perú",
     "country": "Perú",
-    "category": "",
+    "category": "Restaurante",
     "categories": [],
     "description": "",
     "attributes": [],
@@ -54883,6 +54883,253 @@
     "limited_view": false,
     "created_at": "2026-11-28T19:41:40.373Z",
     "updated_at": "2026-11-28T19:41:40.373Z"
+  }
+},
+{
+  "model": "core.client",
+  "pk": 29,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/AmbrossiA/@-11.7736276,-77.175145,18.75z/data=!4m7!3m6!1s0x91067f20304cdbad:0x292cfa1057b16374!8m2!3d-11.77324!4d-77.1740168!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEKcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuVFVOM2NuWjZVRGxCUlJBQuABAPoBBAgAECk!16s%2Fg%2F11k3kxh6mz?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=dbbed657-1583-444f-be80-4a2b87601c1d&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/AmbrossiA/@-11.7736276,-77.175145,18z/data=!4m6!3m5!1s0x91067f20304cdbad:0x292cfa1057b16374!8m2!3d-11.77324!4d-77.1740168!16s%2Fg%2F11k3kxh6mz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJrdtMMCB_BpERdGOxVxD6LCk",
+    "name": "AmbrossiA",
+    "address": "Abtao 610, Ancón 15123, Perú",
+    "country": "Perú",
+    "category": "",
+    "categories": [],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "https://instagram.com",
+    "website_check": {
+      "reachable": true,
+      "name_match": false,
+      "address_match": false,
+      "phone_match": false,
+      "schema_present": false,
+      "schema_match": false,
+      "checked_at": "2026-11-28T19:43:46.341472+00:00",
+      "error": ""
+    },
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/AmbrossiA/@-11.7736276,-77.175145,18.75z/data=!4m7!3m6!1s0x91067f20304cdbad:0x292cfa1057b16374!8m2!3d-11.77324!4d-77.1740168!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEKcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuVFVOM2NuWjZVRGxCUlJBQuABAPoBBAgAECk!16s%2Fg%2F11k3kxh6mz?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=dbbed657-1583-444f-be80-4a2b87601c1d&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/AmbrossiA/@-11.7736276,-77.175145,18z/data=!4m6!3m5!1s0x91067f20304cdbad:0x292cfa1057b16374!8m2!3d-11.77324!4d-77.1740168!16s%2Fg%2F11k3kxh6mz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJrdtMMCB_BpERdGOxVxD6LCk",
+      "name": "AmbrossiA",
+      "address": "Abtao 610, Ancón 15123, Perú",
+      "country": "Perú",
+      "category": "",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "https://instagram.com",
+      "zone": "Ancón",
+      "hours": "sábado, De 16:00 a 24:00",
+      "phone": "+51 983 233 246",
+      "rating": 4.4,
+      "review_total": 14,
+      "rating_counts": {
+        "5": 11,
+        "4": 0,
+        "3": 2,
+        "2": 0,
+        "1": 0
+      },
+      "reviews": [
+        {
+          "author": "Rafael Rojas",
+          "rating": 5.0,
+          "date": "2026-10-29",
+          "date_text": "Hace un mes",
+          "text": "Todo excelente",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaM1JsVlRXV3BLTmxKbFdsaFlUMDVFUm0xcGJXYxAB"
+        },
+        {
+          "author": "Sandra Milena Pérez Buitrago",
+          "rating": 5.0,
+          "date": "2026-04-02",
+          "date_text": "Hace 8 meses",
+          "text": "La mejor opción en Ancón. Excelente atención, ambiente. Las bebidas variadas y ricas. Tienen diferentes opciones de comida que está muy bien.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 2,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xVVNrOWpNVlkwUVdGaGRGZFlOak51UkdOMmVXYxAB"
+        },
+        {
+          "author": "amaro casanova",
+          "rating": 5.0,
+          "date": "2026-04-02",
+          "date_text": "Hace 8 meses",
+          "text": "La mejor opción gastronómica en ancon",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 3,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoVVdrUndVMlJmYnkxMk9FMHlXRE5GVEcxR1ZFRRAB"
+        },
+        {
+          "author": "Fernando Zvietcovich Zegarra",
+          "rating": 5.0,
+          "date": "2026-04-02",
+          "date_text": "Hace 8 meses",
+          "text": "Excelente lugar",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214MGJsOUJlSGh0T0MxR1NHTnBRWEJhU21rM2FsRRAB"
+        },
+        {
+          "author": "Teddy Villacorta",
+          "rating": 5.0,
+          "date": "2026-03-03",
+          "date_text": "Hace 9 meses",
+          "text": "Todo excelente, no desmejorar.",
+          "owner_response": "Muchas gracias lo tendremos en cuenta!",
+          "helpful_count": 0,
+          "photo_count": 7,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSkxXNW5hVTFmTTFGdmMxSmpjVGhGTTNSMGRHYxAB"
+        },
+        {
+          "author": "Alberto Reluz",
+          "rating": 5.0,
+          "date": "2026-03-03",
+          "date_text": "Hace 9 meses",
+          "text": "Muy buena la atención y el personal muy amable, la comida es demasiado rica y el postre lo más rico, es la primera vez que vengo a Ancón y me sorprendió mucho el sabor y el personal atendiendo, muy amables.",
+          "owner_response": "Muchas Gracias vuelve cuando gustes!",
+          "helpful_count": 1,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSMFNWOUZOM1YyVEdwaFF6QnJSRFZJZDBGUlNsRRAB"
+        },
+        {
+          "author": "Anye J Pernia R",
+          "rating": 5.0,
+          "date": "2026-03-03",
+          "date_text": "Hace 9 meses",
+          "text": "Llegamos por casualidad y fue una experiencia sumamente grata. Pedimos tres platos, todos de excelente sabor y presentación. La atención fue cordial y profesional, la música muy bien seleccionada, el lobby y los baños impecables. Destaca…",
+          "owner_response": "Muchas gracias por la visita",
+          "helpful_count": 0,
+          "photo_count": 12,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25weVJGaDFVVWwzTldwUE5WRnJheTFGU1VkaVFtYxAB"
+        },
+        {
+          "author": "Paola Rigacci",
+          "rating": 5.0,
+          "date": "2026-02-01",
+          "date_text": "Hace 10 meses",
+          "text": "Valió la pena la espera, comida preparada al instante y riquísima, local acogedor, sshh super limpios, precios accesibles, recomendadisimo chic@s",
+          "owner_response": "Muchas gracias, vuelve pronto",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSUFdFRnNOazF1WmtOa05raG9SbkZvVGxsVUxWRRAB"
+        },
+        {
+          "author": "Anderson",
+          "rating": 1.0,
+          "date": "2026-02-01",
+          "date_text": "Hace 10 meses",
+          "text": "Local bonito pero... La comida era demasiado grasosa y los ingredientes se sentian muy de baja…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kMFYxQlZaVTV4VGxCamMxcEdlVEk0TVhob1duYxAB"
+        },
+        {
+          "author": "Floriza Garcia gonzales",
+          "rating": 3.0,
+          "date": "2026-01-02",
+          "date_text": "Hace 11 meses",
+          "text": "Demoran mucho",
+          "owner_response": "Gracias por informarnos tu experiencia, diariamente tratamos de mejorar",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CdExXWjFNRmhvY1ZFelRuQndXRGhHWlZCdVoyYxAB"
+        },
+        {
+          "author": "Fabrizio Mateo",
+          "rating": 5.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Deliciosa comida y excelente ambientacion",
+          "owner_response": "Muchas gracias fabrizio",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnTUN3cnZ6UDlBRRAB"
+        },
+        {
+          "author": "Lisbeth More",
+          "rating": 3.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "El ambiente es muy bonito y tiene una hermosa vista, sin embargo, la comida no es muy buena.",
+          "owner_response": "Muchas gracias Lisbeth! Te esperamos pronto !",
+          "helpful_count": 1,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ5NmNIcDFnRRAB"
+        },
+        {
+          "author": "Fany Doza",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "Es un restobar que sin duda se come como los dioses. Tiene un ambiente amplio super acogedor, excelente atención, cuentan con una gran variedad de platos de fondo, postres,bebidas y piqueos. Además tienen promociones de tragos.…",
+          "owner_response": "Muchas gracias, vuelve pronto",
+          "helpful_count": 6,
+          "photo_count": 23,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURkNVpLZHp3RRAB"
+        },
+        {
+          "author": "Marisella Hoyos",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "😄…",
+          "owner_response": "😄…",
+          "helpful_count": 0,
+          "photo_count": 6,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNabzhPZlJ3EAE"
+        }
+      ],
+      "photo_total": 3,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLem72Z3SUpGfh5XEFrnKEt8NnX1TIsyn5iaQh55OjvyiPoLvSNDLt5AR5pjMEzqdWVL4eFviUhWTc4jsk4pdcbzNlgxhepP_7BwsgilhFXscWr3bQtHvO2SXOySeZDr7o8XpbxqdtufQX3r=w600-h450-p-k-no",
+      "limited": false
+    },
+    "hours": "sábado, De 16:00 a 24:00",
+    "phone": "+51 983 233 246",
+    "rating": 4.4,
+    "review_total": 14,
+    "rating_counts": {
+      "5": 11,
+      "4": 0,
+      "3": 2,
+      "2": 0,
+      "1": 0
+    },
+    "photo_total": 3,
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLem72Z3SUpGfh5XEFrnKEt8NnX1TIsyn5iaQh55OjvyiPoLvSNDLt5AR5pjMEzqdWVL4eFviUhWTc4jsk4pdcbzNlgxhepP_7BwsgilhFXscWr3bQtHvO2SXOySeZDr7o8XpbxqdtufQX3r=w600-h450-p-k-no",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-28T19:43:46.315Z",
+    "updated_at": "2026-11-28T19:43:46.315Z"
   }
 },
 {
@@ -135991,6 +136238,258 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-28T19:41:40.387Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10424,
+  "fields": {
+    "client": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaM1JsVlRXV3BLTmxKbFdsaFlUMDVFUm0xcGJXYxAB",
+    "author": "Rafael Rojas",
+    "rating": 5,
+    "date": "2026-10-29",
+    "date_text": "Hace un mes",
+    "text": "Todo excelente",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10425,
+  "fields": {
+    "client": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xVVNrOWpNVlkwUVdGaGRGZFlOak51UkdOMmVXYxAB",
+    "author": "Sandra Milena Pérez Buitrago",
+    "rating": 5,
+    "date": "2026-04-02",
+    "date_text": "Hace 8 meses",
+    "text": "La mejor opción en Ancón. Excelente atención, ambiente. Las bebidas variadas y ricas. Tienen diferentes opciones de comida que está muy bien.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 2,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10426,
+  "fields": {
+    "client": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoVVdrUndVMlJmYnkxMk9FMHlXRE5GVEcxR1ZFRRAB",
+    "author": "amaro casanova",
+    "rating": 5,
+    "date": "2026-04-02",
+    "date_text": "Hace 8 meses",
+    "text": "La mejor opción gastronómica en ancon",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 3,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10427,
+  "fields": {
+    "client": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214MGJsOUJlSGh0T0MxR1NHTnBRWEJhU21rM2FsRRAB",
+    "author": "Fernando Zvietcovich Zegarra",
+    "rating": 5,
+    "date": "2026-04-02",
+    "date_text": "Hace 8 meses",
+    "text": "Excelente lugar",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10428,
+  "fields": {
+    "client": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSkxXNW5hVTFmTTFGdmMxSmpjVGhGTTNSMGRHYxAB",
+    "author": "Teddy Villacorta",
+    "rating": 5,
+    "date": "2026-03-03",
+    "date_text": "Hace 9 meses",
+    "text": "Todo excelente, no desmejorar.",
+    "owner_response": "Muchas gracias lo tendremos en cuenta!",
+    "helpful_count": 0,
+    "photo_count": 7,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10429,
+  "fields": {
+    "client": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSMFNWOUZOM1YyVEdwaFF6QnJSRFZJZDBGUlNsRRAB",
+    "author": "Alberto Reluz",
+    "rating": 5,
+    "date": "2026-03-03",
+    "date_text": "Hace 9 meses",
+    "text": "Muy buena la atención y el personal muy amable, la comida es demasiado rica y el postre lo más rico, es la primera vez que vengo a Ancón y me sorprendió mucho el sabor y el personal atendiendo, muy amables.",
+    "owner_response": "Muchas Gracias vuelve cuando gustes!",
+    "helpful_count": 1,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10430,
+  "fields": {
+    "client": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25weVJGaDFVVWwzTldwUE5WRnJheTFGU1VkaVFtYxAB",
+    "author": "Anye J Pernia R",
+    "rating": 5,
+    "date": "2026-03-03",
+    "date_text": "Hace 9 meses",
+    "text": "Llegamos por casualidad y fue una experiencia sumamente grata. Pedimos tres platos, todos de excelente sabor y presentación. La atención fue cordial y profesional, la música muy bien seleccionada, el lobby y los baños impecables. Destaca…",
+    "owner_response": "Muchas gracias por la visita",
+    "helpful_count": 0,
+    "photo_count": 12,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10431,
+  "fields": {
+    "client": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSUFdFRnNOazF1WmtOa05raG9SbkZvVGxsVUxWRRAB",
+    "author": "Paola Rigacci",
+    "rating": 5,
+    "date": "2026-02-01",
+    "date_text": "Hace 10 meses",
+    "text": "Valió la pena la espera, comida preparada al instante y riquísima, local acogedor, sshh super limpios, precios accesibles, recomendadisimo chic@s",
+    "owner_response": "Muchas gracias, vuelve pronto",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10432,
+  "fields": {
+    "client": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kMFYxQlZaVTV4VGxCamMxcEdlVEk0TVhob1duYxAB",
+    "author": "Anderson",
+    "rating": 1,
+    "date": "2026-02-01",
+    "date_text": "Hace 10 meses",
+    "text": "Local bonito pero... La comida era demasiado grasosa y los ingredientes se sentian muy de baja…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10433,
+  "fields": {
+    "client": 29,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CdExXWjFNRmhvY1ZFelRuQndXRGhHWlZCdVoyYxAB",
+    "author": "Floriza Garcia gonzales",
+    "rating": 3,
+    "date": "2026-01-02",
+    "date_text": "Hace 11 meses",
+    "text": "Demoran mucho",
+    "owner_response": "Gracias por informarnos tu experiencia, diariamente tratamos de mejorar",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10434,
+  "fields": {
+    "client": 29,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTUN3cnZ6UDlBRRAB",
+    "author": "Fabrizio Mateo",
+    "rating": 5,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Deliciosa comida y excelente ambientacion",
+    "owner_response": "Muchas gracias fabrizio",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10435,
+  "fields": {
+    "client": 29,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ5NmNIcDFnRRAB",
+    "author": "Lisbeth More",
+    "rating": 3,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "El ambiente es muy bonito y tiene una hermosa vista, sin embargo, la comida no es muy buena.",
+    "owner_response": "Muchas gracias Lisbeth! Te esperamos pronto !",
+    "helpful_count": 1,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10436,
+  "fields": {
+    "client": 29,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURkNVpLZHp3RRAB",
+    "author": "Fany Doza",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "Es un restobar que sin duda se come como los dioses. Tiene un ambiente amplio super acogedor, excelente atención, cuentan con una gran variedad de platos de fondo, postres,bebidas y piqueos. Además tienen promociones de tragos.…",
+    "owner_response": "Muchas gracias, vuelve pronto",
+    "helpful_count": 6,
+    "photo_count": 23,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10437,
+  "fields": {
+    "client": 29,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNabzhPZlJ3EAE",
+    "author": "Marisella Hoyos",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "😄…",
+    "owner_response": "😄…",
+    "helpful_count": 0,
+    "photo_count": 6,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:43:46.330Z"
   }
 }
 ]
