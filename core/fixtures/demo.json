@@ -55286,7 +55286,7 @@
     "name": "Yo Pez Causa",
     "address": "Ancón 15123, Perú",
     "country": "Perú",
-    "category": "",
+    "category": "Restaurante",
     "categories": [],
     "description": "",
     "attributes": [],
@@ -55392,6 +55392,508 @@
     "limited_view": false,
     "created_at": "2026-11-28T19:47:46.696Z",
     "updated_at": "2026-11-28T19:47:46.696Z"
+  }
+},
+{
+  "model": "core.client",
+  "pk": 32,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/Arakakys+polleria/@-11.7728289,-77.1771967,18.75z/data=!4m6!3m5!1s0x91067ffafa6d81ed:0xfeca8044890d008f!8m2!3d-11.7730909!4d-77.175435!16s%2Fg%2F11j8mlyc9d?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=e2ccff0f-77ce-42fb-b17a-724202569eee&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/Arakakys+polleria/@-11.7728289,-77.1771967,18z/data=!4m6!3m5!1s0x91067ffafa6d81ed:0xfeca8044890d008f!8m2!3d-11.7730909!4d-77.175435!16s%2Fg%2F11j8mlyc9d?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJ7YFt-vp_BpERjwANiUSAyv4",
+    "name": "Arakakys polleria",
+    "address": "2 de Mayo 535, Ancón 15123, Perú",
+    "country": "Perú",
+    "category": "",
+    "categories": [],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/Arakakys+polleria/@-11.7728289,-77.1771967,18.75z/data=!4m6!3m5!1s0x91067ffafa6d81ed:0xfeca8044890d008f!8m2!3d-11.7730909!4d-77.175435!16s%2Fg%2F11j8mlyc9d?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=e2ccff0f-77ce-42fb-b17a-724202569eee&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/Arakakys+polleria/@-11.7728289,-77.1771967,18z/data=!4m6!3m5!1s0x91067ffafa6d81ed:0xfeca8044890d008f!8m2!3d-11.7730909!4d-77.175435!16s%2Fg%2F11j8mlyc9d?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJ7YFt-vp_BpERjwANiUSAyv4",
+      "name": "Arakakys polleria",
+      "address": "2 de Mayo 535, Ancón 15123, Perú",
+      "country": "Perú",
+      "category": "",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Ancón",
+      "hours": "",
+      "phone": "",
+      "rating": 2.0,
+      "review_total": 36,
+      "rating_counts": {
+        "5": 4,
+        "4": 3,
+        "3": 4,
+        "2": 2,
+        "1": 23
+      },
+      "reviews": [
+        {
+          "author": "Diana Cieza",
+          "rating": 1.0,
+          "date": "2026-11-21",
+          "date_text": "Hace una semana",
+          "text": "Pésimo servicio . Deberían cerrar , el lugar es super sucio , los meseros no atienden y están en el celular entre ellos . No prestan atención . La comida super insípida . Tanto pollo como papas y crema . No pasa nada .…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 2,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGWFdHbGtSVXgxV2tGbVpEUXRVbUpzYm5wT1lYYxAB"
+        },
+        {
+          "author": "Javier Jesus Livia Alfaro",
+          "rating": 4.0,
+          "date": "2026-11-07",
+          "date_text": "Hace 3 semanas",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WWWNURjViREpLV1hGNVFWQm9VVkUzTFdkRmFsRRAB"
+        },
+        {
+          "author": "estefany padilla abarca",
+          "rating": 1.0,
+          "date": "2026-10-29",
+          "date_text": "Hace un mes",
+          "text": "Mala atención no los recomiendo y comida nada que ver debe mejorar su personal pelean entre ellos mesas todas sucias",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201SVMxbGxaRkpJVG5OeFVFMVNRMDU0TTNCUlZIYxAB"
+        },
+        {
+          "author": "Giovani Huaman",
+          "rating": 1.0,
+          "date": "2026-08-30",
+          "date_text": "Hace 3 meses",
+          "text": "No pasa nada, para ser una polleria de Ancon, su comida parace de ambulante de cono (con el respeto de los ambulantes) y mozo venezolano cero en atención al cliente.…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GUWJHOTVRV0UzWVd0YWJUUXhVbW96VWtoNlpXYxAB"
+        },
+        {
+          "author": "Kleberson Dominguez",
+          "rating": 1.0,
+          "date": "2026-08-30",
+          "date_text": "Hace 3 meses",
+          "text": "Demoraron en hacer mi pedido y estuve esperando como 20minutos la carta",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taU1FtcFhjWFZQVkhZMlJtTm9lRTFsTXkxTFVXYxAB"
+        },
+        {
+          "author": "Ccora JGD",
+          "rating": 1.0,
+          "date": "2026-08-30",
+          "date_text": "Hace 3 meses",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGaGNUUXlNRUpOYURKemFHSTBNR2gyZG1OemQxRRAB"
+        },
+        {
+          "author": "Flavio",
+          "rating": 2.0,
+          "date": "2026-06-01",
+          "date_text": "Hace 6 meses",
+          "text": "El lugar se ve bonito y acogedor, está a solo unos pasos del malecón y el mar. Lo malo y lo que no me gustó es que permiten el ingreso de perros, no estoy en contra pero es un establecimiento de comida y debe tener sierras medidas respecto…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 4,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oNE5XaGlhbDk1T0RocExVUXhiRVpXTms5blVGRRAB"
+        },
+        {
+          "author": "Alexandra ABANTO NAVARRO",
+          "rating": 1.0,
+          "date": "2026-06-01",
+          "date_text": "Hace 6 meses",
+          "text": "Pésima atención, no están al tanto de sus clientes, dejan sus productos de limpieza al medio de sus comensales, no son considerados cuando se les pide algo y dan mala atención. Pésimo.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tVd1dVOXpjRGRoUWpCNFpWcFFSWEpUVFcxeVNtYxAB"
+        },
+        {
+          "author": "Claudia Oshiro",
+          "rating": 1.0,
+          "date": "2026-05-02",
+          "date_text": "Hace 7 meses",
+          "text": "Me trajeron la comida fría y de mala gana, en el tema del servicio no hay nada que se pueda mejorar ya que todos son flojos, se gritan entre ellos para ver quien atiende cuando todos están parados haciendo nada y el ambiente, de afuera…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1UlJEazFURE5OVTBoS1FrNTJaazFrZHpjNFZrRRAB"
+        },
+        {
+          "author": "JKcito",
+          "rating": 1.0,
+          "date": "2026-05-02",
+          "date_text": "Hace 7 meses",
+          "text": "REALMENTE maltrato de los Camareros, nos atendieron después de 2 horas, fueron a cambiar 500 soles dijo hoy sábado 4 de marzo, luego pollo frío, no hay gaseosa, .. Realmente lleno de perros que peleaban y groseros y falsa promoción.. Muy Triste",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oM1IyOWFWbkJWV0VwWVVFVmxWRXBsVkRGRlQxRRAB"
+        },
+        {
+          "author": "Jose Luis FP",
+          "rating": 1.0,
+          "date": "2026-04-02",
+          "date_text": "Hace 8 meses",
+          "text": "Mal servicio, pedimos fetuccini con lomo pero trajeron fetuccini con pollo. Pedimos que lo rectificaran pero no quisieron, los supuestos pollos al panko de la salchipapa eran solo nuggets eran solo nuggets congelados, nos dieron vasos…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GWWVrMDRVSFpuVXpVeGRUYzVjME10U2pKaWJHYxAB"
+        },
+        {
+          "author": "Cesar Arias",
+          "rating": 1.0,
+          "date": "2026-03-03",
+          "date_text": "Hace 9 meses",
+          "text": "La atencion de la srta es muy buena, el pollo mas pimienta que pollo, las papas fritas desagradable, meten papas hasta malograda , que asco, aparte el tenedor tenia un olor nauseabundo un asco no lo recomiendo.. un asco..",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWR1dVZHRibnBuT1VSVFNUSndSVFpJTkZsaVFYYxAB"
+        },
+        {
+          "author": "Rivera Alvarez Gabriela Claudia",
+          "rating": 3.0,
+          "date": "2026-02-01",
+          "date_text": "Hace 10 meses",
+          "text": "Buena comida pero el pollo estaba un poco seco y las papas no estaban crocantes. Las gaseosas se acabaron a las 2PM lo cual es raro. Y la comida probablemente muy condimentado ya que me causó un poco de dolor de estómago pero aparte de eso todo bien.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GTlRYRnNjak5MYlhrelVYSnVibHBoY0hsUVpGRRAB"
+        },
+        {
+          "author": "Mia Romero",
+          "rating": 1.0,
+          "date": "2026-02-01",
+          "date_text": "Hace 10 meses",
+          "text": "De por sí su atención al cliente es buena, al menos el chico que me atendió, su pollo a la brasa es desagradable, si no reclamas para que lo calienten no hacen nada, sus alitas son congeladas, le doy una estrella por la atención, más nada.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsZmNHNXlPV3RtWTBwM05Xc3piREpUVVZGc2VXYxAB"
+        },
+        {
+          "author": "Fabianna Kim",
+          "rating": 1.0,
+          "date": "2026-02-01",
+          "date_text": "Hace 10 meses",
+          "text": "Pésima atención al cliente. Fuimos porque era la única pollería abierta de noche cerca al mar. Llegamos con dos adultos y un niño, nos sentamos y esperamos más de 10 minutos sin que nos entregaran la carta, a pesar de llamar a los meseros.…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKdVlYZEZUamxMZWtReU1XWlBlVEJCY21OME4wRRAB"
+        },
+        {
+          "author": "matias adriano haro lopez",
+          "rating": 5.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205cGRqQkpTR2RHWHpoTlNrMHRSemxhTUdaTlIwRRAB"
+        },
+        {
+          "author": "A Z",
+          "rating": 3.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210RGNEUlJMWGQwU0ZSR1RrZGplVE4xY2tJdFFXYxAB"
+        },
+        {
+          "author": "Noah Umbert",
+          "rating": 3.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Los perros comen muy bien aquí, traigan a sus mascotas.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnTURJODViNy13RRAB"
+        },
+        {
+          "author": "Enma Ramos Portella",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Es un lugar sucio,un mal servicio a pedidos domiciliarios y su comida no es tan buena",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnTURJOGJDOXl3RRAB"
+        },
+        {
+          "author": "Fiorella Gamboa",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Pésimo servicio, se demoran mucho en atender. No hay un tipo de control a la hora de llevar los platos a la mesa atienden a quien sea primero. Pésimo servicio",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnTURndWNmelJBEAE"
+        },
+        {
+          "author": "Jesús Fajardo Hualpa",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "PÉSIMO SERVICIO, no se lo recomiendo la comida es insípida, las papas fritas parecen guardadas , los meseros no saben atender muy aparte de eso hay que estar llamando a los meseros a cada rato, no tienen animo y mucho menos experiencia, la peor experiencia de mi vida.🤬👎…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNnaXJXMGlnRRAB"
+        },
+        {
+          "author": "Carlos Montoya (Fenix)",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Llegué con un amigo y de plano no me atendieron, llegaron otras personas y seguían sin atender (a pesar que había poca gente) tuve que llamar a la meseta por la carta, y me la tiró encima de una mesa sucia, la llamé otra vez (porque solo me…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 3,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURmOFlEend3RRAB"
+        },
+        {
+          "author": "Moisés Ramos",
+          "rating": 1.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "Pesima atencion, nos trataron con cara de asco La comida desabrida Nos entregaron vasos de niños cuando a todo el mundo les daban de vidrio,…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURmdnZfMEdREAE"
+        },
+        {
+          "author": "Fabritzio Carrasco",
+          "rating": 3.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "En si no es pollo a la brasa, es pollo rostizado pero aun asi esta muy rico todo , la atención es agradable, el ambiente no es muy agradable ahora quizas peor de lo que hace 1 año estaba, ya que moscas por monton invaden las mesas y eso no es para nada agaradable. Espero mejoren en ello.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR2NmEyaEJnEAE"
+        },
+        {
+          "author": "beso de oro",
+          "rating": 1.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "Lo que venden no es pollo a la brasa sino pollo rostizado, fíjense en sus hornos no hay carbón (brasas), solo un horno eléctrico tal como hay en metro, plaza vea etc. Engañan a la gente haciendo pasar una cosa por otra",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNUNDZiZHZnRRAB"
+        },
+        {
+          "author": "MERY GUEVARA",
+          "rating": 1.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "Horrible lugar. El servicio es pésimo no tienen trato hacia las personas. Dicen que el vaso de chica cuenta 3 soles pero cuando lo pides no venden. Pésimo servicio.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNSak1tWm5BRRAB"
+        },
+        {
+          "author": "Daniel Angel Lopez Enciso",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "Buen pollo, el mesero está super atento y el precio es bueno. Si lo recomiendo Pedí un mostrito :9",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNoNVAza2lnRRAB"
+        },
+        {
+          "author": "David Sarmiento Portocarrero",
+          "rating": 4.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Pollo a la brasa bastante agradable. Buena ubicación, ambiente y atención.",
+          "owner_response": "",
+          "helpful_count": 2,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURlXzllYXlRRRAB"
+        },
+        {
+          "author": "Eric Dingler",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "¡Delicioso pollo frito! El camarero fue muy amable. ¡Excelentes precios!",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURlcmJuVEd3EAE"
+        },
+        {
+          "author": "Angeles Torres Araujo",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Lleve el combo de 65 soles que es un pollo, ensalada cremas, papas, gaseosa y un cuarto de pollo mas primera vez probando en el local de Ancon. Vivo en Santa Rosa estaba rico. El señor de caja super amable. Vamos a regresar ya sabemos donde pedir. Me sorprendió que vendan chicken katsu en su carta pero será para la próxima",
+          "owner_response": "",
+          "helpful_count": 2,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN1MHNXc1lnEAE"
+        },
+        {
+          "author": "Ronald Melgarejo Salcedo",
+          "rating": 2.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNPa282UXVRRRAB"
+        },
+        {
+          "author": "Daniel Caceres Bartra",
+          "rating": 1.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Sinceramente sorprendído de el pesimo servicio: 1ro pido el tacu tacu que esta afuera publicitadl y dicen que no tienen. Normal estas cosas pasan.…",
+          "owner_response": "",
+          "helpful_count": 2,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNXajUtV2JnEAE"
+        },
+        {
+          "author": "Fany Doza",
+          "rating": 1.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Después de un día de playa ,esperaba comer un rico pollo a la brasa. Sin embargo, su pollo no tenia sabor ,las papas faltaban freírse un poco más ,estaban duras, su atención no fue tan buena y encima sus precios muy elevados para la calidad de platos que brindan, lastima que estén en un lugar estratégico, esperaba más!",
+          "owner_response": "",
+          "helpful_count": 10,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURtMmNUb0RREAE"
+        },
+        {
+          "author": "Darwin Jostein Rojas Rojas",
+          "rating": 4.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNteHFEanVBRRAB"
+        },
+        {
+          "author": "Geraldine",
+          "rating": 1.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Di un billete de cien soles para pagar un monto de 20. La chica me lo aceptó de mala gana porque quería un billete más pequeño, lo vió y me dijo que era falso. (Yo lo había sacado recién del cajero).…",
+          "owner_response": "",
+          "helpful_count": 2,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNHXzQ2d0ZREAE"
+        },
+        {
+          "author": "Cristina Castillo Cuya",
+          "rating": 1.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "No sé si el pollo será rico, pero los platos que pedí estuvieron realmente FEOS. Lamentable porque está en una muy buena ubicación.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURhdUwzbEdREAE"
+        }
+      ],
+      "photo_total": 4,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfo9SGXGy_dIbPZtblZb5McXHS6dlCHwmIeeG7EydacWDeN8kWThiemT38iNWUH36Py_vzAbAKBybXu8Y3b4ux1x-3ba-O5N3aTi6Z9sJsRy8Bc1l_GWgit_AxiLrxPUujC1c31ipYuNTk=w600-h450-p-k-no",
+      "limited": false
+    },
+    "hours": "",
+    "phone": "",
+    "rating": 2.0,
+    "review_total": 36,
+    "rating_counts": {
+      "5": 4,
+      "4": 3,
+      "3": 4,
+      "2": 2,
+      "1": 23
+    },
+    "photo_total": 4,
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfo9SGXGy_dIbPZtblZb5McXHS6dlCHwmIeeG7EydacWDeN8kWThiemT38iNWUH36Py_vzAbAKBybXu8Y3b4ux1x-3ba-O5N3aTi6Z9sJsRy8Bc1l_GWgit_AxiLrxPUujC1c31ipYuNTk=w600-h450-p-k-no",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-28T19:51:24.767Z",
+    "updated_at": "2026-11-28T19:51:24.767Z"
   }
 },
 {
@@ -136932,6 +137434,654 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-28T19:47:46.705Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10448,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGWFdHbGtSVXgxV2tGbVpEUXRVbUpzYm5wT1lYYxAB",
+    "author": "Diana Cieza",
+    "rating": 1,
+    "date": "2026-11-21",
+    "date_text": "Hace una semana",
+    "text": "Pésimo servicio . Deberían cerrar , el lugar es super sucio , los meseros no atienden y están en el celular entre ellos . No prestan atención . La comida super insípida . Tanto pollo como papas y crema . No pasa nada .…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 2,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10449,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WWWNURjViREpLV1hGNVFWQm9VVkUzTFdkRmFsRRAB",
+    "author": "Javier Jesus Livia Alfaro",
+    "rating": 4,
+    "date": "2026-11-07",
+    "date_text": "Hace 3 semanas",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10450,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201SVMxbGxaRkpJVG5OeFVFMVNRMDU0TTNCUlZIYxAB",
+    "author": "estefany padilla abarca",
+    "rating": 1,
+    "date": "2026-10-29",
+    "date_text": "Hace un mes",
+    "text": "Mala atención no los recomiendo y comida nada que ver debe mejorar su personal pelean entre ellos mesas todas sucias",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10451,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GUWJHOTVRV0UzWVd0YWJUUXhVbW96VWtoNlpXYxAB",
+    "author": "Giovani Huaman",
+    "rating": 1,
+    "date": "2026-08-30",
+    "date_text": "Hace 3 meses",
+    "text": "No pasa nada, para ser una polleria de Ancon, su comida parace de ambulante de cono (con el respeto de los ambulantes) y mozo venezolano cero en atención al cliente.…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10452,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taU1FtcFhjWFZQVkhZMlJtTm9lRTFsTXkxTFVXYxAB",
+    "author": "Kleberson Dominguez",
+    "rating": 1,
+    "date": "2026-08-30",
+    "date_text": "Hace 3 meses",
+    "text": "Demoraron en hacer mi pedido y estuve esperando como 20minutos la carta",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10453,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGaGNUUXlNRUpOYURKemFHSTBNR2gyZG1OemQxRRAB",
+    "author": "Ccora JGD",
+    "rating": 1,
+    "date": "2026-08-30",
+    "date_text": "Hace 3 meses",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10454,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oNE5XaGlhbDk1T0RocExVUXhiRVpXTms5blVGRRAB",
+    "author": "Flavio",
+    "rating": 2,
+    "date": "2026-06-01",
+    "date_text": "Hace 6 meses",
+    "text": "El lugar se ve bonito y acogedor, está a solo unos pasos del malecón y el mar. Lo malo y lo que no me gustó es que permiten el ingreso de perros, no estoy en contra pero es un establecimiento de comida y debe tener sierras medidas respecto…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 4,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10455,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tVd1dVOXpjRGRoUWpCNFpWcFFSWEpUVFcxeVNtYxAB",
+    "author": "Alexandra ABANTO NAVARRO",
+    "rating": 1,
+    "date": "2026-06-01",
+    "date_text": "Hace 6 meses",
+    "text": "Pésima atención, no están al tanto de sus clientes, dejan sus productos de limpieza al medio de sus comensales, no son considerados cuando se les pide algo y dan mala atención. Pésimo.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10456,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1UlJEazFURE5OVTBoS1FrNTJaazFrZHpjNFZrRRAB",
+    "author": "Claudia Oshiro",
+    "rating": 1,
+    "date": "2026-05-02",
+    "date_text": "Hace 7 meses",
+    "text": "Me trajeron la comida fría y de mala gana, en el tema del servicio no hay nada que se pueda mejorar ya que todos son flojos, se gritan entre ellos para ver quien atiende cuando todos están parados haciendo nada y el ambiente, de afuera…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10457,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oM1IyOWFWbkJWV0VwWVVFVmxWRXBsVkRGRlQxRRAB",
+    "author": "JKcito",
+    "rating": 1,
+    "date": "2026-05-02",
+    "date_text": "Hace 7 meses",
+    "text": "REALMENTE maltrato de los Camareros, nos atendieron después de 2 horas, fueron a cambiar 500 soles dijo hoy sábado 4 de marzo, luego pollo frío, no hay gaseosa, .. Realmente lleno de perros que peleaban y groseros y falsa promoción.. Muy Triste",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10458,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GWWVrMDRVSFpuVXpVeGRUYzVjME10U2pKaWJHYxAB",
+    "author": "Jose Luis FP",
+    "rating": 1,
+    "date": "2026-04-02",
+    "date_text": "Hace 8 meses",
+    "text": "Mal servicio, pedimos fetuccini con lomo pero trajeron fetuccini con pollo. Pedimos que lo rectificaran pero no quisieron, los supuestos pollos al panko de la salchipapa eran solo nuggets eran solo nuggets congelados, nos dieron vasos…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10459,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWR1dVZHRibnBuT1VSVFNUSndSVFpJTkZsaVFYYxAB",
+    "author": "Cesar Arias",
+    "rating": 1,
+    "date": "2026-03-03",
+    "date_text": "Hace 9 meses",
+    "text": "La atencion de la srta es muy buena, el pollo mas pimienta que pollo, las papas fritas desagradable, meten papas hasta malograda , que asco, aparte el tenedor tenia un olor nauseabundo un asco no lo recomiendo.. un asco..",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10460,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GTlRYRnNjak5MYlhrelVYSnVibHBoY0hsUVpGRRAB",
+    "author": "Rivera Alvarez Gabriela Claudia",
+    "rating": 3,
+    "date": "2026-02-01",
+    "date_text": "Hace 10 meses",
+    "text": "Buena comida pero el pollo estaba un poco seco y las papas no estaban crocantes. Las gaseosas se acabaron a las 2PM lo cual es raro. Y la comida probablemente muy condimentado ya que me causó un poco de dolor de estómago pero aparte de eso todo bien.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10461,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsZmNHNXlPV3RtWTBwM05Xc3piREpUVVZGc2VXYxAB",
+    "author": "Mia Romero",
+    "rating": 1,
+    "date": "2026-02-01",
+    "date_text": "Hace 10 meses",
+    "text": "De por sí su atención al cliente es buena, al menos el chico que me atendió, su pollo a la brasa es desagradable, si no reclamas para que lo calienten no hacen nada, sus alitas son congeladas, le doy una estrella por la atención, más nada.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10462,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKdVlYZEZUamxMZWtReU1XWlBlVEJCY21OME4wRRAB",
+    "author": "Fabianna Kim",
+    "rating": 1,
+    "date": "2026-02-01",
+    "date_text": "Hace 10 meses",
+    "text": "Pésima atención al cliente. Fuimos porque era la única pollería abierta de noche cerca al mar. Llegamos con dos adultos y un niño, nos sentamos y esperamos más de 10 minutos sin que nos entregaran la carta, a pesar de llamar a los meseros.…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10463,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205cGRqQkpTR2RHWHpoTlNrMHRSemxhTUdaTlIwRRAB",
+    "author": "matias adriano haro lopez",
+    "rating": 5,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10464,
+  "fields": {
+    "client": 32,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210RGNEUlJMWGQwU0ZSR1RrZGplVE4xY2tJdFFXYxAB",
+    "author": "A Z",
+    "rating": 3,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10465,
+  "fields": {
+    "client": 32,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTURJODViNy13RRAB",
+    "author": "Noah Umbert",
+    "rating": 3,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Los perros comen muy bien aquí, traigan a sus mascotas.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10466,
+  "fields": {
+    "client": 32,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTURJOGJDOXl3RRAB",
+    "author": "Enma Ramos Portella",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Es un lugar sucio,un mal servicio a pedidos domiciliarios y su comida no es tan buena",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10467,
+  "fields": {
+    "client": 32,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnTURndWNmelJBEAE",
+    "author": "Fiorella Gamboa",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Pésimo servicio, se demoran mucho en atender. No hay un tipo de control a la hora de llevar los platos a la mesa atienden a quien sea primero. Pésimo servicio",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10468,
+  "fields": {
+    "client": 32,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNnaXJXMGlnRRAB",
+    "author": "Jesús Fajardo Hualpa",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "PÉSIMO SERVICIO, no se lo recomiendo la comida es insípida, las papas fritas parecen guardadas , los meseros no saben atender muy aparte de eso hay que estar llamando a los meseros a cada rato, no tienen animo y mucho menos experiencia, la peor experiencia de mi vida.🤬👎…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10469,
+  "fields": {
+    "client": 32,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURmOFlEend3RRAB",
+    "author": "Carlos Montoya (Fenix)",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Llegué con un amigo y de plano no me atendieron, llegaron otras personas y seguían sin atender (a pesar que había poca gente) tuve que llamar a la meseta por la carta, y me la tiró encima de una mesa sucia, la llamé otra vez (porque solo me…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 3,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10470,
+  "fields": {
+    "client": 32,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURmdnZfMEdREAE",
+    "author": "Moisés Ramos",
+    "rating": 1,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "Pesima atencion, nos trataron con cara de asco La comida desabrida Nos entregaron vasos de niños cuando a todo el mundo les daban de vidrio,…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10471,
+  "fields": {
+    "client": 32,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR2NmEyaEJnEAE",
+    "author": "Fabritzio Carrasco",
+    "rating": 3,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "En si no es pollo a la brasa, es pollo rostizado pero aun asi esta muy rico todo , la atención es agradable, el ambiente no es muy agradable ahora quizas peor de lo que hace 1 año estaba, ya que moscas por monton invaden las mesas y eso no es para nada agaradable. Espero mejoren en ello.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10472,
+  "fields": {
+    "client": 32,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNUNDZiZHZnRRAB",
+    "author": "beso de oro",
+    "rating": 1,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "Lo que venden no es pollo a la brasa sino pollo rostizado, fíjense en sus hornos no hay carbón (brasas), solo un horno eléctrico tal como hay en metro, plaza vea etc. Engañan a la gente haciendo pasar una cosa por otra",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10473,
+  "fields": {
+    "client": 32,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNSak1tWm5BRRAB",
+    "author": "MERY GUEVARA",
+    "rating": 1,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "Horrible lugar. El servicio es pésimo no tienen trato hacia las personas. Dicen que el vaso de chica cuenta 3 soles pero cuando lo pides no venden. Pésimo servicio.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10474,
+  "fields": {
+    "client": 32,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNoNVAza2lnRRAB",
+    "author": "Daniel Angel Lopez Enciso",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "Buen pollo, el mesero está super atento y el precio es bueno. Si lo recomiendo Pedí un mostrito :9",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10475,
+  "fields": {
+    "client": 32,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURlXzllYXlRRRAB",
+    "author": "David Sarmiento Portocarrero",
+    "rating": 4,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Pollo a la brasa bastante agradable. Buena ubicación, ambiente y atención.",
+    "owner_response": "",
+    "helpful_count": 2,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10476,
+  "fields": {
+    "client": 32,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURlcmJuVEd3EAE",
+    "author": "Eric Dingler",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "¡Delicioso pollo frito! El camarero fue muy amable. ¡Excelentes precios!",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10477,
+  "fields": {
+    "client": 32,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN1MHNXc1lnEAE",
+    "author": "Angeles Torres Araujo",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Lleve el combo de 65 soles que es un pollo, ensalada cremas, papas, gaseosa y un cuarto de pollo mas primera vez probando en el local de Ancon. Vivo en Santa Rosa estaba rico. El señor de caja super amable. Vamos a regresar ya sabemos donde pedir. Me sorprendió que vendan chicken katsu en su carta pero será para la próxima",
+    "owner_response": "",
+    "helpful_count": 2,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10478,
+  "fields": {
+    "client": 32,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNPa282UXVRRRAB",
+    "author": "Ronald Melgarejo Salcedo",
+    "rating": 2,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10479,
+  "fields": {
+    "client": 32,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNXajUtV2JnEAE",
+    "author": "Daniel Caceres Bartra",
+    "rating": 1,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Sinceramente sorprendído de el pesimo servicio: 1ro pido el tacu tacu que esta afuera publicitadl y dicen que no tienen. Normal estas cosas pasan.…",
+    "owner_response": "",
+    "helpful_count": 2,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10480,
+  "fields": {
+    "client": 32,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURtMmNUb0RREAE",
+    "author": "Fany Doza",
+    "rating": 1,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Después de un día de playa ,esperaba comer un rico pollo a la brasa. Sin embargo, su pollo no tenia sabor ,las papas faltaban freírse un poco más ,estaban duras, su atención no fue tan buena y encima sus precios muy elevados para la calidad de platos que brindan, lastima que estén en un lugar estratégico, esperaba más!",
+    "owner_response": "",
+    "helpful_count": 10,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10481,
+  "fields": {
+    "client": 32,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNteHFEanVBRRAB",
+    "author": "Darwin Jostein Rojas Rojas",
+    "rating": 4,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10482,
+  "fields": {
+    "client": 32,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNHXzQ2d0ZREAE",
+    "author": "Geraldine",
+    "rating": 1,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Di un billete de cien soles para pagar un monto de 20. La chica me lo aceptó de mala gana porque quería un billete más pequeño, lo vió y me dijo que era falso. (Yo lo había sacado recién del cajero).…",
+    "owner_response": "",
+    "helpful_count": 2,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10483,
+  "fields": {
+    "client": 32,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURhdUwzbEdREAE",
+    "author": "Cristina Castillo Cuya",
+    "rating": 1,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "No sé si el pollo será rico, pero los platos que pedí estuvieron realmente FEOS. Lamentable porque está en una muy buena ubicación.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:51:24.785Z"
   }
 }
 ]
