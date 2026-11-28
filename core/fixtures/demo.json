@@ -54895,7 +54895,7 @@
     "name": "AmbrossiA",
     "address": "Abtao 610, Ancón 15123, Perú",
     "country": "Perú",
-    "category": "",
+    "category": "Restaurante",
     "categories": [],
     "description": "",
     "attributes": [],
@@ -55130,6 +55130,150 @@
     "limited_view": false,
     "created_at": "2026-11-28T19:43:46.315Z",
     "updated_at": "2026-11-28T19:43:46.315Z"
+  }
+},
+{
+  "model": "core.client",
+  "pk": 30,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/Los+Tronquitos+Grill+Restobar/@-11.7735923,-77.1742743,20z/data=!4m6!3m5!1s0x91067f007c14937b:0x76754b0c3593c0f1!8m2!3d-11.7735931!4d-77.1737679!16s%2Fg%2F11mswt0pmd?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=4c334b7a-3521-41c2-a156-fdb71fc6f0f9&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/Los+Tronquitos+Grill+Restobar/@-11.7735923,-77.1742743,20z/data=!4m6!3m5!1s0x91067f007c14937b:0x76754b0c3593c0f1!8m2!3d-11.7735931!4d-77.1737679!16s%2Fg%2F11mswt0pmd?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJe5MUfAB_BpER8cCTNQxLdXY",
+    "name": "Los Tronquitos Grill Restobar",
+    "address": "15083, Ancón 15083, Perú",
+    "country": "Perú",
+    "category": "Bar",
+    "categories": [
+      "Bar"
+    ],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/Los+Tronquitos+Grill+Restobar/@-11.7735923,-77.1742743,20z/data=!4m6!3m5!1s0x91067f007c14937b:0x76754b0c3593c0f1!8m2!3d-11.7735931!4d-77.1737679!16s%2Fg%2F11mswt0pmd?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=4c334b7a-3521-41c2-a156-fdb71fc6f0f9&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/Los+Tronquitos+Grill+Restobar/@-11.7735923,-77.1742743,20z/data=!4m6!3m5!1s0x91067f007c14937b:0x76754b0c3593c0f1!8m2!3d-11.7735931!4d-77.1737679!16s%2Fg%2F11mswt0pmd?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJe5MUfAB_BpER8cCTNQxLdXY",
+      "name": "Los Tronquitos Grill Restobar",
+      "address": "15083, Ancón 15083, Perú",
+      "country": "Perú",
+      "category": "Bar",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Ancón",
+      "hours": "sábado, De 4:00 a 1:00",
+      "phone": "+51 924 162 772",
+      "rating": 1.7,
+      "review_total": 6,
+      "rating_counts": {
+        "5": 0,
+        "4": 0,
+        "3": 0,
+        "2": 0,
+        "1": 5
+      },
+      "reviews": [
+        {
+          "author": "Vale",
+          "rating": 5.0,
+          "date": "2026-07-01",
+          "date_text": "Hace 5 meses",
+          "text": "La comida atención y el ambiente 10/10 muy bonito todo y riquísimo",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kQmJsVkVka2RzV0ZaSkxURkplWE5PT1UxUE1tYxAB"
+        },
+        {
+          "author": "Luis Hurtado",
+          "rating": 1.0,
+          "date": "2026-06-01",
+          "date_text": "Hace 6 meses",
+          "text": "Le pondría 0 si se pudiera. Alrededor de 1 hora para servir un plato de rachi para llevar, ni siquiera para atención a la mesa. Pésima atención.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taQ2EwSktUMUp0ZW1zd1pFNXJTV3RwYzNGaFJYYxAB"
+        },
+        {
+          "author": "Milagros Ballón",
+          "rating": 1.0,
+          "date": "2026-03-03",
+          "date_text": "Hace 9 meses",
+          "text": "Parece que no tienen la logística para atender la cantidad de mesas que ponen el local. Tiempo de espera de un pedido 1 hora y media y con el local medianamente vacío. No lo recomiendo para nada",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25RNVowNVFZMjlEUlRORVlXNW1OMDl1WmtaSlExRRAB"
+        },
+        {
+          "author": "Ana Roxana Espinoza Pariona",
+          "rating": 1.0,
+          "date": "2026-03-03",
+          "date_text": "Hace 9 meses",
+          "text": "Pesimo servicio si se podria poner 0 le pondría demoran demasiado en atender paso más de una hora para que sirvieran mi pedido cuando reclamas se hacen los desentendidos o que ya esta por salir",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GdFpYZEVVVWQyWW1nemNtcFdSbTh3VFcxTGNVRRAB"
+        },
+        {
+          "author": "Ximena Becerra",
+          "rating": 1.0,
+          "date": "2026-02-01",
+          "date_text": "Hace 10 meses",
+          "text": "Primera vez que califico con 1 estrella a algún lugar. Pésima experiencia, me hicieron perder 50 minutos de mi tiempo. Hice mi pedido y me dijeron que en 10 minutos estaba listo, esperé 50 MINUTOS y luego de quejarme varias veces y no…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsZmVXVnJkME5mYjJGMlZXUkZaVGxhVlcxdlNHYxAB"
+        },
+        {
+          "author": "Javier Andrés Ruiz Diaz",
+          "rating": 1.0,
+          "date": "2026-02-01",
+          "date_text": "Hace 10 meses",
+          "text": "Si pudiera ponerle 0 estrellas lo haría. Pero el sistema permite mínimo 1 estrella pero este lugar se merece CERO estrellas. Pésimo ambiente, pésima atención, todos los clientes quejándose porque no llega la comida. A mi me hicieron esperar…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5TFpHdDVkVXQ0VFdWSFowWjFWSGRLVWtOSk9XYxAB"
+        }
+      ],
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJboB5R5ulbCew_dfs-SB8zhWFHqv5KsJH4GlPSORiykzcbDA=w36-h36-p-rp-mo-br100",
+      "limited": false
+    },
+    "hours": "sábado, De 4:00 a 1:00",
+    "phone": "+51 924 162 772",
+    "rating": 1.7,
+    "review_total": 6,
+    "rating_counts": {
+      "5": 0,
+      "4": 0,
+      "3": 0,
+      "2": 0,
+      "1": 5
+    },
+    "photo_total": 0,
+    "main_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJboB5R5ulbCew_dfs-SB8zhWFHqv5KsJH4GlPSORiykzcbDA=w36-h36-p-rp-mo-br100",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-28T19:46:04.849Z",
+    "updated_at": "2026-11-28T19:46:04.849Z"
   }
 },
 {
@@ -136490,6 +136634,114 @@
     "photo_count": 6,
     "review_url": "",
     "scraped_at": "2026-11-28T19:43:46.330Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10438,
+  "fields": {
+    "client": 30,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kQmJsVkVka2RzV0ZaSkxURkplWE5PT1UxUE1tYxAB",
+    "author": "Vale",
+    "rating": 5,
+    "date": "2026-07-01",
+    "date_text": "Hace 5 meses",
+    "text": "La comida atención y el ambiente 10/10 muy bonito todo y riquísimo",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:46:04.861Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10439,
+  "fields": {
+    "client": 30,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taQ2EwSktUMUp0ZW1zd1pFNXJTV3RwYzNGaFJYYxAB",
+    "author": "Luis Hurtado",
+    "rating": 1,
+    "date": "2026-06-01",
+    "date_text": "Hace 6 meses",
+    "text": "Le pondría 0 si se pudiera. Alrededor de 1 hora para servir un plato de rachi para llevar, ni siquiera para atención a la mesa. Pésima atención.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:46:04.861Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10440,
+  "fields": {
+    "client": 30,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25RNVowNVFZMjlEUlRORVlXNW1OMDl1WmtaSlExRRAB",
+    "author": "Milagros Ballón",
+    "rating": 1,
+    "date": "2026-03-03",
+    "date_text": "Hace 9 meses",
+    "text": "Parece que no tienen la logística para atender la cantidad de mesas que ponen el local. Tiempo de espera de un pedido 1 hora y media y con el local medianamente vacío. No lo recomiendo para nada",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:46:04.861Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10441,
+  "fields": {
+    "client": 30,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GdFpYZEVVVWQyWW1nemNtcFdSbTh3VFcxTGNVRRAB",
+    "author": "Ana Roxana Espinoza Pariona",
+    "rating": 1,
+    "date": "2026-03-03",
+    "date_text": "Hace 9 meses",
+    "text": "Pesimo servicio si se podria poner 0 le pondría demoran demasiado en atender paso más de una hora para que sirvieran mi pedido cuando reclamas se hacen los desentendidos o que ya esta por salir",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:46:04.861Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10442,
+  "fields": {
+    "client": 30,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsZmVXVnJkME5mYjJGMlZXUkZaVGxhVlcxdlNHYxAB",
+    "author": "Ximena Becerra",
+    "rating": 1,
+    "date": "2026-02-01",
+    "date_text": "Hace 10 meses",
+    "text": "Primera vez que califico con 1 estrella a algún lugar. Pésima experiencia, me hicieron perder 50 minutos de mi tiempo. Hice mi pedido y me dijeron que en 10 minutos estaba listo, esperé 50 MINUTOS y luego de quejarme varias veces y no…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:46:04.861Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 10443,
+  "fields": {
+    "client": 30,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5TFpHdDVkVXQ0VFdWSFowWjFWSGRLVWtOSk9XYxAB",
+    "author": "Javier Andrés Ruiz Diaz",
+    "rating": 1,
+    "date": "2026-02-01",
+    "date_text": "Hace 10 meses",
+    "text": "Si pudiera ponerle 0 estrellas lo haría. Pero el sistema permite mínimo 1 estrella pero este lugar se merece CERO estrellas. Pésimo ambiente, pésima atención, todos los clientes quejándose porque no llega la comida. A mi me hicieron esperar…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T19:46:04.861Z"
   }
 }
 ]
