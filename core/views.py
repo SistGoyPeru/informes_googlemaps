@@ -1296,9 +1296,21 @@ def ranked_clients(queryset=None):
     return rows
 
 
+def _scraping_disabled(request):
+    messages.error(
+        request,
+        "La actualización desde Google Maps está desactivada en Render (plan Free). "
+        "Se muestran los datos guardados. Para actualizar, ejecuta "
+        "python manage.py sync_reviews y sync_photos en local, o usa un plan de pago.",
+    )
+
+
 def search(request):
     form = ClientUrlForm(request.POST or None)
     if request.method == "POST" and form.is_valid():
+        if not settings.ENABLE_SCRAPING:
+            _scraping_disabled(request)
+            return redirect("search")
         try:
             client = ingest(form.cleaned_data["url"], user_data_dir=profile_dir())
             category = form.cleaned_data.get("category", "").strip()
@@ -1826,6 +1838,9 @@ def dashboard(request, pk):
 
 def refresh(request, pk):
     if request.method == "POST":
+        if not settings.ENABLE_SCRAPING:
+            _scraping_disabled(request)
+            return redirect("dashboard", pk=pk)
         client = get_object_or_404(Client, pk=pk)
         try:
             full = request.POST.get("full") == "1"
@@ -1867,6 +1882,9 @@ def delete_client(request, pk):
 
 def refresh_all(request):
     if request.method == "POST":
+        if not settings.ENABLE_SCRAPING:
+            _scraping_disabled(request)
+            return redirect("search")
         updated = 0
         added = 0
         for client in Client.objects.all():

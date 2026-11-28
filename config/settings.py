@@ -90,6 +90,12 @@ STORAGES = {
     "default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
     "staticfiles": {"BACKEND": "whitenoise.storage.CompressedStaticFilesStorage"},
 }
+# En Render el plan Free no tiene memoria para lanzar Chromium dentro del
+# worker. El scraping se desactiva por defecto allí y se hace con comandos.
+ENABLE_SCRAPING = os.environ.get(
+    "ENABLE_SCRAPING", "0" if os.environ.get("RENDER") else "1"
+) == "1"
+
 BRAND_NAME = "SistGoy Seo Maps"
 BRAND_TAGLINE = "Consultoría de posicionamiento local en Google Maps"
 BRAND_CTA = "Escríbeme y recibe el plan mensual para posicionar tu ficha"

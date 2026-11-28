@@ -80,6 +80,27 @@ Si por algún motivo no se cargaron, puedes forzar la carga:
 - El scraping con Playwright necesita Chromium. El build lo instala; si falla por dependencias del sistema, el resto de la app (dashboard y PDF) sigue funcionando. Para scraping completo, usa un plan de pago o un Docker con `playwright install --with-deps chromium`.
 - Después de cambiar código en GitHub, Render redespliega automáticamente.
 
+## Scraping desactivado en Render (importante)
+
+El plan Free no tiene memoria para lanzar Chromium dentro del worker de Gunicorn. Al pulsar **Actualizar**, el worker moría y Render devolvía **502**.
+
+Por eso, cuando la app detecta `RENDER`, desactiva automáticamente el scraping:
+
+- Se ocultan los botones **Buscar**, **Actualizar**, **Actualizar todos** y **ACTUALIZAR DATOS**.
+- Si alguien llama a esas URLs directamente, se muestra un mensaje claro y no se lanza Chromium.
+- El dashboard, los filtros y los PDF siguen funcionando con los datos guardados en PostgreSQL.
+
+Para actualizar datos en Render:
+
+1. Hazlo en local (`python manage.py sync_reviews`, `python manage.py sync_photos`) y vuelve a subir el fixture si hace falta; o
+2. Usa un plan de pago con más memoria y añade la variable `ENABLE_SCRAPING=1` al servicio.
+
+En local el scraping sigue activo por defecto. La variable `ENABLE_SCRAPING` permite forzar el comportamiento en cualquier entorno.
+
+## Solución al error `502 Bad Gateway` tras Actualizar
+
+Causa: falta de memoria al iniciar Chromium en el worker. Solución: lo descrito arriba (scraping desactivado en Render).
+
 ## Solución al error `Executable doesn't exist at .../chromium_headless_shell-1255/...`
 
 Playwright intenta usar el *headless shell*, que a veces no se descarga en Render. Corregido de dos formas:

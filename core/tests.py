@@ -1,7 +1,7 @@
 from datetime import date, timedelta
 from unittest.mock import MagicMock, patch
 
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
@@ -1126,4 +1126,44 @@ class VerdictTests(TestCase):
         self.assertContains(response, 'class="verdict verdict-red"')
         self.assertContains(response, "RECOMENDACIÓN:")
         self.assertContains(response, "Responde")
+
+
+class ScrapingDisabledTests(TestCase):
+    def setUp(self):
+        self.client_obj = Client.objects.create(
+            source_url="https://a.test",
+            place_id="render-disabled",
+            name="Prueba Render",
+        )
+
+    @override_settings(ENABLE_SCRAPING=False)
+    def test_refresh_does_not_launch_browser(self):
+        with patch("core.views.ingest") as ingest_mock:
+            response = self.client.post(reverse("refresh", args=[self.client_obj.pk]))
+        ingest_mock.assert_not_called()
+        self.assertEqual(response.status_code, 302)
+
+    @override_settings(ENABLE_SCRAPING=False)
+    def test_refresh_all_does_not_launch_browser(self):
+        with patch("core.views.ingest") as ingest_mock:
+            response = self.client.post(reverse("refresh_all"))
+        ingest_mock.assert_not_called()
+        self.assertEqual(response.status_code, 302)
+
+    @override_settings(ENABLE_SCRAPING=False)
+    def test_search_post_does_not_launch_browser(self):
+        with patch("core.views.ingest") as ingest_mock:
+            response = self.client.post(
+                reverse("search"),
+                {"url": "https://www.google.com/maps/place/Prueba?hl=es"},
+            )
+        ingest_mock.assert_not_called()
+        self.assertEqual(response.status_code, 302)
+
+    @override_settings(ENABLE_SCRAPING=False)
+    def test_scraping_buttons_hidden(self):
+        response = self.client.get(reverse("search"))
+        self.assertNotContains(response, "ACTUALIZAR TODOS")
+        response = self.client.get(reverse("dashboard", args=[self.client_obj.pk]))
+        self.assertNotContains(response, "ACTUALIZAR DATOS")
 

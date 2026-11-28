@@ -4,6 +4,7 @@ from urllib.parse import quote
 
 def brand(request):
     return {
+        "enable_scraping": settings.ENABLE_SCRAPING,
         "brand_name": settings.BRAND_NAME,
         "brand_tagline": settings.BRAND_TAGLINE,
         "brand_cta": settings.BRAND_CTA,

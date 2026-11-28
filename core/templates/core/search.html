@@ -7,6 +7,7 @@
     <h1>Encuentra cualquier<br><em>negocio en el mapa</em></h1>
     <p class="impact-lead">Pega la URL del cliente y situamos su ficha: nombre, dirección, categoría, país, zona, horario y reseñas reales.</p>
 
+    {% if enable_scraping %}
     <form method="post" class="impact-form">
       {% csrf_token %}
       <label class="impact-label" for="id_url">URL DEL CLIENTE</label>
@@ -17,6 +18,9 @@
       </div>
       {{ form.url.errors }}
     </form>
+    {% else %}
+    <p class="impact-lead"><small>Consulta los clientes guardados más abajo. La búsqueda nueva está desactivada en este despliegue.</small></p>
+    {% endif %}
 
     <div class="impact-tags"><span>DIRECCIÓN</span><span>CATEGORÍA</span><span>HORARIO</span><span>RESEÑAS</span></div>
   </div>
@@ -52,7 +56,7 @@
     <h2>CLIENTES BUSCADOS · PAÍS / ZONA / CATEGORÍA</h2>
     <div class="head-actions">
       <span class="panel-count">{{ clients|length }} REGISTROS GUARDADOS</span>
-      {% if clients %}
+      {% if clients and enable_scraping %}
         <form method="post" action="{% url 'refresh_all' %}">{% csrf_token %}<button class="g-outline-btn" type="submit">ACTUALIZAR TODOS</button></form>
       {% endif %}
     </div>
@@ -116,7 +120,7 @@
           <p class="place-address">{{ item.address|default:"Sin dirección"|truncatechars:64 }}</p>
           <div class="place-card-foot">
             <a class="place-link" href="{% url 'dashboard' item.pk %}">VER FICHA →</a>
-            <form method="post" action="{% url 'refresh' item.pk %}">{% csrf_token %}<input type="hidden" name="next" value="{% url 'search' %}"><button class="g-mini-btn" type="submit">ACTUALIZAR</button><button class="g-mini-btn" type="submit" name="full" value="1">TODAS</button></form>
+            {% if enable_scraping %}<form method="post" action="{% url 'refresh' item.pk %}">{% csrf_token %}<input type="hidden" name="next" value="{% url 'search' %}"><button class="g-mini-btn" type="submit">ACTUALIZAR</button><button class="g-mini-btn" type="submit" name="full" value="1">TODAS</button></form>{% endif %}
             <form method="post" action="{% url 'delete_client' item.pk %}" onsubmit="return confirm('¿Eliminar {{ item.name }} y sus reseñas?');">{% csrf_token %}<button class="g-mini-btn danger" type="submit">ELIMINAR</button></form>
           </div>
         </article>

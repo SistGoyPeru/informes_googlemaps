@@ -24,3 +24,5 @@ services:
           property: connectionString
       - key: ALLOWED_HOSTS
         value: "informes-googlemaps.onrender.com"
+      - key: ENABLE_SCRAPING
+        value: "0"
