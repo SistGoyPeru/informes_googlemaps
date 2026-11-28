@@ -19,7 +19,15 @@
       {{ form.url.errors }}
     </form>
     {% else %}
-    <p class="impact-lead"><small>Consulta los clientes guardados más abajo. La búsqueda nueva está desactivada en este despliegue.</small></p>
+    <form method="get" class="impact-form">
+      <label class="impact-label" for="id_q">BUSCAR CLIENTE GUARDADO</label>
+      <div class="impact-input-row">
+        <span class="impact-search-icon"></span>
+        <input type="text" id="id_q" name="q" class="neon-input" value="{{ q }}" placeholder="Nombre, categoría, zona o dirección">
+        <button class="impact-btn" type="submit"><span>Buscar</span></button>
+      </div>
+    </form>
+    <p class="impact-lead"><small>Busca entre los clientes guardados. La búsqueda nueva por URL de Google Maps está desactivada en este despliegue.</small></p>
     {% endif %}
 
     <div class="impact-tags"><span>DIRECCIÓN</span><span>CATEGORÍA</span><span>HORARIO</span><span>RESEÑAS</span></div>

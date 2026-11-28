@@ -1164,6 +1164,20 @@ class ScrapingDisabledTests(TestCase):
     def test_scraping_buttons_hidden(self):
         response = self.client.get(reverse("search"))
         self.assertNotContains(response, "ACTUALIZAR TODOS")
+        self.assertContains(response, 'name="q"')
         response = self.client.get(reverse("dashboard", args=[self.client_obj.pk]))
         self.assertNotContains(response, "ACTUALIZAR DATOS")
+
+    @override_settings(ENABLE_SCRAPING=False)
+    def test_search_by_text_filters_saved_clients(self):
+        Client.objects.create(
+            source_url="https://b.test",
+            place_id="burger-test",
+            name="Burger Prueba",
+            category="Hamburguesería",
+            zone="Terrassa",
+        )
+        response = self.client.get(reverse("search"), {"q": "burger"})
+        self.assertContains(response, "Burger Prueba")
+        self.assertNotContains(response, "Prueba Render")
 

@@ -1321,6 +1321,7 @@ def search(request):
             return redirect("dashboard", pk=client.pk)
         except Exception as error:
             messages.error(request, f"No se pudo analizar la URL: {error}")
+    q = request.GET.get("q", "").strip()
     min_reviews = _safe_int(request.GET.get("min_resenas"), 0)
     min_rating = _safe_int(request.GET.get("min_rating"), 0) / 10
     order = request.GET.get("orden", "reviews")
@@ -1332,6 +1333,18 @@ def search(request):
         row.seo_score = summary["score"]
         row.seo_state = summary["state"]
         row.seo_pillars = summary["pillars"]
+    if q:
+        needle = q.casefold()
+        clients = [
+            row for row in clients
+            if any(
+                needle in (value or "").casefold()
+                for value in (
+                    row.name, row.category, row.address, row.zone, row.country,
+                    row.resolved_url or "", row.source_url or "",
+                )
+            )
+        ]
     if min_reviews:
         clients = [row for row in clients if row.rank_count >= min_reviews]
     if min_rating:
@@ -1368,6 +1381,7 @@ def search(request):
         "core/search.html",
         {
             "form": form,
+            "q": q,
             "clients": clients,
             "min_reviews": min_reviews,
             "min_rating": min_rating,
