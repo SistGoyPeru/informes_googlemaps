@@ -10,6 +10,14 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 from urllib.request import Request, urlopen
 
+# En Render el directorio /opt/render/.cache no se incluye en el artifact del
+# build. Guardamos los navegadores dentro del proyecto para que sí persistan.
+if os.environ.get("RENDER"):
+    os.environ.setdefault(
+        "PLAYWRIGHT_BROWSERS_PATH",
+        str(Path(__file__).resolve().parents[1] / ".playwright"),
+    )
+
 from playwright.sync_api import Error as PlaywrightError
 from playwright.sync_api import sync_playwright
 

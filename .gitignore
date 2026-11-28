@@ -12,3 +12,4 @@ data/clients/
 Thumbs.db
 check_srv.ps1
 staticfiles/
+.playwright/

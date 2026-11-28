@@ -85,7 +85,7 @@ Si por algún motivo no se cargaron, puedes forzar la carga:
 Playwright intenta usar el *headless shell*, que a veces no se descarga en Render. Corregido de dos formas:
 
 1. `core/maps.py` usa directamente el canal `chromium` cuando no hay Chrome del sistema, en vez del headless shell.
-2. `build.sh` instala los navegadores en `/opt/render/.cache/ms-playwright` (la misma ruta que Render consulta en runtime) y ya no oculta errores con `|| true`.
+2. `build.sh` instala los navegadores en **`.playwright/` dentro del proyecto**, porque `/opt/render/.cache` no se incluye en el artifact de Render. `core/maps.py` apunta a esa misma carpeta en runtime cuando detecta `RENDER`. El directorio está en `.gitignore` para no subir cientos de MB a GitHub.
 
 Tras hacer **Manual Deploy**, el log debe mostrar la descarga de Chromium. Si sigue fallando, abre **Shell** en Render y ejecuta `playwright install chromium` para ver el error real (permisos, red, etc.).
 
