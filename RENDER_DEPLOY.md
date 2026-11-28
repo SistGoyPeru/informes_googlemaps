@@ -44,19 +44,38 @@ Si cambias el nombre del servicio, actualiza `ALLOWED_HOSTS` en `render.yaml` co
 
 5. Pulsa **Create Web Service** y espera al despliegue.
 
+## La base de datos en Render
+
+`render.yaml` crea una base **PostgreSQL** llamada `sistgoy-db` en la misma cuenta de Render. Render inyecta automáticamente la URL de conexión en la variable `DATABASE_URL` del servicio web, y `config/settings.py` la usa en lugar de SQLite.
+
+Qué pasa en cada despliegue:
+
+1. `python manage.py migrate --noinput` crea las tablas si no existen.
+2. `python manage.py bootstrap_demo` carga `core/fixtures/demo.json` **solo si no hay ningún cliente**. No duplica datos en despliegues posteriores.
+3. Arranca Gunicorn.
+
+Los datos guardados en la base PostgreSQL **sobreviven a los redespliegues** (a diferencia de `db.sqlite3`, que es efímero).
+
+Para ver o editar la base:
+- En Render: entra a la base `sistgoy-db` → menú **Connect** → ahí están la *Internal Database URL* (para el servicio web) y la *External Database URL* (para tu PC con psql/pgAdmin).
+- Desde tu PC, con la URL externa: `psql "postgres://..."` y consultas tipo `SELECT count(*) FROM core_client;`.
+
+### Ojo con el plan Free de PostgreSQL
+
+- La base Free **caduca a los 30 días** de creada. Después tienes 14 días de gracia para pasarla a un plan de pago; si no, Render la borra con todos sus datos.
+- Solo 1 GB de almacenamiento y una base Free por workspace.
+- **No tiene backups** automáticos. Para copiar tus datos, usa la URL externa con `pg_dump` o exporta con `python manage.py dumpdata`.
+- Si vas a usar esto de verdad con clientes, cambia la base a un plan de pago (y el servicio web también, porque el Free se duerme).
+
 ## Datos de ejemplo
 
-`bootstrap_demo` se ejecuta en cada arranque, pero **solo carga los datos si no hay ningún cliente**. No duplica información en despliegues posteriores.
-
-Si por algún motivo no se cargaron, abre **Shell** en Render y ejecuta:
-
-```bash
-python manage.py bootstrap_demo
-```
+Si por algún motivo no se cargaron, puedes forzar la carga:
+- En un servicio **de pago**, usa **Shell** y ejecuta `python manage.py bootstrap_demo`.
+- En el plan **Free no hay Shell**: conecta con `psql` usando la *External Database URL* o cambia temporalmente el servicio a un plan de pago.
 
 ## Notas importantes
 
-- El plan Free **se duerme** tras ~15 min de inactividad; la primera visita puede tardar 30-60 s.
+- El plan Free del **servicio web** se duerme tras ~15 min de inactividad; la primera visita puede tardar 30-60 s.
 - `db.sqlite3`, `media/exports/` y `.env` están en `.gitignore`: no se suben a GitHub.
 - Los PDF generados se guardan en `media/exports/`, que en Render es efímero. Se regeneran cada vez que abres la URL del informe.
 - El scraping con Playwright necesita Chromium. El build lo instala; si falla por dependencias del sistema, el resto de la app (dashboard y PDF) sigue funcionando. Para scraping completo, usa un plan de pago o un Docker con `playwright install --with-deps chromium`.
