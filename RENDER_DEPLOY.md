@@ -80,6 +80,14 @@ Si por algún motivo no se cargaron, puedes forzar la carga:
 - El scraping con Playwright necesita Chromium. El build lo instala; si falla por dependencias del sistema, el resto de la app (dashboard y PDF) sigue funcionando. Para scraping completo, usa un plan de pago o un Docker con `playwright install --with-deps chromium`.
 - Después de cambiar código en GitHub, Render redespliega automáticamente.
 
+## Solución al error `value too long for type character varying(200)`
+
+Aparece al cargar `core/fixtures/demo.json` en PostgreSQL. SQLite ignora `max_length`, pero PostgreSQL no: las URLs de Google Maps tienen hasta 472 caracteres y los campos `source_url`, `resolved_url`, `website_url`, `competitor_url` y `review_url` estaban limitados a 200/500.
+
+Ya está corregido con la migración `0013_widen_urls` (campos ampliados a 2000). Además, `bootstrap_demo` ahora recarga el ejemplo si falta cualquiera de los 6 clientes demo, por si una carga anterior se interrumpió.
+
+Solo tienes que hacer **Manual Deploy → Deploy latest commit**. No necesitas tocar la base a mano.
+
 ## Solución al error `no such table: core_review`
 
 Significa que la app está usando **SQLite** (no PostgreSQL) y que además no se ejecutaron las migraciones. En el trace aparece `django/db/backends/sqlite3/base.py`.

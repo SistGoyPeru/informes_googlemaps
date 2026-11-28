@@ -3,8 +3,8 @@ from django.utils import timezone
 
 
 class Client(models.Model):
-    source_url = models.URLField()
-    resolved_url = models.URLField(blank=True)
+    source_url = models.URLField(max_length=2000)
+    resolved_url = models.URLField(blank=True, max_length=2000)
     place_id = models.CharField(max_length=255, unique=True)
     name = models.CharField(max_length=255)
     address = models.CharField(max_length=500, blank=True)
@@ -14,9 +14,9 @@ class Client(models.Model):
     description = models.TextField(blank=True)
     attributes = models.JSONField(default=list, blank=True)
     last_post_date = models.DateField(null=True, blank=True)
-    website_url = models.URLField(blank=True, default="")
+    website_url = models.URLField(blank=True, default="", max_length=2000)
     website_check = models.JSONField(default=dict, blank=True)
-    competitor_url = models.URLField(blank=True, default="")
+    competitor_url = models.URLField(blank=True, default="", max_length=2000)
     competitor_category = models.CharField(max_length=255, blank=True)
     zone = models.CharField(max_length=255, blank=True)
     raw_data = models.JSONField(default=dict, blank=True)
@@ -47,7 +47,7 @@ class Review(models.Model):
     owner_response = models.TextField(blank=True)
     helpful_count = models.PositiveIntegerField(default=0)
     photo_count = models.PositiveIntegerField(default=0)
-    review_url = models.URLField(max_length=500, blank=True, default="")
+    review_url = models.URLField(max_length=2000, blank=True, default="")
     scraped_at = models.DateTimeField(default=timezone.now)
 
     class Meta:
