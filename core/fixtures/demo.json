@@ -68011,6 +68011,748 @@
   }
 },
 {
+  "model": "core.client",
+  "pk": 38,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/Restaurant+%22La+Fogata%22/@-11.7766916,-77.1649991,20.5z/data=!4m6!3m5!1s0x91067f8999cea9cd:0x54c674bb571aebe0!8m2!3d-11.7765322!4d-77.1645939!16s%2Fg%2F11ckwzll78?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=56a8efb9-454d-4edc-80f6-21ebfc170cc5&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/Restaurant+%22La+Fogata%22/@-11.7766916,-77.1649991,20z/data=!4m6!3m5!1s0x91067f8999cea9cd:0x54c674bb571aebe0!8m2!3d-11.7765322!4d-77.1645939!16s%2Fg%2F11ckwzll78?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJzanOmYl_BpER4OsaV7t0xlQ",
+    "name": "Restaurant \"La Fogata\"",
+    "address": "6RFP+95J, Ancón 15123, Perú",
+    "country": "Perú",
+    "category": "",
+    "categories": [],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/Restaurant+%22La+Fogata%22/@-11.7766916,-77.1649991,20.5z/data=!4m6!3m5!1s0x91067f8999cea9cd:0x54c674bb571aebe0!8m2!3d-11.7765322!4d-77.1645939!16s%2Fg%2F11ckwzll78?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=56a8efb9-454d-4edc-80f6-21ebfc170cc5&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/Restaurant+%22La+Fogata%22/@-11.7766916,-77.1649991,20z/data=!4m6!3m5!1s0x91067f8999cea9cd:0x54c674bb571aebe0!8m2!3d-11.7765322!4d-77.1645939!16s%2Fg%2F11ckwzll78?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJzanOmYl_BpER4OsaV7t0xlQ",
+      "name": "Restaurant \"La Fogata\"",
+      "address": "6RFP+95J, Ancón 15123, Perú",
+      "country": "Perú",
+      "category": "",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Ancón",
+      "hours": "sábado, De 18:00 a 23:00",
+      "phone": "+51 1 5521836",
+      "rating": 4.4,
+      "review_total": 56,
+      "rating_counts": {
+        "5": 36,
+        "4": 11,
+        "3": 5,
+        "2": 3,
+        "1": 0
+      },
+      "reviews": [
+        {
+          "author": "Fernando Alberto Carhua Nolasco",
+          "rating": 1.0,
+          "date": "2026-11-21",
+          "date_text": "Hace una semana",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGbWIxSTJOVTlEZEd4d2VUVjZOM1pKTFZScFZXYxAB"
+        },
+        {
+          "author": "Milagros Marlene Anhuaman Herrera",
+          "rating": 5.0,
+          "date": "2026-11-07",
+          "date_text": "Hace 3 semanas",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25rM1NWQm1VRUZ3WVhkTFRteHBibmhaWldJd1JIYxAB"
+        },
+        {
+          "author": "Luis Palomares",
+          "rating": 3.0,
+          "date": "2026-07-31",
+          "date_text": "Hace 4 meses",
+          "text": "Sabor basico..",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SWVh6aHhlamREZUZGSldGWnlWa0oxYW5WWFYyYxAB"
+        },
+        {
+          "author": "Ruben Carbajal",
+          "rating": 4.0,
+          "date": "2026-06-01",
+          "date_text": "Hace 6 meses",
+          "text": "Nunca pierde su toque",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5S1lWSlhTeTFMT0ZsSVZFVTNVREZUWTNGaGJWRRAB"
+        },
+        {
+          "author": "Cristhian Ramirez Cerda",
+          "rating": 5.0,
+          "date": "2026-06-01",
+          "date_text": "Hace 6 meses",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xONVdGQXhaMGQwYUdOMmFrcHlRakpZUWtzM1dWRRAB"
+        },
+        {
+          "author": "Adriana Violeta Fernandez Aguilar",
+          "rating": 5.0,
+          "date": "2026-04-02",
+          "date_text": "Hace 8 meses",
+          "text": "Muy delicioso su pollito, y las cremas son topppp👏🏼👌…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OU09HeFBUR0pLVFZOaGMwdE5TbDlpYTA5Qk5GRRAB"
+        },
+        {
+          "author": "Luis Orlando Barron garcia",
+          "rating": 5.0,
+          "date": "2025-11-28",
+          "date_text": "Hace un año",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNnb1pHS2RnEAE"
+        },
+        {
+          "author": "German Del castillo",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURUMHN5TU5nEAE"
+        },
+        {
+          "author": "Rino Huertas",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Fecha de edición: Hace 2 años",
+          "text": "Lo maximo en polleria",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURTNDR5LWhRRRAB"
+        },
+        {
+          "author": "Williams Sullon Gonzales",
+          "rating": 4.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "Una de las pollerías más antiguas en Ancón, siguen con la tradición del agüadito.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ5dUtycjlnRRAB"
+        },
+        {
+          "author": "Jorge jesus Ortega flores",
+          "rating": 5.0,
+          "date": "2024-11-28",
+          "date_text": "Hace 2 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUROanA3eEV3EAE"
+        },
+        {
+          "author": "Cecilia Estelita Macalupu Cordova",
+          "rating": 4.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNadV9UMzh3RRAB"
+        },
+        {
+          "author": "Estefany Cueva",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "El pollo más rico de Ancón y el mejor aguadito 💕👌🏻✨✨✨…",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNwak51czBRRRAB"
+        },
+        {
+          "author": "cristian huertas bocanegra",
+          "rating": 4.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURKeE5LRG53RRAB"
+        },
+        {
+          "author": "jose cotrina vasquez",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURocXRySHhBRRAB"
+        },
+        {
+          "author": "Xiomara Fernanda Montalvo Tarazona",
+          "rating": 5.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURCdFBpeTV3RRAB"
+        },
+        {
+          "author": "Roxana Tirado",
+          "rating": 4.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "Buena atención y su pollo ala brasa exelente",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNCLThuRExREAE"
+        },
+        {
+          "author": "Zulema Chávez",
+          "rating": 3.0,
+          "date": "2023-11-29",
+          "date_text": "Hace 3 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCOXVfMDd3RRAB"
+        },
+        {
+          "author": "Carolina Bendezu Hernandez",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Buenos pollos de tamaño moderado, aguadito de cortesía, ricas cremas y buena atención.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMtdXFLbjRnRRAB"
+        },
+        {
+          "author": "Alfredo Blas Falcon",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMtaEltOERnEAE"
+        },
+        {
+          "author": "ricardo bobadilla",
+          "rating": 4.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNlaGVELU93EAE"
+        },
+        {
+          "author": "Lissetz Vilchez Colonio",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "Ricooo",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR1d0szbEN3EAE"
+        },
+        {
+          "author": "Jesai",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN1b09xQXpnRRAB"
+        },
+        {
+          "author": "Elena Saravia",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMyOTVla3pBRRAB"
+        },
+        {
+          "author": "Yvette Adriana Ninán Tello",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Fecha de edición: Hace 4 años",
+          "text": "Muy rico el pollo, servicio de primera y todo muy fresco",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURRczUyc0JREAE"
+        },
+        {
+          "author": "yampier saavedra campaña",
+          "rating": 4.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNtcE1YS2xnRRAB"
+        },
+        {
+          "author": "Cesar Jesus Valverde Diaz",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Hace 4 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNtcE1pS0dREAE"
+        },
+        {
+          "author": "Julio Richard Castañeda Chinga",
+          "rating": 5.0,
+          "date": "2022-11-29",
+          "date_text": "Fecha de edición: Hace 4 años",
+          "text": "Un pollo a la brasa excelente y muy grata atencion",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHd3JIb0VBEAE"
+        },
+        {
+          "author": "Zulema Isabel Beatriz Dulanto Rodriguez",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "El pollito es súper rico es mi pollería favorita",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2OEpxNjNRRRAB"
+        },
+        {
+          "author": "José A.",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "Delicioso 😋...…",
+          "owner_response": "",
+          "helpful_count": 1,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2a2JlbnlnRRAB"
+        },
+        {
+          "author": "Michel Fernandez",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "El mejor pollo para compartir en familia.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNhenVyVFVnEAE"
+        },
+        {
+          "author": "Richard Vasquez",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURxZ05mRDdRRRAB"
+        },
+        {
+          "author": "Dajhanara Capeletti",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNxenZhaHhRRRAB"
+        },
+        {
+          "author": "Miguel Julca Quesada",
+          "rating": 5.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNxN0tYSVlBEAE"
+        },
+        {
+          "author": "Cielo More",
+          "rating": 4.0,
+          "date": "2021-11-29",
+          "date_text": "Hace 5 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURTdTdmWmtBRRAB"
+        },
+        {
+          "author": "Jorge Quintana",
+          "rating": 4.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "Buen pollo a la brasa.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURpcUxMeDVnRRAB"
+        },
+        {
+          "author": "Jerson Tandaypan Huertas",
+          "rating": 5.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNzX3RydHpRRRAB"
+        },
+        {
+          "author": "ROBERTO TARAZONA",
+          "rating": 4.0,
+          "date": "2020-11-29",
+          "date_text": "Hace 6 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNzN05iRHRRRRAB"
+        },
+        {
+          "author": "Carlos Enrique Rumaldo Capcha",
+          "rating": 4.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Es bueno",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMwNE9qaTh3RRAB"
+        },
+        {
+          "author": "Elena Ocaña",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURrcGYzWXpnRRAB"
+        },
+        {
+          "author": "Rebeca Egoavil",
+          "rating": 3.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNZbTZmTFBnEAE"
+        },
+        {
+          "author": "Lg L Bello",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURva003STJnRRAB"
+        },
+        {
+          "author": "Reygardo Fuster",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Tiene pollos deliciosos y frescos",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNvLTlPNnRBRRAB"
+        },
+        {
+          "author": "Freddy Romero palacios",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURJMzRIbkxBEAE"
+        },
+        {
+          "author": "sebastian alexis camacho odar",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "Buen pollo a la brasa",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURJeTl6X0x3EAE"
+        },
+        {
+          "author": "David Vera",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURJbGU3NVdnEAE"
+        },
+        {
+          "author": "Angelo Rolleri",
+          "rating": 5.0,
+          "date": "2019-11-30",
+          "date_text": "Hace 7 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJX3ZYbHFnRRAB"
+        },
+        {
+          "author": "Nelly Venturo",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURBclAzVVR3EAE"
+        },
+        {
+          "author": "Jaqueline Bohórquez",
+          "rating": 2.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "La vez que fui estaba lleno de hombres bebiendo y gritando, casi no había espacio para pasar y el local es tema cerrado que dentro sólo hueles a grasa. El sabor del pollo masomenos.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3Z3BtdGRnEAE"
+        },
+        {
+          "author": "Peter Barreda",
+          "rating": 5.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURnX3ZiMVNBEAE"
+        },
+        {
+          "author": "Humberto HernandeZ",
+          "rating": 3.0,
+          "date": "2018-11-30",
+          "date_text": "Hace 8 años",
+          "text": "Buena comida, buena atención y limpieza..",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURBMG9IOW9nRRAB"
+        },
+        {
+          "author": "Leidy Elida Garay Chavez",
+          "rating": 5.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN3ODU2LXBnRRAB"
+        },
+        {
+          "author": "martin DQ",
+          "rating": 2.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "la fogata.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3aDh6Rkh3EAE"
+        },
+        {
+          "author": "Danny Mendoza Yenque",
+          "rating": 2.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "Es bueno pero mucho demoran, mejor está Las Brasas",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSURRME1leEpREAE"
+        },
+        {
+          "author": "Wilhelman Gerson Alayo Albornóz",
+          "rating": 5.0,
+          "date": "2017-11-30",
+          "date_text": "Hace 9 años",
+          "text": "Generoso pollo a la brasa y sobretodo muy bueno.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChdDSUhNMG9nS0VJQ0FnSURnMFpyYjFRRRAB"
+        },
+        {
+          "author": "Deysi Leiva",
+          "rating": 3.0,
+          "date": "2016-11-30",
+          "date_text": "Hace 10 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNBcjlIRWV3EAE"
+        }
+      ],
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU0ujTkXAIF-mUFFSuKkA1tTlwVopdUlPleoP7dw1FrfSHm7U4=w36-h36-p-rp-mo-br100",
+      "limited": false
+    },
+    "hours": "sábado, De 18:00 a 23:00",
+    "phone": "+51 1 5521836",
+    "rating": 4.4,
+    "review_total": 56,
+    "rating_counts": {
+      "5": 36,
+      "4": 11,
+      "3": 5,
+      "2": 3,
+      "1": 0
+    },
+    "photo_total": 0,
+    "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU0ujTkXAIF-mUFFSuKkA1tTlwVopdUlPleoP7dw1FrfSHm7U4=w36-h36-p-rp-mo-br100",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-28T20:04:37.093Z",
+    "updated_at": "2026-11-28T20:04:37.093Z"
+  }
+},
+{
   "model": "core.review",
   "pk": 7,
   "fields": {
@@ -167836,6 +168578,1014 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-28T20:03:25.565Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11464,
+  "fields": {
+    "client": 38,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGbWIxSTJOVTlEZEd4d2VUVjZOM1pKTFZScFZXYxAB",
+    "author": "Fernando Alberto Carhua Nolasco",
+    "rating": 1,
+    "date": "2026-11-21",
+    "date_text": "Hace una semana",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11465,
+  "fields": {
+    "client": 38,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25rM1NWQm1VRUZ3WVhkTFRteHBibmhaWldJd1JIYxAB",
+    "author": "Milagros Marlene Anhuaman Herrera",
+    "rating": 5,
+    "date": "2026-11-07",
+    "date_text": "Hace 3 semanas",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11466,
+  "fields": {
+    "client": 38,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SWVh6aHhlamREZUZGSldGWnlWa0oxYW5WWFYyYxAB",
+    "author": "Luis Palomares",
+    "rating": 3,
+    "date": "2026-07-31",
+    "date_text": "Hace 4 meses",
+    "text": "Sabor basico..",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11467,
+  "fields": {
+    "client": 38,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5S1lWSlhTeTFMT0ZsSVZFVTNVREZUWTNGaGJWRRAB",
+    "author": "Ruben Carbajal",
+    "rating": 4,
+    "date": "2026-06-01",
+    "date_text": "Hace 6 meses",
+    "text": "Nunca pierde su toque",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11468,
+  "fields": {
+    "client": 38,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xONVdGQXhaMGQwYUdOMmFrcHlRakpZUWtzM1dWRRAB",
+    "author": "Cristhian Ramirez Cerda",
+    "rating": 5,
+    "date": "2026-06-01",
+    "date_text": "Hace 6 meses",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11469,
+  "fields": {
+    "client": 38,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OU09HeFBUR0pLVFZOaGMwdE5TbDlpYTA5Qk5GRRAB",
+    "author": "Adriana Violeta Fernandez Aguilar",
+    "rating": 5,
+    "date": "2026-04-02",
+    "date_text": "Hace 8 meses",
+    "text": "Muy delicioso su pollito, y las cremas son topppp👏🏼👌…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11470,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNnb1pHS2RnEAE",
+    "author": "Luis Orlando Barron garcia",
+    "rating": 5,
+    "date": "2025-11-28",
+    "date_text": "Hace un año",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11471,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURUMHN5TU5nEAE",
+    "author": "German Del castillo",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11472,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURTNDR5LWhRRRAB",
+    "author": "Rino Huertas",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Fecha de edición: Hace 2 años",
+    "text": "Lo maximo en polleria",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11473,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ5dUtycjlnRRAB",
+    "author": "Williams Sullon Gonzales",
+    "rating": 4,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "Una de las pollerías más antiguas en Ancón, siguen con la tradición del agüadito.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11474,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUROanA3eEV3EAE",
+    "author": "Jorge jesus Ortega flores",
+    "rating": 5,
+    "date": "2024-11-28",
+    "date_text": "Hace 2 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11475,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNadV9UMzh3RRAB",
+    "author": "Cecilia Estelita Macalupu Cordova",
+    "rating": 4,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11476,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNwak51czBRRRAB",
+    "author": "Estefany Cueva",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "El pollo más rico de Ancón y el mejor aguadito 💕👌🏻✨✨✨…",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11477,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURKeE5LRG53RRAB",
+    "author": "cristian huertas bocanegra",
+    "rating": 4,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11478,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURocXRySHhBRRAB",
+    "author": "jose cotrina vasquez",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11479,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURCdFBpeTV3RRAB",
+    "author": "Xiomara Fernanda Montalvo Tarazona",
+    "rating": 5,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11480,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNCLThuRExREAE",
+    "author": "Roxana Tirado",
+    "rating": 4,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "Buena atención y su pollo ala brasa exelente",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11481,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCOXVfMDd3RRAB",
+    "author": "Zulema Chávez",
+    "rating": 3,
+    "date": "2023-11-29",
+    "date_text": "Hace 3 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11482,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMtdXFLbjRnRRAB",
+    "author": "Carolina Bendezu Hernandez",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Buenos pollos de tamaño moderado, aguadito de cortesía, ricas cremas y buena atención.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11483,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMtaEltOERnEAE",
+    "author": "Alfredo Blas Falcon",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11484,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNlaGVELU93EAE",
+    "author": "ricardo bobadilla",
+    "rating": 4,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11485,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR1d0szbEN3EAE",
+    "author": "Lissetz Vilchez Colonio",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "Ricooo",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11486,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN1b09xQXpnRRAB",
+    "author": "Jesai",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11487,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMyOTVla3pBRRAB",
+    "author": "Elena Saravia",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11488,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURRczUyc0JREAE",
+    "author": "Yvette Adriana Ninán Tello",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Fecha de edición: Hace 4 años",
+    "text": "Muy rico el pollo, servicio de primera y todo muy fresco",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11489,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNtcE1YS2xnRRAB",
+    "author": "yampier saavedra campaña",
+    "rating": 4,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11490,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNtcE1pS0dREAE",
+    "author": "Cesar Jesus Valverde Diaz",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Hace 4 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11491,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHd3JIb0VBEAE",
+    "author": "Julio Richard Castañeda Chinga",
+    "rating": 5,
+    "date": "2022-11-29",
+    "date_text": "Fecha de edición: Hace 4 años",
+    "text": "Un pollo a la brasa excelente y muy grata atencion",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11492,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2OEpxNjNRRRAB",
+    "author": "Zulema Isabel Beatriz Dulanto Rodriguez",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "El pollito es súper rico es mi pollería favorita",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11493,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2a2JlbnlnRRAB",
+    "author": "José A.",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "Delicioso 😋...…",
+    "owner_response": "",
+    "helpful_count": 1,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11494,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNhenVyVFVnEAE",
+    "author": "Michel Fernandez",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "El mejor pollo para compartir en familia.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11495,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURxZ05mRDdRRRAB",
+    "author": "Richard Vasquez",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11496,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNxenZhaHhRRRAB",
+    "author": "Dajhanara Capeletti",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11497,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNxN0tYSVlBEAE",
+    "author": "Miguel Julca Quesada",
+    "rating": 5,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11498,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURTdTdmWmtBRRAB",
+    "author": "Cielo More",
+    "rating": 4,
+    "date": "2021-11-29",
+    "date_text": "Hace 5 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11499,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURpcUxMeDVnRRAB",
+    "author": "Jorge Quintana",
+    "rating": 4,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "Buen pollo a la brasa.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11500,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNzX3RydHpRRRAB",
+    "author": "Jerson Tandaypan Huertas",
+    "rating": 5,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11501,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNzN05iRHRRRRAB",
+    "author": "ROBERTO TARAZONA",
+    "rating": 4,
+    "date": "2020-11-29",
+    "date_text": "Hace 6 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11502,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMwNE9qaTh3RRAB",
+    "author": "Carlos Enrique Rumaldo Capcha",
+    "rating": 4,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Es bueno",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11503,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURrcGYzWXpnRRAB",
+    "author": "Elena Ocaña",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11504,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNZbTZmTFBnEAE",
+    "author": "Rebeca Egoavil",
+    "rating": 3,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11505,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURva003STJnRRAB",
+    "author": "Lg L Bello",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11506,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNvLTlPNnRBRRAB",
+    "author": "Reygardo Fuster",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Tiene pollos deliciosos y frescos",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11507,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURJMzRIbkxBEAE",
+    "author": "Freddy Romero palacios",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11508,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURJeTl6X0x3EAE",
+    "author": "sebastian alexis camacho odar",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "Buen pollo a la brasa",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11509,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURJbGU3NVdnEAE",
+    "author": "David Vera",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11510,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJX3ZYbHFnRRAB",
+    "author": "Angelo Rolleri",
+    "rating": 5,
+    "date": "2019-11-30",
+    "date_text": "Hace 7 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11511,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURBclAzVVR3EAE",
+    "author": "Nelly Venturo",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11512,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3Z3BtdGRnEAE",
+    "author": "Jaqueline Bohórquez",
+    "rating": 2,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "La vez que fui estaba lleno de hombres bebiendo y gritando, casi no había espacio para pasar y el local es tema cerrado que dentro sólo hueles a grasa. El sabor del pollo masomenos.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11513,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURnX3ZiMVNBEAE",
+    "author": "Peter Barreda",
+    "rating": 5,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11514,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURBMG9IOW9nRRAB",
+    "author": "Humberto HernandeZ",
+    "rating": 3,
+    "date": "2018-11-30",
+    "date_text": "Hace 8 años",
+    "text": "Buena comida, buena atención y limpieza..",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11515,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN3ODU2LXBnRRAB",
+    "author": "Leidy Elida Garay Chavez",
+    "rating": 5,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11516,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3aDh6Rkh3EAE",
+    "author": "martin DQ",
+    "rating": 2,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "la fogata.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11517,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURRME1leEpREAE",
+    "author": "Danny Mendoza Yenque",
+    "rating": 2,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "Es bueno pero mucho demoran, mejor está Las Brasas",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11518,
+  "fields": {
+    "client": 38,
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURnMFpyYjFRRRAB",
+    "author": "Wilhelman Gerson Alayo Albornóz",
+    "rating": 5,
+    "date": "2017-11-30",
+    "date_text": "Hace 9 años",
+    "text": "Generoso pollo a la brasa y sobretodo muy bueno.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11519,
+  "fields": {
+    "client": 38,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNBcjlIRWV3EAE",
+    "author": "Deysi Leiva",
+    "rating": 3,
+    "date": "2016-11-30",
+    "date_text": "Hace 10 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-28T20:04:37.101Z"
   }
 }
 ]
