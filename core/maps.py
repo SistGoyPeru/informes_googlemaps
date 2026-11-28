@@ -15,18 +15,28 @@ from playwright.sync_api import sync_playwright
 
 
 def _browser_channel():
-    """Usa Chrome del sistema solo si existe; si no, el Chromium de Playwright."""
+    """Elige el navegador disponible: Chrome del sistema o Chromium de Playwright.
+
+    En Render no hay Chrome, y el *headless shell* de Playwright a veces no se
+    instala; el binario completo de Chromium sí. El canal "chromium" obliga a
+    usar ese binario en modo headless nuevo.
+    """
     channel = os.environ.get("PLAYWRIGHT_CHANNEL", "").strip()
     if channel:
         return channel
-    candidates = (
+    system_chrome = (
         Path("/opt/google/chrome/chrome"),
         Path(os.environ.get("ProgramFiles", "")) / "Google/Chrome/Application/chrome.exe",
         Path(os.environ.get("ProgramFiles(x86)", "")) / "Google/Chrome/Application/chrome.exe",
         Path.home() / "AppData/Local/Google/Chrome/Application/chrome.exe",
     )
-    if any(candidate.exists() for candidate in candidates):
+    if any(candidate.exists() for candidate in system_chrome):
         return "chrome"
+    browsers = Path(
+        os.environ.get("PLAYWRIGHT_BROWSERS_PATH", Path.home() / ".cache" / "ms-playwright")
+    )
+    if any(browsers.glob("chromium-*/chrome-linux/chrome")):
+        return "chromium"
     return None
 
 

@@ -2,7 +2,7 @@
 set -o errexit
 
 pip install -r requirements.txt
-(playwright install chromium || true)
+playwright install chromium
 python manage.py collectstatic --noinput
 python manage.py migrate --noinput
 python manage.py bootstrap_demo

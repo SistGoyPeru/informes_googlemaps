@@ -80,6 +80,15 @@ Si por algún motivo no se cargaron, puedes forzar la carga:
 - El scraping con Playwright necesita Chromium. El build lo instala; si falla por dependencias del sistema, el resto de la app (dashboard y PDF) sigue funcionando. Para scraping completo, usa un plan de pago o un Docker con `playwright install --with-deps chromium`.
 - Después de cambiar código en GitHub, Render redespliega automáticamente.
 
+## Solución al error `Executable doesn't exist at .../chromium_headless_shell-1255/...`
+
+Playwright intenta usar el *headless shell*, que a veces no se descarga en Render. Corregido de dos formas:
+
+1. `core/maps.py` elige el canal `chromium` cuando existe el binario completo de Chromium (`chromium-*/chrome-linux/chrome`), en vez del headless shell.
+2. `build.sh` ya no oculta errores con `|| true`: si `playwright install chromium` falla, el build falla con mensaje visible.
+
+Tras hacer **Manual Deploy**, el log debe mostrar la descarga de Chromium. Si sigue fallando, abre **Shell** en Render y ejecuta `playwright install chromium` para ver el error real (permisos, red, etc.).
+
 ## Solución al error `value too long for type character varying(200)`
 
 Aparece al cargar `core/fixtures/demo.json` en PostgreSQL. SQLite ignora `max_length`, pero PostgreSQL no: las URLs de Google Maps tienen hasta 472 caracteres y los campos `source_url`, `resolved_url`, `website_url`, `competitor_url` y `review_url` estaban limitados a 200/500.
