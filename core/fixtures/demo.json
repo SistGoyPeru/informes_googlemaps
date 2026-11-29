@@ -74347,6 +74347,88 @@
   }
 },
 {
+  "model": "core.client",
+  "pk": 41,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/SistGoy/@-11.7787856,-77.1660329,19.54z/data=!4m6!3m5!1s0x91067f5a7dcb291f:0x4fc1f752c6fa90c7!8m2!3d-11.7786374!4d-77.1650486!16s%2Fg%2F11m_y_sp48?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=0f413439-c833-48b9-a4ea-9e9c11dff091&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/SistGoy/@-11.7787856,-77.1660329,19z/data=!4m6!3m5!1s0x91067f5a7dcb291f:0x4fc1f752c6fa90c7!8m2!3d-11.7786374!4d-77.1650486!16s%2Fg%2F11m_y_sp48?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJHynLfVp_BpERx5D6xlL3wU8",
+    "name": "SistGoy",
+    "address": "Ancón 15123, Perú",
+    "country": "Perú",
+    "category": "",
+    "categories": [],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Ancón",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/SistGoy/@-11.7787856,-77.1660329,19.54z/data=!4m6!3m5!1s0x91067f5a7dcb291f:0x4fc1f752c6fa90c7!8m2!3d-11.7786374!4d-77.1650486!16s%2Fg%2F11m_y_sp48?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=0f413439-c833-48b9-a4ea-9e9c11dff091&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/SistGoy/@-11.7787856,-77.1660329,19z/data=!4m6!3m5!1s0x91067f5a7dcb291f:0x4fc1f752c6fa90c7!8m2!3d-11.7786374!4d-77.1650486!16s%2Fg%2F11m_y_sp48?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJHynLfVp_BpERx5D6xlL3wU8",
+      "name": "SistGoy",
+      "address": "Ancón 15123, Perú",
+      "country": "Perú",
+      "category": "",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Ancón",
+      "hours": "domingo, Abierto 24 horas",
+      "phone": "624 59 23 98",
+      "rating": 5.0,
+      "review_total": 1,
+      "rating_counts": {
+        "5": 0,
+        "4": 0,
+        "3": 0,
+        "2": 0,
+        "1": 0
+      },
+      "reviews": [
+        {
+          "author": "Jesus lazarte jaramillo",
+          "rating": 5.0,
+          "date": "2020-11-30",
+          "date_text": "Hace 6 años",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNpM09xQlVREAE"
+        }
+      ],
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV5XSQMfASn0V8dAxeMcjt34SzgqYCRCqTFR0JSfAHg1Qb-GBboKQ=w36-h36-p-rp-mo-ba12-br100",
+      "limited": false
+    },
+    "hours": "domingo, Abierto 24 horas",
+    "phone": "624 59 23 98",
+    "rating": 5.0,
+    "review_total": 1,
+    "rating_counts": {
+      "5": 0,
+      "4": 0,
+      "3": 0,
+      "2": 0,
+      "1": 0
+    },
+    "photo_total": 0,
+    "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV5XSQMfASn0V8dAxeMcjt34SzgqYCRCqTFR0JSfAHg1Qb-GBboKQ=w36-h36-p-rp-mo-ba12-br100",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-11-29T09:52:41.185Z",
+    "updated_at": "2026-11-29T09:52:41.185Z"
+  }
+},
+{
   "model": "core.review",
   "pk": 7,
   "fields": {
@@ -183352,6 +183434,24 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-28T20:10:25.564Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11974,
+  "fields": {
+    "client": 41,
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNpM09xQlVREAE",
+    "author": "Jesus lazarte jaramillo",
+    "rating": 5,
+    "date": "2020-11-30",
+    "date_text": "Hace 6 años",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-11-29T09:52:41.194Z"
   }
 }
 ]
