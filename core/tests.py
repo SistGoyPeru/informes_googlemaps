@@ -1,4 +1,4 @@
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from io import StringIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -9,7 +9,7 @@ from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
-from . import maps
+from . import maps, services
 from .models import Client, Review
 from .services import infer_category, ingest, scrape_lock
 from . import website
@@ -28,6 +28,10 @@ from .views import (
     ranked_clients,
     seo_checks,
 )
+
+# Los tests usan su propio lock para no chocar con un runserver local.
+_LOCK_TMP = TemporaryDirectory()
+services.LOCK_PATH = Path(_LOCK_TMP.name) / "scrape.lock"
 
 
 SAMPLE_PLACE = {
@@ -1267,4 +1271,35 @@ class AutoPublishTests(TestCase):
         self.assertFalse(Client.objects.filter(pk=client_obj.pk).exists())
         self.assertEqual(command.call_args.args[0], "publicar")
         self.assertRedirects(response, reverse("search"))
+
+
+class LastUpdatedTests(TestCase):
+    def setUp(self):
+        self.client_obj = Client.objects.create(
+            source_url="https://actualizado.test",
+            place_id="actualizado-test",
+            name="Cliente actualizado",
+        )
+        Client.objects.filter(pk=self.client_obj.pk).update(
+            updated_at=timezone.make_aware(datetime(2026, 11, 29, 10, 30))
+        )
+
+    def test_dashboard_shows_last_updated_date(self):
+        response = self.client.get(reverse("dashboard", args=[self.client_obj.pk]))
+        self.assertContains(response, "ÚLTIMA ACTUALIZACIÓN · 29/11/2026")
+
+    def test_search_card_shows_last_updated_date(self):
+        response = self.client.get(reverse("search"))
+        self.assertContains(response, "ÚLTIMA ACTUALIZACIÓN · 29/11/2026")
+
+    def test_refresh_message_includes_last_updated_date(self):
+        self.client_obj.refresh_from_db()
+        with patch("core.views.ingest", return_value=self.client_obj), \
+             patch("core.views.sys.argv", ["manage.py"]), \
+             patch("core.views.call_command") as command:
+            response = self.client.post(
+                reverse("refresh", args=[self.client_obj.pk]), follow=True
+            )
+        self.assertContains(response, "Última actualización: 29/11/2026")
+        self.assertEqual(command.call_args.args[0], "publicar")
 

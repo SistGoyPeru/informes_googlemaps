@@ -11,6 +11,7 @@
       <b>{{ client.rating|default_if_none:"—" }}</b> ★
       <span>{{ client.review_total }} reseñas</span>
       <span>{{ client.category|default:"SIN CATEGORÍA" }}</span>
+      <span class="profile-updated">ÚLTIMA ACTUALIZACIÓN · {{ client.updated_at|date:"d/m/Y"|default:"—" }}</span>
     </p>
   </header>
 

@@ -126,6 +126,7 @@
             {% endfor %}
           </div>
           <p class="place-address">{{ item.address|default:"Sin dirección"|truncatechars:64 }}</p>
+          <p class="place-updated">ÚLTIMA ACTUALIZACIÓN · {{ item.updated_at|date:"d/m/Y"|default:"—" }}</p>
           <div class="place-card-foot">
             <a class="place-link" href="{% url 'dashboard' item.pk %}">VER FICHA →</a>
             {% if enable_scraping %}<form method="post" action="{% url 'refresh' item.pk %}">{% csrf_token %}<input type="hidden" name="next" value="{% url 'search' %}"><button class="g-mini-btn" type="submit">ACTUALIZAR</button><button class="g-mini-btn" type="submit" name="full" value="1">TODAS</button></form>{% endif %}

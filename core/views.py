@@ -1324,6 +1324,11 @@ def _publish_notice(result):
     return ""
 
 
+def _last_updated_label(value=None):
+    value = value or timezone.now()
+    return timezone.localtime(value).strftime("%d/%m/%Y")
+
+
 def _scraping_disabled(request):
     messages.error(
         request,
@@ -1349,7 +1354,8 @@ def search(request):
             messages.success(
                 request,
                 f"Análisis de {client.name} completado: "
-                f"{getattr(client, 'new_reviews_added', 0)} reseñas guardadas."
+                f"{getattr(client, 'new_reviews_added', 0)} reseñas guardadas. "
+                f"Última actualización: {_last_updated_label(client.updated_at)}."
                 + _publish_notice(published),
             )
             return redirect("dashboard", pk=client.pk)
@@ -1903,7 +1909,8 @@ def refresh(request, pk):
             messages.success(
                 request,
                 f"Datos de {updated.name} actualizados: {added} reseñas nuevas · "
-                f"{updated.reviews.count()} de {updated.review_total} guardadas."
+                f"{updated.reviews.count()} de {updated.review_total} guardadas. "
+                f"Última actualización: {_last_updated_label(updated.updated_at)}."
                 + _publish_notice(published),
             )
         except Exception as error:
@@ -1964,7 +1971,8 @@ def refresh_all(request):
         published = _auto_publish()
         messages.success(
             request,
-            f"{updated} clientes actualizados · {added} reseñas nuevas."
+            f"{updated} clientes actualizados · {added} reseñas nuevas. "
+            f"Última actualización: {_last_updated_label()}."
             + _publish_notice(published),
         )
         return redirect("search")
