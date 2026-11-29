@@ -1236,3 +1236,35 @@ class AutoPublishTests(TestCase):
         command.assert_not_called()
         self.assertEqual(_publish_notice(result), "")
 
+    @override_settings(AUTO_EXPORT_FIXTURE=True, AUTO_PUSH_GITHUB=True)
+    def test_cambiar_categoria_tambien_publica(self):
+        client_obj = Client.objects.create(
+            source_url="https://categoria.test",
+            place_id="categoria-publicar",
+            name="Cliente categoría",
+        )
+        with patch("core.views.sys.argv", ["manage.py"]), \
+             patch("core.views.call_command") as command:
+            response = self.client.post(
+                reverse("set_category", args=[client_obj.pk]),
+                {"category": "Polleria"},
+            )
+        client_obj.refresh_from_db()
+        self.assertEqual(client_obj.category, "Polleria")
+        self.assertEqual(command.call_args.args[0], "publicar")
+        self.assertRedirects(response, reverse("dashboard", args=[client_obj.pk]))
+
+    @override_settings(AUTO_EXPORT_FIXTURE=True, AUTO_PUSH_GITHUB=True)
+    def test_eliminar_cliente_tambien_publica(self):
+        client_obj = Client.objects.create(
+            source_url="https://eliminar.test",
+            place_id="eliminar-publicar",
+            name="Cliente a eliminar",
+        )
+        with patch("core.views.sys.argv", ["manage.py"]), \
+             patch("core.views.call_command") as command:
+            response = self.client.post(reverse("delete_client", args=[client_obj.pk]))
+        self.assertFalse(Client.objects.filter(pk=client_obj.pk).exists())
+        self.assertEqual(command.call_args.args[0], "publicar")
+        self.assertRedirects(response, reverse("search"))
+

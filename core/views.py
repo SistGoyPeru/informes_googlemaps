@@ -1921,7 +1921,12 @@ def set_category(request, pk):
         if form.is_valid():
             client.category = form.cleaned_data["category"].strip()
             client.save(update_fields=["category"])
-            messages.success(request, f"Categoría de {client.name}: {client.category}.")
+            published = _auto_publish()
+            messages.success(
+                request,
+                f"Categoría de {client.name}: {client.category}."
+                + _publish_notice(published),
+            )
     return redirect("dashboard", pk=pk)
 
 
@@ -1930,7 +1935,11 @@ def delete_client(request, pk):
         client = get_object_or_404(Client, pk=pk)
         name = client.name
         client.delete()
-        messages.success(request, f"Cliente {name} eliminado.")
+        published = _auto_publish()
+        messages.success(
+            request,
+            f"Cliente {name} eliminado." + _publish_notice(published),
+        )
     return redirect("search")
 
 
