@@ -129,6 +129,7 @@
           <p class="place-updated">ÚLTIMA ACTUALIZACIÓN · {{ item.updated_at|date:"d/m/Y"|default:"—" }}</p>
           <div class="place-card-foot">
             <a class="place-link" href="{% url 'dashboard' item.pk %}">VER FICHA →</a>
+            <a class="place-link" href="{% url 'client_site' item.pk %}" target="_blank" rel="noopener">WEB ↗</a>
             {% if enable_scraping %}<form method="post" action="{% url 'refresh' item.pk %}">{% csrf_token %}<input type="hidden" name="next" value="{% url 'search' %}"><button class="g-mini-btn" type="submit">ACTUALIZAR</button><button class="g-mini-btn" type="submit" name="full" value="1">TODAS</button></form>{% endif %}
             <form method="post" action="{% url 'delete_client' item.pk %}" onsubmit="return confirm('¿Eliminar {{ item.name }} y sus reseñas?');">{% csrf_token %}<button class="g-mini-btn danger" type="submit">ELIMINAR</button></form>
           </div>

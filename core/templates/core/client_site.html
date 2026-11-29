@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ client.name }} · Ficha estática · SistGoy Seo Maps</title>
+  <style>
+    :root{--blue:#1a73e8;--ink:#202124;--muted:#5f6368;--line:#dadce0;--green:#188038;--yellow:#f9ab00;--red:#d93025;--bg:#f8f9fa}
+    *{box-sizing:border-box}
+    body{margin:0;background:#fff;color:var(--ink);font:14px/1.55 Arial,Helvetica,sans-serif}
+    a{color:var(--blue)}
+    .top{background:var(--blue);color:#fff;padding:14px 22px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+    .top strong{font-size:14px;letter-spacing:.4px}
+    .top span{font-size:11px;opacity:.9}
+    main{max-width:1100px;margin:0 auto;padding:26px 18px 60px}
+    .hero{display:grid;grid-template-columns:180px 1fr;gap:22px;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--line)}
+    .hero img{width:180px;height:135px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+    .hero-empty{width:180px;height:135px;border-radius:10px;border:1px dashed var(--line);background:var(--bg);display:grid;place-items:center;color:var(--muted);font-size:26px;font-weight:700}
+    .kicker{font-size:10px;font-weight:800;letter-spacing:1.6px;color:var(--blue)}
+    h1{margin:4px 0;font-size:30px;line-height:1.15}
+    h2{font-size:13px;letter-spacing:1.4px;margin:32px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--blue)}
+    h3{font-size:12px;margin:16px 0 6px}
+    p{margin:6px 0}
+    .sub{color:var(--muted);font-size:13px}
+    .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .badge{padding:5px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:11px;font-weight:700}
+    .badge.green{border-color:#b7e1c1;background:#e6f4ea;color:var(--green)}
+    .badge.yellow{border-color:#fde293;background:#fef7e0;color:#8a5a00}
+    .badge.red{border-color:#f6c7c3;background:#fce8e6;color:var(--red)}
+    table{width:100%;border-collapse:collapse;font-size:12px}
+    th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+    th{width:230px;color:var(--muted);font-size:10px;letter-spacing:1px;background:var(--bg)}
+    .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .card{border:1px solid var(--line);border-radius:8px;padding:12px;background:#fff}
+    .card.good{border-left:4px solid var(--green)}
+    .card.bad{border-left:4px solid var(--red)}
+    .card.note{border-left:4px solid var(--yellow)}
+    .card small{display:block;color:var(--muted);font-size:10px;letter-spacing:1px;text-transform:uppercase}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .kpi{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:8px;padding:10px}
+    .kpi strong{display:block;font-size:18px}
+    .kpi small{color:var(--muted);font-size:10px;letter-spacing:.6px}
+    .charts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .chart{border:1px solid var(--line);border-radius:8px;padding:12px;overflow:hidden}
+    .chart h3{margin:0;color:var(--blue)}
+    .chart .note{color:var(--muted);font-size:11px}
+    .bars{height:110px;display:flex;align-items:flex-end;gap:3px;margin-top:10px;border-bottom:1px solid var(--line)}
+    .bar-col{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+    .bar-stack{width:100%;height:86px;display:flex;flex-direction:column-reverse;justify-content:flex-start}
+    .bar-stack i{display:block;width:100%;min-height:1px}
+    .seg.blue{background:var(--blue)}.seg.green{background:var(--green)}.seg.red{background:var(--red)}.seg.yellow{background:var(--yellow)}
+    .bar-col small{font-size:8px;color:var(--muted);white-space:nowrap}
+    .review{border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:10px}
+    .review-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:11px;color:var(--muted)}
+    .rating{padding:2px 7px;border-radius:5px;font-weight:800;color:#fff;background:var(--blue)}
+    .rating.good{background:var(--green)}.rating.mid{background:var(--yellow)}.rating.bad{background:var(--red)}
+    .review p{margin:8px 0;white-space:pre-wrap}
+    .response{border-left:3px solid var(--green);padding-left:10px;color:var(--muted);font-size:12px}
+    details{border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:10px}
+    summary{cursor:pointer;font-weight:700;font-size:12px}
+    pre{white-space:pre-wrap;word-break:break-word;font-size:11px;color:var(--muted);max-height:320px;overflow:auto}
+    .footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:11px;color:var(--muted)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr}.hero img,.hero-empty{width:100%;height:180px}.kpis,.charts,.grid2{grid-template-columns:1fr}table{font-size:11px}th{width:38%}h1{font-size:24px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <strong>SISTGOY SEO MAPS · FICHA ESTÁTICA</strong>
+    <span>Generada el {{ generated }} · {{ folder }}/index.html</span>
+  </header>
+  <main>
+    <section class="hero">
+      {% if client.main_photo_url %}<img src="{{ client.main_photo_url }}" alt="Foto principal de {{ client.name }}">{% else %}<div class="hero-empty">{{ client.name|slice:':1' }}</div>{% endif %}
+      <div>
+        <span class="kicker">FICHA DEL CLIENTE · #{{ client.pk|stringformat:"03d" }}</span>
+        <h1>{{ client.name }}</h1>
+        <p class="sub">{{ client.category|default:"Sin categoría" }} · {{ payload.client.zone }} · {{ payload.client.country }}</p>
+        <div class="badges">
+          <span class="badge">{{ client.rating|default_if_none:"—" }}★ · {{ client.review_total }} reseñas</span>
+          <span class="badge">SCORE SEO {{ payload.seo.score }}/100</span>
+          <span class="badge {% if payload.verdict.tone == 'green' %}green{% elif payload.verdict.tone == 'yellow' %}yellow{% else %}red{% endif %}">{{ payload.verdict.label }}</span>
+          <span class="badge">ÚLTIMA ACTUALIZACIÓN · {{ payload.generated }}</span>
+        </div>
+      </div>
+    </section>
+
+    <h2>1 · DATOS COMPLETOS DE LA FICHA</h2>
+    <table>
+      {% for label, value in fields %}<tr><th>{{ label }}</th><td>{{ value|default:"—" }}</td></tr>{% endfor %}
+    </table>
+
+    <h2>2 · ESTADO SEO Y VEREDICTO</h2>
+    <div class="grid2">
+      <div class="card {% if payload.verdict.tone == 'green' %}good{% elif payload.verdict.tone == 'yellow' %}note{% else %}bad{% endif %}">
+        <small>{{ payload.verdict.title }}</small>
+        <strong>{{ payload.verdict.label }}</strong>
+        <p>{{ payload.verdict.recommendation }}</p>
+        <p>Rojos: {{ payload.verdict.reds }} · Amarillos: {{ payload.verdict.yellows }} · Verdes: {{ payload.verdict.greens }}</p>
+      </div>
+      <div class="card">
+        <small>PILARES</small>
+        {% for pillar in payload.pillars %}<p>{{ pillar.label }} · {{ pillar.percent }}% · {{ pillar.state }}</p>{% endfor %}
+      </div>
+    </div>
+    <p>{{ payload.final_summary.good }}</p>
+    <p>{{ payload.final_summary.bad }}</p>
+    <p>{{ payload.final_summary.improve }}</p>
+    <p>{{ payload.final_summary.maintain }}</p>
+
+    <h2>3 · INDICADORES (KPI)</h2>
+    <div class="kpis">
+      {% for item in payload.kpi_table %}
+      <div class="kpi">
+        <small>{{ item.label }}</small>
+        <strong>{{ item.value }}</strong>
+        <small>{{ item.foot }}</small>
+        <small>{{ item.purpose }}</small>
+      </div>
+      {% endfor %}
+    </div>
+
+    <h2>4 · ANÁLISIS Y PLAN</h2>
+    <p>{{ payload.analysis }}</p>
+    <div class="grid2">
+      <div class="card good"><small>ALTAS</small>{% for item in payload.highs %}<p><b>{{ item.label }}:</b> {{ item.value }} · {{ item.detail }}</p>{% endfor %}</div>
+      <div class="card bad"><small>BAJAS</small>{% for item in payload.lows %}<p><b>{{ item.label }}:</b> {{ item.value }} · {{ item.detail }}</p>{% endfor %}</div>
+    </div>
+    {% for item in payload.positioning %}<div class="card"><small>PASO {{ item.step }}</small><h3>{{ item.title }}</h3><p>{{ item.detail }}</p></div>{% endfor %}
+
+    <h2>5 · GRÁFICOS DE LOS ÚLTIMOS 12 MESES</h2>
+    <div class="charts">
+      {% for chart in payload.analysis_charts %}
+      <div class="chart">
+        <h3>{{ chart.index }} · {{ chart.title }}</h3>
+        <p class="note">{{ chart.subtitle }}</p>
+        <div class="bars">
+          {% for column in chart.columns %}
+          <div class="bar-col" title="{{ column.tooltip }}">
+            <div class="bar-stack">{% for segment in column.segments %}<i class="seg {{ segment.key }}" style="height:{{ segment.height }}%"></i>{% endfor %}</div>
+            <small>{{ column.label }}</small>
+          </div>
+          {% endfor %}
+        </div>
+        <p class="note">{{ chart.note }}</p>
+      </div>
+      {% endfor %}
+    </div>
+
+    <h2>6 · RESEÑAS GUARDADAS ({{ reviews|length }})</h2>
+    {% for review in reviews %}
+    <article class="review">
+      <div class="review-head">
+        <span class="rating {% if review.rating <= 2 %}bad{% elif review.rating >= 4 %}good{% else %}mid{% endif %}">{{ review.rating }}★</span>
+        <strong>{{ review.author }}</strong>
+        <span>{{ review.date }}</span>
+        <span>{{ review.photos }} fotos · {{ review.helpful }} útiles</span>
+        {% if review.url %}<a href="{{ review.url }}" target="_blank" rel="noopener">VER EN GOOGLE ↗</a>{% endif %}
+      </div>
+      {% if review.text %}<p>{{ review.text }}</p>{% endif %}
+      {% if review.response %}<p class="response">RESPUESTA: {{ review.response }}</p>{% endif %}
+    </article>
+    {% empty %}
+    <p>No hay reseñas guardadas para este cliente.</p>
+    {% endfor %}
+
+    <h2>7 · DATOS TÉCNICOS</h2>
+    <details><summary>Comprobación del sitio web (JSON)</summary><pre>{{ website_check_json }}</pre></details>
+    <details><summary>Datos originales de Google Maps (JSON)</summary><pre>{{ raw_data_json }}</pre></details>
+
+    <footer class="footer">
+      <span>{{ payload.brand.name }} · {{ payload.brand.tagline }}</span>
+      <span>WhatsApp <a href="{{ payload.brand.whatsapp_url }}" target="_blank" rel="noopener">{{ payload.brand.whatsapp }}</a> · {{ payload.brand.email }}</span>
+    </footer>
+  </main>
+</body>
+</html>

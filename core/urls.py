@@ -8,6 +8,7 @@ urlpatterns = [
     path("cliente/<int:pk>/informe/", views.report_router, name="report_router"),
     path("cliente/<int:pk>/informe/<str:kind>/", views.report_pdf, name="report_pdf"),
     path("cliente/<int:pk>/correo/", views.client_email_txt, name="client_email_txt"),
+    path("cliente/<int:pk>/web/", views.client_site, name="client_site"),
     path("cliente/<int:pk>/actualizar/", views.refresh, name="refresh"),
     path("clientes/actualizar/", views.refresh_all, name="refresh_all"),
     path("cliente/<int:pk>/eliminar/", views.delete_client, name="delete_client"),

@@ -16,7 +16,9 @@ from . import website
 from .views import (
     MONTHS,
     _auto_publish,
+    _client_site_folder,
     _publish_notice,
+    _save_client_site,
     _verdict,
     build_report_payload,
     daily_series,
@@ -1302,4 +1304,52 @@ class LastUpdatedTests(TestCase):
             )
         self.assertContains(response, "Última actualización: 29/11/2026")
         self.assertEqual(command.call_args.args[0], "publicar")
+
+
+class ClientSiteTests(TestCase):
+    def setUp(self):
+        self.tmp = TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        patcher = patch("core.views.CLIENT_SITE_ROOT", Path(self.tmp.name))
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        self.client_obj = Client.objects.create(
+            source_url="https://web.test",
+            place_id="web-test",
+            name="Cliente Web Prueba",
+            category="Restaurante",
+            description="Descripción completa del cliente para la web estática.",
+        )
+        Review.objects.create(
+            client=self.client_obj,
+            review_id="web-r1",
+            author="Ana",
+            rating=5,
+            date=timezone.localdate(),
+            text="Reseña web de prueba",
+            owner_response="Gracias",
+        )
+
+    def test_guarda_index_en_carpeta_con_el_nombre(self):
+        with patch("core.views.sys.argv", ["manage.py"]):
+            folder = _save_client_site(self.client_obj)
+        self.assertEqual(folder.name, "cliente-web-prueba")
+        html = (folder / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Reseña web de prueba", html)
+        self.assertIn("DATOS COMPLETOS DE LA FICHA", html)
+        self.assertIn("Descripción completa del cliente", html)
+
+    def test_vista_entrega_la_web_y_el_dashboard_la_enlaza(self):
+        response = self.client.get(reverse("client_site", args=[self.client_obj.pk]))
+        self.assertEqual(response.status_code, 200)
+        self.assertIn(b"Rese", response.content)
+        dashboard = self.client.get(reverse("dashboard", args=[self.client_obj.pk]))
+        self.assertContains(dashboard, reverse("client_site", args=[self.client_obj.pk]))
+        self.assertContains(dashboard, "VER PÁGINA WEB ESTÁTICA")
+
+    def test_la_web_se_puede_descargar(self):
+        response = self.client.get(
+            reverse("client_site", args=[self.client_obj.pk]), {"descargar": "1"}
+        )
+        self.assertIn('attachment; filename="web_', response["Content-Disposition"])
 

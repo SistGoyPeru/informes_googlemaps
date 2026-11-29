@@ -313,8 +313,11 @@
 
   <nav class="profile-actions">
     <a class="profile-action" href="{{ client.resolved_url|default:client.source_url }}" target="_blank" rel="noopener">VER EN GOOGLE MAPS ↗</a>
+    <a class="profile-action" href="{% url 'client_site' client.pk %}" target="_blank" rel="noopener">VER PÁGINA WEB ESTÁTICA ↗</a>
+    <a class="profile-action" href="{% url 'client_site' client.pk %}?descargar=1">DESCARGAR HTML</a>
     {% if enable_scraping %}<form method="post" action="{% url 'refresh' client.pk %}">{% csrf_token %}<button class="profile-action" type="submit">ACTUALIZAR DATOS</button></form>{% endif %}
     <form method="post" action="{% url 'delete_client' client.pk %}" onsubmit="return confirm('¿Eliminar este cliente y sus reseñas?');">{% csrf_token %}<button class="profile-action profile-danger" type="submit">ELIMINAR</button></form>
   </nav>
+  <p class="profile-updated">PÁGINA GUARDADA EN {{ client_site_folder }}/index.html</p>
 </section>
 {% endblock %}

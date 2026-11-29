@@ -1,10 +1,12 @@
 import calendar
 import io
+import json
 import logging
 import math
 import re
 import sys
 from datetime import timedelta
+from pathlib import Path
 from urllib.parse import quote, urlencode
 
 from django.conf import settings
@@ -13,6 +15,7 @@ from django.core.management import call_command
 from django.db.models import Avg, Count
 from django.http import Http404, HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.template.loader import render_to_string
 from django.urls import reverse
 from django.utils import timezone
 from django.utils.text import slugify
@@ -27,6 +30,7 @@ MONTHS = {
     1: "Enero", 2: "Febrero", 3: "Marzo", 4: "Abril", 5: "Mayo", 6: "Junio",
     7: "Julio", 8: "Agosto", 9: "Septiembre", 10: "Octubre", 11: "Noviembre", 12: "Diciembre",
 }
+CLIENT_SITE_ROOT = Path(settings.BASE_DIR) / "media" / "web"
 
 
 def photo_stats(reviews):
@@ -1329,6 +1333,101 @@ def _last_updated_label(value=None):
     return timezone.localtime(value).strftime("%d/%m/%Y")
 
 
+def _client_site_folder(client):
+    base = slugify(client.name) or f"cliente-{client.pk}"
+    folder = CLIENT_SITE_ROOT / base
+    owner = folder / ".owner"
+    if owner.exists() and owner.read_text(encoding="utf-8").strip() != str(client.pk):
+        folder = CLIENT_SITE_ROOT / f"{base}-{client.pk}"
+    return folder
+
+
+def _client_site_relative_path(client):
+    folder = _client_site_folder(client)
+    try:
+        return folder.relative_to(settings.BASE_DIR).as_posix()
+    except ValueError:
+        return str(folder)
+
+
+def _client_site_context(client):
+    payload = build_report_payload(client, "general")
+    counts = client.rating_counts or {}
+    reviews = [
+        {
+            "date": review.date.strftime("%d/%m/%Y") if review.date else "—",
+            "author": review.author or "Sin nombre",
+            "rating": review.rating if review.rating is not None else "—",
+            "text": review.text or "",
+            "response": review.owner_response or "",
+            "photos": review.photo_count or 0,
+            "helpful": review.helpful_count or 0,
+            "url": review.review_url or "",
+        }
+        for review in client.reviews.all()
+    ]
+    fields = [
+        ("NOMBRE", client.name),
+        ("CATEGORÍA", client.category or "—"),
+        ("CATEGORÍAS DE GOOGLE", ", ".join(client.categories or []) or "—"),
+        ("DIRECCIÓN", client.address or "—"),
+        ("ZONA", normalize_zone(client.zone) or "—"),
+        ("PAÍS", client.country or "—"),
+        ("TELÉFONO", client.phone or "—"),
+        ("SITIO WEB", client.website_url or "—"),
+        ("COMPETIDOR", client.competitor_url or "—"),
+        ("CATEGORÍA COMPETIDORA", client.competitor_category or "—"),
+        ("HORARIO", client.hours or "—"),
+        ("ÚLTIMO POST", client.last_post_date.strftime("%d/%m/%Y") if client.last_post_date else "—"),
+        ("VALORACIÓN", f"{client.rating:.1f}★" if client.rating is not None else "—"),
+        ("RESEÑAS TOTALES DE LA FICHA", client.review_total),
+        ("RESEÑAS GUARDADAS", len(reviews)),
+        ("FOTOS EN LA FICHA", client.photo_total),
+        ("VALORACIONES POR ESTRELLA", ", ".join(
+            f"{star}★: {counts.get(str(star), counts.get(star, 0))}"
+            for star in range(5, 0, -1)
+        )),
+        ("RESEÑAS DISPONIBLES", "Sí" if client.reviews_available else "No"),
+        ("VISTA LIMITADA", "Sí" if client.limited_view else "No"),
+        ("DESCRIPCIÓN", client.description or "—"),
+        ("ATRIBUTOS", ", ".join(client.attributes or []) or "—"),
+        ("URL DE ORIGEN", client.source_url),
+        ("URL RESUELTA", client.resolved_url or "—"),
+        ("PLACE ID", client.place_id),
+        ("ALTA EN EL SISTEMA", _last_updated_label(client.created_at)),
+        ("ÚLTIMA ACTUALIZACIÓN", _last_updated_label(client.updated_at)),
+    ]
+    return {
+        "client": client,
+        "payload": payload,
+        "fields": fields,
+        "reviews": reviews,
+        "generated": _last_updated_label(),
+        "folder": _client_site_relative_path(client),
+        "website_check_json": json.dumps(
+            client.website_check or {}, indent=2, ensure_ascii=False, default=str
+        ),
+        "raw_data_json": json.dumps(
+            client.raw_data or {}, indent=2, ensure_ascii=False, default=str
+        ),
+    }
+
+
+def _render_client_site_html(client):
+    return render_to_string("core/client_site.html", _client_site_context(client))
+
+
+def _save_client_site(client, html=None):
+    if "test" in sys.argv:
+        return None
+    html = html or _render_client_site_html(client)
+    folder = _client_site_folder(client)
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / ".owner").write_text(str(client.pk), encoding="utf-8")
+    (folder / "index.html").write_text(html, encoding="utf-8")
+    return folder
+
+
 def _scraping_disabled(request):
     messages.error(
         request,
@@ -1350,6 +1449,7 @@ def search(request):
             if category:
                 client.category = category
                 client.save(update_fields=["category"])
+            _save_client_site(client)
             published = _auto_publish()
             messages.success(
                 request,
@@ -1886,8 +1986,20 @@ def dashboard(request, pk):
             "portfolio_daily": round(portfolio_daily, 1),
             "active_days": active_days_value,
             "daily_status": daily_status,
+            "client_site_folder": _client_site_relative_path(client),
         },
     )
+
+
+def client_site(request, pk):
+    client = get_object_or_404(Client, pk=pk)
+    html = _render_client_site_html(client)
+    _save_client_site(client, html)
+    response = HttpResponse(html, content_type="text/html; charset=utf-8")
+    if request.GET.get("descargar") == "1":
+        filename = f"web_{slugify(client.name) or 'cliente'}.html"
+        response["Content-Disposition"] = f'attachment; filename="{filename}"'
+    return response
 
 
 def refresh(request, pk):
@@ -1905,6 +2017,7 @@ def refresh(request, pk):
                 full=full,
             )
             added = getattr(updated, "new_reviews_added", 0)
+            _save_client_site(updated)
             published = _auto_publish()
             messages.success(
                 request,
@@ -1928,6 +2041,7 @@ def set_category(request, pk):
         if form.is_valid():
             client.category = form.cleaned_data["category"].strip()
             client.save(update_fields=["category"])
+            _save_client_site(client)
             published = _auto_publish()
             messages.success(
                 request,
@@ -1966,6 +2080,7 @@ def refresh_all(request):
                 )
                 updated += 1
                 added += getattr(result, "new_reviews_added", 0)
+                _save_client_site(result)
             except Exception as error:
                 messages.error(request, f"{client.name}: {error}")
         published = _auto_publish()

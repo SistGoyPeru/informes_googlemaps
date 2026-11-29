@@ -5,6 +5,7 @@ __pycache__/
 db.sqlite3
 .env
 media/exports/
+media/web/
 data/chrome_profile/
 data/chrome_profile_basic/
 data/clients/
