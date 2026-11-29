@@ -37,7 +37,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, De 10:00 a 18:00",
+      "hours": "domingo, De 10:00 a 18:00",
       "phone": "",
       "rating": 4.5,
       "review_total": 758,
@@ -9150,7 +9150,7 @@
       "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlMwQVTJ9COemyshlsQRkgyFM4TVSfNMbykxx9OPGk0iiSMOisZ2we0mRRZ2mi-CLNx6J68wtwTh9tgkJtMtyGVm0NESztHdC10H5Q0oNrORaDNHbYj65ufekKsD6Zky-9oq64FsotSH0=w600-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 10:00 a 18:00",
+    "hours": "domingo, De 10:00 a 18:00",
     "phone": "",
     "rating": 4.5,
     "review_total": 758,
@@ -9162,11 +9162,11 @@
       "1": 30
     },
     "photo_total": 8,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLemxcpaEf2dQkV_j6mNpyBsXlO3JQUYqCuSlyAGpNh5vibk_g0zardi61LW8FcywvjIBmzXYIYdv-XWL39yXcXC1x_4LP2lbWdNzL7766IaTpR-yhp2cBm19tg6InXOF4TJLJJs=w408-h306-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlMwQVTJ9COemyshlsQRkgyFM4TVSfNMbykxx9OPGk0iiSMOisZ2we0mRRZ2mi-CLNx6J68wtwTh9tgkJtMtyGVm0NESztHdC10H5Q0oNrORaDNHbYj65ufekKsD6Zky-9oq64FsotSH0=w600-h450-p-k-no",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-23T22:53:40.571Z",
-    "updated_at": "2026-11-28T13:21:30.414Z"
+    "updated_at": "2026-11-29T09:05:48.523Z"
   }
 },
 {
@@ -9207,12 +9207,12 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Terrassa",
-      "hours": "sábado, De 12:00 a 23:00",
+      "hours": "domingo, De 12:00 a 23:00",
       "phone": "932 45 17 77",
       "rating": 4.5,
-      "review_total": 488,
+      "review_total": 490,
       "rating_counts": {
-        "5": 396,
+        "5": 398,
         "4": 27,
         "3": 11,
         "2": 10,
@@ -15077,40 +15077,42 @@
         }
       ],
       "photo_total": 0,
-      "main_photo_url": "https://maps.gstatic.com/tactile/minimap/pegman-offscreen-base-2x.png",
+      "main_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLAIFoOdgRe-kzB0M5MASEVUJGR3GI1NkDWQotErDEWt5OZiX4W=w36-h36-p-rp-mo-br100",
       "limited": false
     },
-    "hours": "sábado, De 12:00 a 23:00",
+    "hours": "domingo, De 12:00 a 23:00",
     "phone": "932 45 17 77",
     "rating": 4.5,
-    "review_total": 488,
+    "review_total": 490,
     "rating_counts": {
-      "5": 396,
+      "5": 398,
       "4": 27,
       "3": 11,
       "2": 10,
       "1": 44
     },
     "photo_total": 19,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLex6cvtix6KuwvKNI3ZthJpvAzJq6jl1-32QWkcWLfZ6Lcod-MG1XfwGn68ZifEKUai35rZwb_RpDp6ykZiQ7wNqx2VKNeqUhMMnwtT_zTEax63CZ9hHq6bxIfWh_e4ckNc26BcfWDBnM9V=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLAIFoOdgRe-kzB0M5MASEVUJGR3GI1NkDWQotErDEWt5OZiX4W=w36-h36-p-rp-mo-br100",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-26T22:39:50.086Z",
-    "updated_at": "2026-11-28T13:21:48.377Z"
+    "updated_at": "2026-11-29T09:06:06.476Z"
   }
 },
 {
   "model": "core.client",
   "pk": 20,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Restaurante+Cevicher%C3%ADa+Pepe+Cangrejo/@-11.7726426,-77.1775364,17z/data=!3m1!4b1!4m6!3m5!1s0x91067fd5cabfc017:0x755b583c7ad29cb0!8m2!3d-11.7726479!4d-77.1749615!16s%2Fg%2F11c2qhjw_9?ucbcb=1&entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=ba9a6faf-564f-44a1-b927-dedfd578ede6&hl=es",
+    "source_url": "https://www.google.com/maps/place/Restaurante+Cevicher%C3%ADa+Pepe+Cangrejo/@-11.7726479,-77.1749615,17z/data=!3m1!4b1!4m6!3m5!1s0x91067fd5cabfc017:0x755b583c7ad29cb0!8m2!3d-11.7726479!4d-77.1749615!16s%2Fg%2F11c2qhjw_9?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Restaurante+Cevicher%C3%ADa+Pepe+Cangrejo/@-11.7726479,-77.1749615,17z/data=!3m1!4b1!4m6!3m5!1s0x91067fd5cabfc017:0x755b583c7ad29cb0!8m2!3d-11.7726479!4d-77.1749615!16s%2Fg%2F11c2qhjw_9?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJF8C_ytV_BpERsJzSejxYW3U",
     "name": "Restaurante Cevichería Pepe Cangrejo",
     "address": "2 de Mayo 601, Ancón 15123, Perú",
     "country": "Perú",
-    "category": "Restaurante",
-    "categories": [],
+    "category": "Cevichería",
+    "categories": [
+      "Cevichería"
+    ],
     "description": "",
     "attributes": [],
     "last_post_date": null,
@@ -15120,20 +15122,20 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Restaurante+Cevicher%C3%ADa+Pepe+Cangrejo/@-11.7726426,-77.1775364,17z/data=!3m1!4b1!4m6!3m5!1s0x91067fd5cabfc017:0x755b583c7ad29cb0!8m2!3d-11.7726479!4d-77.1749615!16s%2Fg%2F11c2qhjw_9?ucbcb=1&entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=ba9a6faf-564f-44a1-b927-dedfd578ede6&hl=es",
+      "source_url": "https://www.google.com/maps/place/Restaurante+Cevicher%C3%ADa+Pepe+Cangrejo/@-11.7726479,-77.1749615,17z/data=!3m1!4b1!4m6!3m5!1s0x91067fd5cabfc017:0x755b583c7ad29cb0!8m2!3d-11.7726479!4d-77.1749615!16s%2Fg%2F11c2qhjw_9?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Restaurante+Cevicher%C3%ADa+Pepe+Cangrejo/@-11.7726479,-77.1749615,17z/data=!3m1!4b1!4m6!3m5!1s0x91067fd5cabfc017:0x755b583c7ad29cb0!8m2!3d-11.7726479!4d-77.1749615!16s%2Fg%2F11c2qhjw_9?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJF8C_ytV_BpERsJzSejxYW3U",
       "name": "Restaurante Cevichería Pepe Cangrejo",
       "address": "2 de Mayo 601, Ancón 15123, Perú",
       "country": "Perú",
-      "category": "",
+      "category": "Cevichería",
       "categories": [],
       "description": "",
       "attributes": [],
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, De 10:30 a 18:00",
+      "hours": "domingo, De 10:30 a 18:00",
       "phone": "+51 957 816 255",
       "rating": 4.0,
       "review_total": 426,
@@ -20258,11 +20260,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3bnFYUlZBEAE"
         }
       ],
-      "photo_total": 4,
+      "photo_total": 0,
       "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZ3zW2bMPdo-_bthiqKtznZAa3BsFMFAKYTd5VrBUekq7Lq5lTFQTtgXFieh8-QJt1TmU0ys8n9I-TJz2GydZPWIisTRXk0F_FdiY-hKI131oTDY8MZdhVNCeciRL9DQhr2B3kMimKT4Y9=w600-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 10:30 a 18:00",
+    "hours": "domingo, De 10:30 a 18:00",
     "phone": "+51 957 816 255",
     "rating": 4.0,
     "review_total": 426,
@@ -20278,14 +20280,14 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T14:49:22.599Z",
-    "updated_at": "2026-11-28T14:49:22.599Z"
+    "updated_at": "2026-11-29T09:06:24.219Z"
   }
 },
 {
   "model": "core.client",
   "pk": 21,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Restaurant+De+Pescados+Y+Mariscos+%22Renzo's%22/@-11.773312,-77.1755148,18.5z/data=!4m6!3m5!1s0x91067ff37be3040d:0x4ddeb184f475e011!8m2!3d-11.773135!4d-77.1741495!16s%2Fg%2F11bx1qjspf?ucbcb=1&entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=e15008bd-f594-4d3b-85dc-68b36b16422d&hl=es",
+    "source_url": "https://www.google.com/maps/place/Restaurant+De+Pescados+Y+Mariscos+%22Renzo's%22/@-11.773312,-77.1755148,18z/data=!4m6!3m5!1s0x91067ff37be3040d:0x4ddeb184f475e011!8m2!3d-11.773135!4d-77.1741495!16s%2Fg%2F11bx1qjspf?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Restaurant+De+Pescados+Y+Mariscos+%22Renzo's%22/@-11.773312,-77.1755148,18z/data=!4m6!3m5!1s0x91067ff37be3040d:0x4ddeb184f475e011!8m2!3d-11.773135!4d-77.1741495!16s%2Fg%2F11bx1qjspf?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJDQTje_N_BpEREeB19ISx3k0",
     "name": "Restaurant De Pescados Y Mariscos \"Renzo's\"",
@@ -20302,7 +20304,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Restaurant+De+Pescados+Y+Mariscos+%22Renzo's%22/@-11.773312,-77.1755148,18.5z/data=!4m6!3m5!1s0x91067ff37be3040d:0x4ddeb184f475e011!8m2!3d-11.773135!4d-77.1741495!16s%2Fg%2F11bx1qjspf?ucbcb=1&entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=e15008bd-f594-4d3b-85dc-68b36b16422d&hl=es",
+      "source_url": "https://www.google.com/maps/place/Restaurant+De+Pescados+Y+Mariscos+%22Renzo's%22/@-11.773312,-77.1755148,18z/data=!4m6!3m5!1s0x91067ff37be3040d:0x4ddeb184f475e011!8m2!3d-11.773135!4d-77.1741495!16s%2Fg%2F11bx1qjspf?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Restaurant+De+Pescados+Y+Mariscos+%22Renzo's%22/@-11.773312,-77.1755148,18z/data=!4m6!3m5!1s0x91067ff37be3040d:0x4ddeb184f475e011!8m2!3d-11.773135!4d-77.1741495!16s%2Fg%2F11bx1qjspf?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJDQTje_N_BpEREeB19ISx3k0",
       "name": "Restaurant De Pescados Y Mariscos \"Renzo's\"",
@@ -20315,7 +20317,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, De 9:00 a 17:30",
+      "hours": "domingo, De 9:00 a 17:30",
       "phone": "+51 1 5521371",
       "rating": 3.9,
       "review_total": 401,
@@ -25140,11 +25142,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNnZ2VhYktREAE"
         }
       ],
-      "photo_total": 3,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHyLeWRUuY0bjsnAFqgxYlyZLJexy6nM6ouRSKHzILG7kXpyjdiAnx_joBkeUwgXlBIkke44nl9He0GvXaLFFXfZmS9iI8TqiBg3CDhlI0hF5mS46dyyJt_TcZnyXJsIWrtqP7=w600-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLetjRyUw2QCih2DCGdsVvJF2sYBLXZP9pXDcOLWgJG2evEBEuV8dTYHXYln-USo_A4f1x7VdrTAkkLle-wTbahdvO7Nw-nBdO7hCiGgK7GKLWlD8_cpxVFKRpwb5nGU3F_4sC_JsT5cTLES=w300-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 9:00 a 17:30",
+    "hours": "domingo, De 9:00 a 17:30",
     "phone": "+51 1 5521371",
     "rating": 3.9,
     "review_total": 401,
@@ -25156,24 +25158,24 @@
       "1": 27
     },
     "photo_total": 3,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHyLeWRUuY0bjsnAFqgxYlyZLJexy6nM6ouRSKHzILG7kXpyjdiAnx_joBkeUwgXlBIkke44nl9He0GvXaLFFXfZmS9iI8TqiBg3CDhlI0hF5mS46dyyJt_TcZnyXJsIWrtqP7=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLetjRyUw2QCih2DCGdsVvJF2sYBLXZP9pXDcOLWgJG2evEBEuV8dTYHXYln-USo_A4f1x7VdrTAkkLle-wTbahdvO7Nw-nBdO7hCiGgK7GKLWlD8_cpxVFKRpwb5nGU3F_4sC_JsT5cTLES=w300-h450-p-k-no",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T15:37:14.230Z",
-    "updated_at": "2026-11-28T15:37:14.230Z"
+    "updated_at": "2026-11-29T09:06:40.466Z"
   }
 },
 {
   "model": "core.client",
   "pk": 22,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Cevicheria+MARIA+HERRERA/@-11.7729396,-77.1790734,18z/data=!4m7!3m6!1s0x91067f002ca4f0d9:0x7ac6691d14540439!8m2!3d-11.7729396!4d-77.1766916!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEKcmVzdGF1cmFudJoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyeGtSa3hYYkRKaWJHTjRaVmRXVUdSWE1XNU5iR2hWVTBjeFMyVlZSUkFC4AEA-gEECAAQOQ!16s%2Fg%2F11wx_p84s_?ucbcb=1&entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=67891dfe-321c-4057-8e81-bd510bda7340&hl=es",
+    "source_url": "https://www.google.com/maps/place/Cevicheria+MARIA+HERRERA/@-11.7729396,-77.1790734,18z/data=!4m6!3m5!1s0x91067f002ca4f0d9:0x7ac6691d14540439!8m2!3d-11.7729396!4d-77.1766916!16s%2Fg%2F11wx_p84s_?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Cevicheria+MARIA+HERRERA/@-11.7729396,-77.1790734,18z/data=!4m6!3m5!1s0x91067f002ca4f0d9:0x7ac6691d14540439!8m2!3d-11.7729396!4d-77.1766916!16s%2Fg%2F11wx_p84s_?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJ2fCkLAB_BpEROQRUFB1pxno",
     "name": "Cevicheria MARIA HERRERA",
     "address": "6RGF+R8F, Malecon Ferreyros, Ancón 15123, Perú",
     "country": "Perú",
-    "category": "Restaurante",
+    "category": "Cevichería",
     "categories": [
       "Cevichería"
     ],
@@ -25186,7 +25188,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Cevicheria+MARIA+HERRERA/@-11.7729396,-77.1790734,18z/data=!4m7!3m6!1s0x91067f002ca4f0d9:0x7ac6691d14540439!8m2!3d-11.7729396!4d-77.1766916!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEKcmVzdGF1cmFudJoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyeGtSa3hYYkRKaWJHTjRaVmRXVUdSWE1XNU5iR2hWVTBjeFMyVlZSUkFC4AEA-gEECAAQOQ!16s%2Fg%2F11wx_p84s_?ucbcb=1&entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=67891dfe-321c-4057-8e81-bd510bda7340&hl=es",
+      "source_url": "https://www.google.com/maps/place/Cevicheria+MARIA+HERRERA/@-11.7729396,-77.1790734,18z/data=!4m6!3m5!1s0x91067f002ca4f0d9:0x7ac6691d14540439!8m2!3d-11.7729396!4d-77.1766916!16s%2Fg%2F11wx_p84s_?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Cevicheria+MARIA+HERRERA/@-11.7729396,-77.1790734,18z/data=!4m6!3m5!1s0x91067f002ca4f0d9:0x7ac6691d14540439!8m2!3d-11.7729396!4d-77.1766916!16s%2Fg%2F11wx_p84s_?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJ2fCkLAB_BpEROQRUFB1pxno",
       "name": "Cevicheria MARIA HERRERA",
@@ -25199,7 +25201,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, Abierto 24 horas",
+      "hours": "domingo, Abierto 24 horas",
       "phone": "",
       "rating": 4.8,
       "review_total": 70,
@@ -26052,11 +26054,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSURmajltd1RBEAE"
         }
       ],
-      "photo_total": 2,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfUhGwLRbynE5EO18BGt4enGJCDn2XoHJ0mcAunOuc6r4LCOOow46BAE-AGRYmEBCAy0yqirOXPLy1SHlo3MHtKmVDfhWsHM8nw6cJJCAFMkZbufXQVlegTwuNbKUum5Y_Yho5xF6SrwV3=w300-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcUCP8ySdVtfbfUaEyor9n8TK8cMpcckJ2UPys8U1Epkhq4niC8qOOcAIBvdB83XJPE_kmBizDqG9ZtqtPybcNlvCb1wPZkPFdOPbF2VGm_raq74rtdLSlu9lsX9_VNoRZh8CM90w=w100-h75-p-k-no-pi0-ya260.1045-ro0-fo100",
       "limited": false
     },
-    "hours": "sábado, Abierto 24 horas",
+    "hours": "domingo, Abierto 24 horas",
     "phone": "",
     "rating": 4.8,
     "review_total": 70,
@@ -26068,18 +26070,18 @@
       "1": 0
     },
     "photo_total": 2,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfUhGwLRbynE5EO18BGt4enGJCDn2XoHJ0mcAunOuc6r4LCOOow46BAE-AGRYmEBCAy0yqirOXPLy1SHlo3MHtKmVDfhWsHM8nw6cJJCAFMkZbufXQVlegTwuNbKUum5Y_Yho5xF6SrwV3=w300-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcUCP8ySdVtfbfUaEyor9n8TK8cMpcckJ2UPys8U1Epkhq4niC8qOOcAIBvdB83XJPE_kmBizDqG9ZtqtPybcNlvCb1wPZkPFdOPbF2VGm_raq74rtdLSlu9lsX9_VNoRZh8CM90w=w100-h75-p-k-no-pi0-ya260.1045-ro0-fo100",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T15:41:04.626Z",
-    "updated_at": "2026-11-28T15:41:04.626Z"
+    "updated_at": "2026-11-29T09:06:58.310Z"
   }
 },
 {
   "model": "core.client",
   "pk": 23,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Frankfurt+Sant+Pau/@41.5637893,2.0186425,18.25z/data=!4m6!3m5!1s0x12a492dd8e490765:0x269b17324ae5e106!8m2!3d41.5637953!4d2.0194744!16s%2Fg%2F1v2g9xfc?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=25bf667c-41d1-431e-8ba6-1715d9bd2419&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Frankfurt+Sant+Pau/@41.5637893,2.0186425,18z/data=!4m6!3m5!1s0x12a492dd8e490765:0x269b17324ae5e106!8m2!3d41.5637953!4d2.0194744!16s%2Fg%2F1v2g9xfc?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Frankfurt+Sant+Pau/@41.5637893,2.0186425,18z/data=!4m6!3m5!1s0x12a492dd8e490765:0x269b17324ae5e106!8m2!3d41.5637953!4d2.0194744!16s%2Fg%2F1v2g9xfc?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJZQdJjt2SpBIRBuHlSjIXmyY",
     "name": "Frankfurt Sant Pau",
@@ -26096,7 +26098,7 @@
     "competitor_category": "",
     "zone": "Terrassa",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Frankfurt+Sant+Pau/@41.5637893,2.0186425,18.25z/data=!4m6!3m5!1s0x12a492dd8e490765:0x269b17324ae5e106!8m2!3d41.5637953!4d2.0194744!16s%2Fg%2F1v2g9xfc?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=25bf667c-41d1-431e-8ba6-1715d9bd2419&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Frankfurt+Sant+Pau/@41.5637893,2.0186425,18z/data=!4m6!3m5!1s0x12a492dd8e490765:0x269b17324ae5e106!8m2!3d41.5637953!4d2.0194744!16s%2Fg%2F1v2g9xfc?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Frankfurt+Sant+Pau/@41.5637893,2.0186425,18z/data=!4m6!3m5!1s0x12a492dd8e490765:0x269b17324ae5e106!8m2!3d41.5637953!4d2.0194744!16s%2Fg%2F1v2g9xfc?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJZQdJjt2SpBIRBuHlSjIXmyY",
       "name": "Frankfurt Sant Pau",
@@ -26109,7 +26111,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Terrassa",
-      "hours": "sábado, De 9:00 a 16:00, De 20:00 a 24:00",
+      "hours": "domingo, De 0:00 a 17:00",
       "phone": "930 37 43 13",
       "rating": 4.5,
       "review_total": 151,
@@ -27934,11 +27936,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSURncmRHZ1JnEAE"
         }
       ],
-      "photo_total": 3,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8VkoAJzutdzieIz_x5XOABWI2MEutRG4BSWimq7R0e_LY8FIlHmUsmIM9VvYaSCBaLqALSB0HJyroBCZgJlpnESWQVFAeJhAGP3dScCWjbwSakRJWmrQFag0xyEmWOmr7sZr4VeqmB6s=w600-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQaDZ0fTs9a5mN7DA1YG00iaaL6Y25e3ZhoAZ_Ojv9OTPQkg6v4QttI_3PfBG_jpe-PYdg-S4DRuWezpkSB8Xglw9AhayA8EsNsHIyJ24J4J8azayy2yvokI3jhA2p4xM4XWs0622_iEo=w600-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 9:00 a 16:00, De 20:00 a 24:00",
+    "hours": "domingo, De 0:00 a 17:00",
     "phone": "930 37 43 13",
     "rating": 4.5,
     "review_total": 151,
@@ -27950,18 +27952,18 @@
       "1": 9
     },
     "photo_total": 3,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8VkoAJzutdzieIz_x5XOABWI2MEutRG4BSWimq7R0e_LY8FIlHmUsmIM9VvYaSCBaLqALSB0HJyroBCZgJlpnESWQVFAeJhAGP3dScCWjbwSakRJWmrQFag0xyEmWOmr7sZr4VeqmB6s=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQaDZ0fTs9a5mN7DA1YG00iaaL6Y25e3ZhoAZ_Ojv9OTPQkg6v4QttI_3PfBG_jpe-PYdg-S4DRuWezpkSB8Xglw9AhayA8EsNsHIyJ24J4J8azayy2yvokI3jhA2p4xM4XWs0622_iEo=w600-h450-p-k-no",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T17:29:51.055Z",
-    "updated_at": "2026-11-28T17:29:51.055Z"
+    "updated_at": "2026-11-29T09:07:14.537Z"
   }
 },
 {
   "model": "core.client",
   "pk": 24,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Loom's/@41.563703,2.0193388,19.75z/data=!4m6!3m5!1s0x12a49384281f7a1b:0x10c79d277a2756dc!8m2!3d41.5638206!4d2.0196791!16s%2Fg%2F11sx_wtm_9?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=7de29952-7a27-40a0-b691-82211c994bb4&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Loom's/@41.563703,2.0193388,19z/data=!4m6!3m5!1s0x12a49384281f7a1b:0x10c79d277a2756dc!8m2!3d41.5638206!4d2.0196791!16s%2Fg%2F11sx_wtm_9?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Loom's/@41.563703,2.0193388,19z/data=!4m6!3m5!1s0x12a49384281f7a1b:0x10c79d277a2756dc!8m2!3d41.5638206!4d2.0196791!16s%2Fg%2F11sx_wtm_9?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJG3ofKISTpBIR3FYneiedxxA",
     "name": "Loom's",
@@ -27980,7 +27982,7 @@
     "competitor_category": "",
     "zone": "Terrassa",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Loom's/@41.563703,2.0193388,19.75z/data=!4m6!3m5!1s0x12a49384281f7a1b:0x10c79d277a2756dc!8m2!3d41.5638206!4d2.0196791!16s%2Fg%2F11sx_wtm_9?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=7de29952-7a27-40a0-b691-82211c994bb4&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Loom's/@41.563703,2.0193388,19z/data=!4m6!3m5!1s0x12a49384281f7a1b:0x10c79d277a2756dc!8m2!3d41.5638206!4d2.0196791!16s%2Fg%2F11sx_wtm_9?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Loom's/@41.563703,2.0193388,19z/data=!4m6!3m5!1s0x12a49384281f7a1b:0x10c79d277a2756dc!8m2!3d41.5638206!4d2.0196791!16s%2Fg%2F11sx_wtm_9?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJG3ofKISTpBIR3FYneiedxxA",
       "name": "Loom's",
@@ -27995,7 +27997,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Terrassa",
-      "hours": "sábado, De 6:00 a 22:00",
+      "hours": "domingo, De 6:00 a 22:00",
       "phone": "936 81 99 74",
       "rating": 4.0,
       "review_total": 361,
@@ -32340,11 +32342,11 @@
           "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMyMlktcHBBRRAB"
         }
       ],
-      "photo_total": 4,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdgQoyczXNPqYP6blEfE0Jvtl9WWzxakqG3rzOMC7lbpnI1w9N9f4GB9BJhWEO5OUJ9rlmnv9bOBKPAdzCABV4i4MoGDZRS2oL4Sadus4tRH-BgUJoeE58M-WpaFMlEWStxqvyeYcNkbuIs=w600-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBWrWbGzKIrea7DXt_JxxlHWeHlqoh8k0Kouc6LWdk3sFZ6WeEXcVn9KE89_k4p1ne-KztqJiAwxZCyZZXfvK6nPN9tgfoFrkp5OQKJKpbimMimpHkO8G8lCCLX31x7E4i8B_NS76HECNW=w300-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 6:00 a 22:00",
+    "hours": "domingo, De 6:00 a 22:00",
     "phone": "936 81 99 74",
     "rating": 4.0,
     "review_total": 361,
@@ -32356,24 +32358,24 @@
       "1": 36
     },
     "photo_total": 4,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdgQoyczXNPqYP6blEfE0Jvtl9WWzxakqG3rzOMC7lbpnI1w9N9f4GB9BJhWEO5OUJ9rlmnv9bOBKPAdzCABV4i4MoGDZRS2oL4Sadus4tRH-BgUJoeE58M-WpaFMlEWStxqvyeYcNkbuIs=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBWrWbGzKIrea7DXt_JxxlHWeHlqoh8k0Kouc6LWdk3sFZ6WeEXcVn9KE89_k4p1ne-KztqJiAwxZCyZZXfvK6nPN9tgfoFrkp5OQKJKpbimMimpHkO8G8lCCLX31x7E4i8B_NS76HECNW=w300-h450-p-k-no",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:10:42.382Z",
-    "updated_at": "2026-11-28T19:10:42.382Z"
+    "updated_at": "2026-11-29T09:07:30.931Z"
   }
 },
 {
   "model": "core.client",
   "pk": 25,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Restaurante+Chino+Feliz/@41.5638772,2.0200968,21z/data=!4m6!3m5!1s0x12a492dd8434de9b:0xb918aa9df220c17a!8m2!3d41.563957!4d2.020333!16s%2Fg%2F1vlwtd3z?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=95650a3c-891a-47e0-a08b-c706e2d94314&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Restaurante+Chino+Feliz/@41.5638772,2.0200968,21z/data=!4m6!3m5!1s0x12a492dd8434de9b:0xb918aa9df220c17a!8m2!3d41.563957!4d2.020333!16s%2Fg%2F1vlwtd3z?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Restaurante+Chino+Feliz/@41.5638772,2.0200968,21z/data=!4m6!3m5!1s0x12a492dd8434de9b:0xb918aa9df220c17a!8m2!3d41.563957!4d2.020333!16s%2Fg%2F1vlwtd3z?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJm940hN2SpBIResEg8p2qGLk",
     "name": "Restaurante Chino Feliz",
     "address": "Avinguda de Jacquard, 53, 08222 Terrassa, Barcelona",
     "country": "España",
-    "category": "Restaurante",
+    "category": "Restaurante chino",
     "categories": [
       "Restaurante chino"
     ],
@@ -32386,7 +32388,7 @@
     "competitor_category": "",
     "zone": "Terrassa",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Restaurante+Chino+Feliz/@41.5638772,2.0200968,21z/data=!4m6!3m5!1s0x12a492dd8434de9b:0xb918aa9df220c17a!8m2!3d41.563957!4d2.020333!16s%2Fg%2F1vlwtd3z?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=95650a3c-891a-47e0-a08b-c706e2d94314&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Restaurante+Chino+Feliz/@41.5638772,2.0200968,21z/data=!4m6!3m5!1s0x12a492dd8434de9b:0xb918aa9df220c17a!8m2!3d41.563957!4d2.020333!16s%2Fg%2F1vlwtd3z?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Restaurante+Chino+Feliz/@41.5638772,2.0200968,21z/data=!4m6!3m5!1s0x12a492dd8434de9b:0xb918aa9df220c17a!8m2!3d41.563957!4d2.020333!16s%2Fg%2F1vlwtd3z?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJm940hN2SpBIResEg8p2qGLk",
       "name": "Restaurante Chino Feliz",
@@ -32401,7 +32403,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Terrassa",
-      "hours": "sábado, De 11:30 a 16:00, De 19:30 a 23:30",
+      "hours": "domingo, De 11:30 a 16:00, De 19:30 a 23:30",
       "phone": "937 31 05 61",
       "rating": 3.0,
       "review_total": 500,
@@ -38414,11 +38416,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSURBcjRic2NBEAE"
         }
       ],
-      "photo_total": 4,
+      "photo_total": 0,
       "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLepCleET6Cqk6z9fcFseCTrpkzXgx7ns4xEHHT_lJFHf0n8s8wXOis9SCdRumtdiPNaZTqsjcikexVkhSj6SpXLJeafYlCRJYDMPU5KLQFTuFZ9BoaMh3_3c5t_7e84XPpFjpedGLfk55E=w600-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 11:30 a 16:00, De 19:30 a 23:30",
+    "hours": "domingo, De 11:30 a 16:00, De 19:30 a 23:30",
     "phone": "937 31 05 61",
     "rating": 3.0,
     "review_total": 500,
@@ -38434,14 +38436,14 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:17:55.977Z",
-    "updated_at": "2026-11-28T19:17:55.977Z"
+    "updated_at": "2026-11-29T09:07:47.478Z"
   }
 },
 {
   "model": "core.client",
   "pk": 26,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Bar+Restaurante+Jacquard/@41.5638604,2.0198501,20z/data=!4m6!3m5!1s0x12a492dd8e326b7b:0xdfa4bf86ae6d6b!8m2!3d41.564103!4d2.0207518!16s%2Fg%2F11c1s_07b5?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=41f989d5-78b6-4157-b97a-8026d846a400&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Bar+Restaurante+Jacquard/@41.5638604,2.0198501,20z/data=!4m6!3m5!1s0x12a492dd8e326b7b:0xdfa4bf86ae6d6b!8m2!3d41.564103!4d2.0207518!16s%2Fg%2F11c1s_07b5?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Bar+Restaurante+Jacquard/@41.5638604,2.0198501,20z/data=!4m6!3m5!1s0x12a492dd8e326b7b:0xdfa4bf86ae6d6b!8m2!3d41.564103!4d2.0207518!16s%2Fg%2F11c1s_07b5?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJe2syjt2SpBIRa22uhr-k3wA",
     "name": "Bar Restaurante Jacquard",
@@ -38469,7 +38471,7 @@
     "competitor_category": "",
     "zone": "Terrassa",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Bar+Restaurante+Jacquard/@41.5638604,2.0198501,20z/data=!4m6!3m5!1s0x12a492dd8e326b7b:0xdfa4bf86ae6d6b!8m2!3d41.564103!4d2.0207518!16s%2Fg%2F11c1s_07b5?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=41f989d5-78b6-4157-b97a-8026d846a400&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Bar+Restaurante+Jacquard/@41.5638604,2.0198501,20z/data=!4m6!3m5!1s0x12a492dd8e326b7b:0xdfa4bf86ae6d6b!8m2!3d41.564103!4d2.0207518!16s%2Fg%2F11c1s_07b5?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Bar+Restaurante+Jacquard/@41.5638604,2.0198501,20z/data=!4m6!3m5!1s0x12a492dd8e326b7b:0xdfa4bf86ae6d6b!8m2!3d41.564103!4d2.0207518!16s%2Fg%2F11c1s_07b5?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJe2syjt2SpBIRa22uhr-k3wA",
       "name": "Bar Restaurante Jacquard",
@@ -38484,7 +38486,7 @@
       "last_post_date": null,
       "website_url": "https://barjacquard.es",
       "zone": "Terrassa",
-      "hours": "sábado, De 12:00 a 16:00",
+      "hours": "domingo, Cerrado",
       "phone": "604 27 98 76",
       "rating": 4.2,
       "review_total": 302,
@@ -42121,11 +42123,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRMk5LSFNnEAE"
         }
       ],
-      "photo_total": 4,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd02afHDPMz4d3VBXlifbbbkLf1-dxwiMsVzvdLlL8lC2NNhR_EUXGumVRSh1RIYYBMqNdzHfCtjrXQlFBhmTGnQedDIT6N9JQPIptHRdDnTXJvPc8NovOyELmezHOAhF7QvziyoDm24YWe=w600-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBZGiKPQvrF7gNNLKvijXMkhwVM0IJWW8sZ2EhLP9rFyqHVkT_ePbez1gTKqAy3vQmdBlQ5nm7VGjoz4i73hafUdk3Vpplw_nnge1IiCQ3c1nAJxfjsxv1Q7aaF6AcYzGRi0Nt1t1_A3XM=w600-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 12:00 a 16:00",
+    "hours": "domingo, Cerrado",
     "phone": "604 27 98 76",
     "rating": 4.2,
     "review_total": 302,
@@ -42137,18 +42139,18 @@
       "1": 10
     },
     "photo_total": 4,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd02afHDPMz4d3VBXlifbbbkLf1-dxwiMsVzvdLlL8lC2NNhR_EUXGumVRSh1RIYYBMqNdzHfCtjrXQlFBhmTGnQedDIT6N9JQPIptHRdDnTXJvPc8NovOyELmezHOAhF7QvziyoDm24YWe=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBZGiKPQvrF7gNNLKvijXMkhwVM0IJWW8sZ2EhLP9rFyqHVkT_ePbez1gTKqAy3vQmdBlQ5nm7VGjoz4i73hafUdk3Vpplw_nnge1IiCQ3c1nAJxfjsxv1Q7aaF6AcYzGRi0Nt1t1_A3XM=w600-h450-p-k-no",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:25:35.846Z",
-    "updated_at": "2026-11-28T19:25:35.846Z"
+    "updated_at": "2026-11-29T09:08:05.340Z"
   }
 },
 {
   "model": "core.client",
   "pk": 27,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Ramen+Shifu+-+Tarrasa/@41.5636696,2.0195752,19.5z/data=!4m6!3m5!1s0x12a493d4cf85c859:0xef886b2005f837cc!8m2!3d41.563706!4d2.0205954!16s%2Fg%2F11sjvvm9nm?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=fb4dcc52-ffc1-46b1-8a32-6f5c73c8329b&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Ramen+Shifu+-+Tarrasa/@41.5636696,2.0195752,19z/data=!4m6!3m5!1s0x12a493d4cf85c859:0xef886b2005f837cc!8m2!3d41.563706!4d2.0205954!16s%2Fg%2F11sjvvm9nm?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Ramen+Shifu+-+Tarrasa/@41.5636696,2.0195752,19z/data=!4m6!3m5!1s0x12a493d4cf85c859:0xef886b2005f837cc!8m2!3d41.563706!4d2.0205954!16s%2Fg%2F11sjvvm9nm?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJWciFz9STpBIRzDf4BSBriO8",
     "name": "Ramen Shifu - Tarrasa",
@@ -42176,7 +42178,7 @@
     "competitor_category": "",
     "zone": "Terrassa",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Ramen+Shifu+-+Tarrasa/@41.5636696,2.0195752,19.5z/data=!4m6!3m5!1s0x12a493d4cf85c859:0xef886b2005f837cc!8m2!3d41.563706!4d2.0205954!16s%2Fg%2F11sjvvm9nm?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=fb4dcc52-ffc1-46b1-8a32-6f5c73c8329b&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Ramen+Shifu+-+Tarrasa/@41.5636696,2.0195752,19z/data=!4m6!3m5!1s0x12a493d4cf85c859:0xef886b2005f837cc!8m2!3d41.563706!4d2.0205954!16s%2Fg%2F11sjvvm9nm?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Ramen+Shifu+-+Tarrasa/@41.5636696,2.0195752,19z/data=!4m6!3m5!1s0x12a493d4cf85c859:0xef886b2005f837cc!8m2!3d41.563706!4d2.0205954!16s%2Fg%2F11sjvvm9nm?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJWciFz9STpBIRzDf4BSBriO8",
       "name": "Ramen Shifu - Tarrasa",
@@ -42191,7 +42193,7 @@
       "last_post_date": null,
       "website_url": "https://ramenshifu.com",
       "zone": "Terrassa",
-      "hours": "sábado, De 12:30 a 16:00, De 20:00 a 23:00",
+      "hours": "domingo, De 12:30 a 16:00, De 20:00 a 23:00",
       "phone": "938 20 00 22",
       "rating": 4.5,
       "review_total": 913,
@@ -53160,11 +53162,11 @@
           "review_id": "ChdDSUhNMG9nS0VJQ0FnSURoLXJlVjZnRRAB"
         }
       ],
-      "photo_total": 4,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHOTgeion33e97uF5uDmVEUL18T3mi-o50aBaY0b7YbBevmue7ZRb0tBgttGo1df6GigEAtYfT30qfhHy2HvVgg793WLu9ButnFRwT2rWdIzBFHb7aGnbJaoTcx0K9JgWDqrPCwfJ-zTw=w600-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGU6fHJ3p_xWk-SckIeoLO-Q1MJsrkUpVQ1WVLwlJYnPrvb8fu_HUPRB9RFuY-s4Nzhx1JzV1x2vRu2O-EVkvArSgcwFo2OuOusZTg4sdcwua-fcf6NZlp9GLcXKe5i3ldUDGFcFVY6g5o=w300-h225-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 12:30 a 16:00, De 20:00 a 23:00",
+    "hours": "domingo, De 12:30 a 16:00, De 20:00 a 23:00",
     "phone": "938 20 00 22",
     "rating": 4.5,
     "review_total": 913,
@@ -53176,18 +53178,18 @@
       "1": 41
     },
     "photo_total": 4,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHOTgeion33e97uF5uDmVEUL18T3mi-o50aBaY0b7YbBevmue7ZRb0tBgttGo1df6GigEAtYfT30qfhHy2HvVgg793WLu9ButnFRwT2rWdIzBFHb7aGnbJaoTcx0K9JgWDqrPCwfJ-zTw=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGU6fHJ3p_xWk-SckIeoLO-Q1MJsrkUpVQ1WVLwlJYnPrvb8fu_HUPRB9RFuY-s4Nzhx1JzV1x2vRu2O-EVkvArSgcwFo2OuOusZTg4sdcwua-fcf6NZlp9GLcXKe5i3ldUDGFcFVY6g5o=w300-h225-p-k-no",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:35:45.196Z",
-    "updated_at": "2026-11-28T19:35:45.196Z"
+    "updated_at": "2026-11-29T09:08:23.374Z"
   }
 },
 {
   "model": "core.client",
   "pk": 28,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Restaurant+Las+Terrazas+de+Anc%C3%B3n/@-11.772892,-77.1813765,17z/data=!4m7!3m6!1s0x91067ff4759dcd01:0x85232bce42a7de3!8m2!3d-11.7737636!4d-77.1756976!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEKcmVzdGF1cmFudJoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VObWIxbzJla0pCRUFF4AEA-gEECAAQKg!16s%2Fg%2F11c1xcdp4c?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=b5006a8d-3201-4a52-8308-17b343188f92&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Restaurant+Las+Terrazas+de+Anc%C3%B3n/@-11.772892,-77.1813765,17z/data=!4m6!3m5!1s0x91067ff4759dcd01:0x85232bce42a7de3!8m2!3d-11.7737636!4d-77.1756976!16s%2Fg%2F11c1xcdp4c?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Restaurant+Las+Terrazas+de+Anc%C3%B3n/@-11.772892,-77.1813765,17z/data=!4m6!3m5!1s0x91067ff4759dcd01:0x85232bce42a7de3!8m2!3d-11.7737636!4d-77.1756976!16s%2Fg%2F11c1xcdp4c?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJAc2ddfR_BpER430q5LwyUgg",
     "name": "Restaurant Las Terrazas de Ancón",
@@ -53204,7 +53206,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Restaurant+Las+Terrazas+de+Anc%C3%B3n/@-11.772892,-77.1813765,17z/data=!4m7!3m6!1s0x91067ff4759dcd01:0x85232bce42a7de3!8m2!3d-11.7737636!4d-77.1756976!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEKcmVzdGF1cmFudJoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VObWIxbzJla0pCRUFF4AEA-gEECAAQKg!16s%2Fg%2F11c1xcdp4c?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=b5006a8d-3201-4a52-8308-17b343188f92&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Restaurant+Las+Terrazas+de+Anc%C3%B3n/@-11.772892,-77.1813765,17z/data=!4m6!3m5!1s0x91067ff4759dcd01:0x85232bce42a7de3!8m2!3d-11.7737636!4d-77.1756976!16s%2Fg%2F11c1xcdp4c?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Restaurant+Las+Terrazas+de+Anc%C3%B3n/@-11.772892,-77.1813765,17z/data=!4m6!3m5!1s0x91067ff4759dcd01:0x85232bce42a7de3!8m2!3d-11.7737636!4d-77.1756976!16s%2Fg%2F11c1xcdp4c?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJAc2ddfR_BpER430q5LwyUgg",
       "name": "Restaurant Las Terrazas de Ancón",
@@ -53217,7 +53219,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, De 9:30 a 20:00",
+      "hours": "domingo, De 9:30 a 20:00",
       "phone": "+51 1 4833042",
       "rating": 3.6,
       "review_total": 136,
@@ -54862,11 +54864,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSURna2FQUUJnEAE"
         }
       ],
-      "photo_total": 4,
+      "photo_total": 0,
       "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSK-flCzJM60ptG2oM36XSW-EUwaaNYIKhI-wV5jRcB-mg68tWcpDsyZz9JZGvcnM8Mqh0Mzmqadq0n1B_hsLsClcgsJS1IvBXWpvfqOpZ8HPcOh5jY75xTTjYC1JHGyueaMTgNu6BbNQ=w600-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 9:30 a 20:00",
+    "hours": "domingo, De 9:30 a 20:00",
     "phone": "+51 1 4833042",
     "rating": 3.6,
     "review_total": 136,
@@ -54882,14 +54884,14 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:41:40.373Z",
-    "updated_at": "2026-11-28T19:41:40.373Z"
+    "updated_at": "2026-11-29T09:08:39.624Z"
   }
 },
 {
   "model": "core.client",
   "pk": 29,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/AmbrossiA/@-11.7736276,-77.175145,18.75z/data=!4m7!3m6!1s0x91067f20304cdbad:0x292cfa1057b16374!8m2!3d-11.77324!4d-77.1740168!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEKcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuVFVOM2NuWjZVRGxCUlJBQuABAPoBBAgAECk!16s%2Fg%2F11k3kxh6mz?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=dbbed657-1583-444f-be80-4a2b87601c1d&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/AmbrossiA/@-11.7736276,-77.175145,18z/data=!4m6!3m5!1s0x91067f20304cdbad:0x292cfa1057b16374!8m2!3d-11.77324!4d-77.1740168!16s%2Fg%2F11k3kxh6mz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/AmbrossiA/@-11.7736276,-77.175145,18z/data=!4m6!3m5!1s0x91067f20304cdbad:0x292cfa1057b16374!8m2!3d-11.77324!4d-77.1740168!16s%2Fg%2F11k3kxh6mz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJrdtMMCB_BpERdGOxVxD6LCk",
     "name": "AmbrossiA",
@@ -54915,7 +54917,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/AmbrossiA/@-11.7736276,-77.175145,18.75z/data=!4m7!3m6!1s0x91067f20304cdbad:0x292cfa1057b16374!8m2!3d-11.77324!4d-77.1740168!15sCgxSZXN0YXVyYW50ZXNaDiIMcmVzdGF1cmFudGVzkgEKcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuVFVOM2NuWjZVRGxCUlJBQuABAPoBBAgAECk!16s%2Fg%2F11k3kxh6mz?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=dbbed657-1583-444f-be80-4a2b87601c1d&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/AmbrossiA/@-11.7736276,-77.175145,18z/data=!4m6!3m5!1s0x91067f20304cdbad:0x292cfa1057b16374!8m2!3d-11.77324!4d-77.1740168!16s%2Fg%2F11k3kxh6mz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/AmbrossiA/@-11.7736276,-77.175145,18z/data=!4m6!3m5!1s0x91067f20304cdbad:0x292cfa1057b16374!8m2!3d-11.77324!4d-77.1740168!16s%2Fg%2F11k3kxh6mz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJrdtMMCB_BpERdGOxVxD6LCk",
       "name": "AmbrossiA",
@@ -54928,7 +54930,7 @@
       "last_post_date": null,
       "website_url": "https://instagram.com",
       "zone": "Ancón",
-      "hours": "sábado, De 16:00 a 24:00",
+      "hours": "domingo, De 12:30 a 23:00",
       "phone": "+51 983 233 246",
       "rating": 4.4,
       "review_total": 14,
@@ -55109,11 +55111,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNabzhPZlJ3EAE"
         }
       ],
-      "photo_total": 3,
+      "photo_total": 0,
       "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLem72Z3SUpGfh5XEFrnKEt8NnX1TIsyn5iaQh55OjvyiPoLvSNDLt5AR5pjMEzqdWVL4eFviUhWTc4jsk4pdcbzNlgxhepP_7BwsgilhFXscWr3bQtHvO2SXOySeZDr7o8XpbxqdtufQX3r=w600-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 16:00 a 24:00",
+    "hours": "domingo, De 12:30 a 23:00",
     "phone": "+51 983 233 246",
     "rating": 4.4,
     "review_total": 14,
@@ -55129,20 +55131,20 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:43:46.315Z",
-    "updated_at": "2026-11-28T19:43:46.315Z"
+    "updated_at": "2026-11-29T09:08:55.865Z"
   }
 },
 {
   "model": "core.client",
   "pk": 30,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Los+Tronquitos+Grill+Restobar/@-11.7735923,-77.1742743,20z/data=!4m6!3m5!1s0x91067f007c14937b:0x76754b0c3593c0f1!8m2!3d-11.7735931!4d-77.1737679!16s%2Fg%2F11mswt0pmd?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=4c334b7a-3521-41c2-a156-fdb71fc6f0f9&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Los+Tronquitos+Grill+Restobar/@-11.7735923,-77.1742743,20z/data=!4m6!3m5!1s0x91067f007c14937b:0x76754b0c3593c0f1!8m2!3d-11.7735931!4d-77.1737679!16s%2Fg%2F11mswt0pmd?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Los+Tronquitos+Grill+Restobar/@-11.7735923,-77.1742743,20z/data=!4m6!3m5!1s0x91067f007c14937b:0x76754b0c3593c0f1!8m2!3d-11.7735931!4d-77.1737679!16s%2Fg%2F11mswt0pmd?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJe5MUfAB_BpER8cCTNQxLdXY",
     "name": "Los Tronquitos Grill Restobar",
     "address": "15083, Ancón 15083, Perú",
     "country": "Perú",
-    "category": "Restaurante",
+    "category": "Bar",
     "categories": [
       "Bar"
     ],
@@ -55155,7 +55157,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Los+Tronquitos+Grill+Restobar/@-11.7735923,-77.1742743,20z/data=!4m6!3m5!1s0x91067f007c14937b:0x76754b0c3593c0f1!8m2!3d-11.7735931!4d-77.1737679!16s%2Fg%2F11mswt0pmd?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=4c334b7a-3521-41c2-a156-fdb71fc6f0f9&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Los+Tronquitos+Grill+Restobar/@-11.7735923,-77.1742743,20z/data=!4m6!3m5!1s0x91067f007c14937b:0x76754b0c3593c0f1!8m2!3d-11.7735931!4d-77.1737679!16s%2Fg%2F11mswt0pmd?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Los+Tronquitos+Grill+Restobar/@-11.7735923,-77.1742743,20z/data=!4m6!3m5!1s0x91067f007c14937b:0x76754b0c3593c0f1!8m2!3d-11.7735931!4d-77.1737679!16s%2Fg%2F11mswt0pmd?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJe5MUfAB_BpER8cCTNQxLdXY",
       "name": "Los Tronquitos Grill Restobar",
@@ -55168,7 +55170,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, De 4:00 a 1:00",
+      "hours": "domingo, De 4:00 a 1:00",
       "phone": "+51 924 162 772",
       "rating": 1.7,
       "review_total": 6,
@@ -55257,7 +55259,7 @@
       "main_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJboB5R5ulbCew_dfs-SB8zhWFHqv5KsJH4GlPSORiykzcbDA=w36-h36-p-rp-mo-br100",
       "limited": false
     },
-    "hours": "sábado, De 4:00 a 1:00",
+    "hours": "domingo, De 4:00 a 1:00",
     "phone": "+51 924 162 772",
     "rating": 1.7,
     "review_total": 6,
@@ -55273,14 +55275,14 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:46:04.849Z",
-    "updated_at": "2026-11-28T19:46:04.849Z"
+    "updated_at": "2026-11-29T09:09:12.136Z"
   }
 },
 {
   "model": "core.client",
   "pk": 31,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Yo+Pez+Causa/@-11.7735301,-77.1743308,20.25z/data=!4m6!3m5!1s0x91067ff37dfeeaf9:0xc3bec08d312815d9!8m2!3d-11.773542!4d-77.1740225!16s%2Fg%2F11v3mj5prt?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=ccd7c43c-f8e5-4fc2-9efe-9df0b40e0990&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Yo+Pez+Causa/@-11.7735301,-77.1743308,20z/data=!4m6!3m5!1s0x91067ff37dfeeaf9:0xc3bec08d312815d9!8m2!3d-11.773542!4d-77.1740225!16s%2Fg%2F11v3mj5prt?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Yo+Pez+Causa/@-11.7735301,-77.1743308,20z/data=!4m6!3m5!1s0x91067ff37dfeeaf9:0xc3bec08d312815d9!8m2!3d-11.773542!4d-77.1740225!16s%2Fg%2F11v3mj5prt?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJ-er-ffN_BpER2RUoMY3AvsM",
     "name": "Yo Pez Causa",
@@ -55297,7 +55299,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Yo+Pez+Causa/@-11.7735301,-77.1743308,20.25z/data=!4m6!3m5!1s0x91067ff37dfeeaf9:0xc3bec08d312815d9!8m2!3d-11.773542!4d-77.1740225!16s%2Fg%2F11v3mj5prt?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=ccd7c43c-f8e5-4fc2-9efe-9df0b40e0990&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Yo+Pez+Causa/@-11.7735301,-77.1743308,20z/data=!4m6!3m5!1s0x91067ff37dfeeaf9:0xc3bec08d312815d9!8m2!3d-11.773542!4d-77.1740225!16s%2Fg%2F11v3mj5prt?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Yo+Pez+Causa/@-11.7735301,-77.1743308,20z/data=!4m6!3m5!1s0x91067ff37dfeeaf9:0xc3bec08d312815d9!8m2!3d-11.773542!4d-77.1740225!16s%2Fg%2F11v3mj5prt?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJ-er-ffN_BpER2RUoMY3AvsM",
       "name": "Yo Pez Causa",
@@ -55391,14 +55393,14 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:47:46.696Z",
-    "updated_at": "2026-11-28T19:47:46.696Z"
+    "updated_at": "2026-11-29T09:09:28.464Z"
   }
 },
 {
   "model": "core.client",
   "pk": 32,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Arakakys+polleria/@-11.7728289,-77.1771967,18.75z/data=!4m6!3m5!1s0x91067ffafa6d81ed:0xfeca8044890d008f!8m2!3d-11.7730909!4d-77.175435!16s%2Fg%2F11j8mlyc9d?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=e2ccff0f-77ce-42fb-b17a-724202569eee&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Arakakys+polleria/@-11.7728289,-77.1771967,18z/data=!4m6!3m5!1s0x91067ffafa6d81ed:0xfeca8044890d008f!8m2!3d-11.7730909!4d-77.175435!16s%2Fg%2F11j8mlyc9d?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Arakakys+polleria/@-11.7728289,-77.1771967,18z/data=!4m6!3m5!1s0x91067ffafa6d81ed:0xfeca8044890d008f!8m2!3d-11.7730909!4d-77.175435!16s%2Fg%2F11j8mlyc9d?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJ7YFt-vp_BpERjwANiUSAyv4",
     "name": "Arakakys polleria",
@@ -55415,7 +55417,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Arakakys+polleria/@-11.7728289,-77.1771967,18.75z/data=!4m6!3m5!1s0x91067ffafa6d81ed:0xfeca8044890d008f!8m2!3d-11.7730909!4d-77.175435!16s%2Fg%2F11j8mlyc9d?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=e2ccff0f-77ce-42fb-b17a-724202569eee&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Arakakys+polleria/@-11.7728289,-77.1771967,18z/data=!4m6!3m5!1s0x91067ffafa6d81ed:0xfeca8044890d008f!8m2!3d-11.7730909!4d-77.175435!16s%2Fg%2F11j8mlyc9d?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Arakakys+polleria/@-11.7728289,-77.1771967,18z/data=!4m6!3m5!1s0x91067ffafa6d81ed:0xfeca8044890d008f!8m2!3d-11.7730909!4d-77.175435!16s%2Fg%2F11j8mlyc9d?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJ7YFt-vp_BpERjwANiUSAyv4",
       "name": "Arakakys polleria",
@@ -55873,8 +55875,8 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSURhdUwzbEdREAE"
         }
       ],
-      "photo_total": 4,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfo9SGXGy_dIbPZtblZb5McXHS6dlCHwmIeeG7EydacWDeN8kWThiemT38iNWUH36Py_vzAbAKBybXu8Y3b4ux1x-3ba-O5N3aTi6Z9sJsRy8Bc1l_GWgit_AxiLrxPUujC1c31ipYuNTk=w600-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXGQdKaC0vuvEW_vKBuXxDcmAjKfcm4Te1-9ltl5NkxRPwRCsPGIWIlXY2ORKX5HPUY3Et98B2q7M8HODuwa2AwaKSNSoYwbrk2T43PWZlEzuGToAr4OhAZinteX_dEqsVxXt-THh-oZw=w600-h450-p-k-no",
       "limited": false
     },
     "hours": "",
@@ -55889,18 +55891,18 @@
       "1": 23
     },
     "photo_total": 4,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfo9SGXGy_dIbPZtblZb5McXHS6dlCHwmIeeG7EydacWDeN8kWThiemT38iNWUH36Py_vzAbAKBybXu8Y3b4ux1x-3ba-O5N3aTi6Z9sJsRy8Bc1l_GWgit_AxiLrxPUujC1c31ipYuNTk=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXGQdKaC0vuvEW_vKBuXxDcmAjKfcm4Te1-9ltl5NkxRPwRCsPGIWIlXY2ORKX5HPUY3Et98B2q7M8HODuwa2AwaKSNSoYwbrk2T43PWZlEzuGToAr4OhAZinteX_dEqsVxXt-THh-oZw=w600-h450-p-k-no",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:51:24.767Z",
-    "updated_at": "2026-11-28T19:51:24.767Z"
+    "updated_at": "2026-11-29T09:09:49.313Z"
   }
 },
 {
   "model": "core.client",
   "pk": 33,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Restaunte+%26+Polleria+JONNY'S/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff386847e93:0x384b94a3bd887ab9!8m2!3d-11.7732718!4d-77.1749046!16s%2Fg%2F11f04lhthz?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=f15370e0-a754-45f5-80b9-3bdd5e2e6324&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Restaunte+%26+Polleria+JONNY'S/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff386847e93:0x384b94a3bd887ab9!8m2!3d-11.7732718!4d-77.1749046!16s%2Fg%2F11f04lhthz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Restaunte+%26+Polleria+JONNY'S/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff386847e93:0x384b94a3bd887ab9!8m2!3d-11.7732718!4d-77.1749046!16s%2Fg%2F11f04lhthz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJk36EhvN_BpERuXqIvaOUSzg",
     "name": "Restaunte & Polleria JONNY'S",
@@ -55917,7 +55919,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Restaunte+%26+Polleria+JONNY'S/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff386847e93:0x384b94a3bd887ab9!8m2!3d-11.7732718!4d-77.1749046!16s%2Fg%2F11f04lhthz?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=f15370e0-a754-45f5-80b9-3bdd5e2e6324&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Restaunte+%26+Polleria+JONNY'S/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff386847e93:0x384b94a3bd887ab9!8m2!3d-11.7732718!4d-77.1749046!16s%2Fg%2F11f04lhthz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Restaunte+%26+Polleria+JONNY'S/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff386847e93:0x384b94a3bd887ab9!8m2!3d-11.7732718!4d-77.1749046!16s%2Fg%2F11f04lhthz?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJk36EhvN_BpERuXqIvaOUSzg",
       "name": "Restaunte & Polleria JONNY'S",
@@ -55930,7 +55932,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, De 8:00 a 23:00",
+      "hours": "domingo, De 8:00 a 23:00",
       "phone": "+51 916 000 129",
       "rating": 3.1,
       "review_total": 7,
@@ -56031,7 +56033,7 @@
       "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU3VBLOJAwPdFJTyvI9LMWnFIzNYDSH7r8ptJzhs-nxSyiDDQUr=w36-h36-p-rp-mo-br100",
       "limited": false
     },
-    "hours": "sábado, De 8:00 a 23:00",
+    "hours": "domingo, De 8:00 a 23:00",
     "phone": "+51 916 000 129",
     "rating": 3.1,
     "review_total": 7,
@@ -56047,14 +56049,14 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:53:14.568Z",
-    "updated_at": "2026-11-28T19:53:14.568Z"
+    "updated_at": "2026-11-29T09:10:05.644Z"
   }
 },
 {
   "model": "core.client",
   "pk": 34,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/D'mary+Chicken/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff47f848489:0xef98931e708c08f1!8m2!3d-11.7735957!4d-77.1745788!16s%2Fg%2F11v5yxnhmv?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=1f68750e-24a1-4347-a44b-6de7131fec83&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/D'mary+Chicken/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff47f848489:0xef98931e708c08f1!8m2!3d-11.7735957!4d-77.1745788!16s%2Fg%2F11v5yxnhmv?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/D'mary+Chicken/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff47f848489:0xef98931e708c08f1!8m2!3d-11.7735957!4d-77.1745788!16s%2Fg%2F11v5yxnhmv?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJiYSEf_R_BpER8QiMcB6TmO8",
     "name": "D'mary Chicken",
@@ -56071,7 +56073,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/D'mary+Chicken/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff47f848489:0xef98931e708c08f1!8m2!3d-11.7735957!4d-77.1745788!16s%2Fg%2F11v5yxnhmv?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=1f68750e-24a1-4347-a44b-6de7131fec83&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/D'mary+Chicken/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff47f848489:0xef98931e708c08f1!8m2!3d-11.7735957!4d-77.1745788!16s%2Fg%2F11v5yxnhmv?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/D'mary+Chicken/@-11.7733891,-77.1752508,20z/data=!4m6!3m5!1s0x91067ff47f848489:0xef98931e708c08f1!8m2!3d-11.7735957!4d-77.1745788!16s%2Fg%2F11v5yxnhmv?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJiYSEf_R_BpER8QiMcB6TmO8",
       "name": "D'mary Chicken",
@@ -56249,14 +56251,14 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:54:14.641Z",
-    "updated_at": "2026-11-28T19:54:14.641Z"
+    "updated_at": "2026-11-29T09:10:21.886Z"
   }
 },
 {
   "model": "core.client",
   "pk": 35,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Las+Alitas/@-11.7765395,-77.1686029,19z/data=!4m6!3m5!1s0x91067fbcce0a631f:0x6b8b39d9b2e31d65!8m2!3d-11.7765936!4d-77.1669608!16s%2Fg%2F11j8ll3fr3?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=c9170dea-c15c-4cc4-ac74-eb7065bb7586&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Las+Alitas/@-11.7765395,-77.1686029,19z/data=!4m6!3m5!1s0x91067fbcce0a631f:0x6b8b39d9b2e31d65!8m2!3d-11.7765936!4d-77.1669608!16s%2Fg%2F11j8ll3fr3?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Las+Alitas/@-11.7765395,-77.1686029,19z/data=!4m6!3m5!1s0x91067fbcce0a631f:0x6b8b39d9b2e31d65!8m2!3d-11.7765936!4d-77.1669608!16s%2Fg%2F11j8ll3fr3?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJH2MKzrx_BpERZR3jstk5i2s",
     "name": "Las Alitas",
@@ -56273,7 +56275,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Las+Alitas/@-11.7765395,-77.1686029,19z/data=!4m6!3m5!1s0x91067fbcce0a631f:0x6b8b39d9b2e31d65!8m2!3d-11.7765936!4d-77.1669608!16s%2Fg%2F11j8ll3fr3?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=c9170dea-c15c-4cc4-ac74-eb7065bb7586&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Las+Alitas/@-11.7765395,-77.1686029,19z/data=!4m6!3m5!1s0x91067fbcce0a631f:0x6b8b39d9b2e31d65!8m2!3d-11.7765936!4d-77.1669608!16s%2Fg%2F11j8ll3fr3?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Las+Alitas/@-11.7765395,-77.1686029,19z/data=!4m6!3m5!1s0x91067fbcce0a631f:0x6b8b39d9b2e31d65!8m2!3d-11.7765936!4d-77.1669608!16s%2Fg%2F11j8ll3fr3?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJH2MKzrx_BpERZR3jstk5i2s",
       "name": "Las Alitas",
@@ -56475,14 +56477,14 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:55:39.904Z",
-    "updated_at": "2026-11-28T19:55:39.904Z"
+    "updated_at": "2026-11-29T09:10:38.103Z"
   }
 },
 {
   "model": "core.client",
   "pk": 36,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+Villa+Granja/@-11.7765132,-77.1678089,19z/data=!4m6!3m5!1s0x91067f4efb52b2a1:0xbecdd64f8de05a05!8m2!3d-11.7764025!4d-77.1659688!16s%2Fg%2F11h3m99yhc?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=78becd32-2961-4249-b1a8-8ee1e40b6569&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+Villa+Granja/@-11.7765132,-77.1678089,19z/data=!4m6!3m5!1s0x91067f4efb52b2a1:0xbecdd64f8de05a05!8m2!3d-11.7764025!4d-77.1659688!16s%2Fg%2F11h3m99yhc?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Poller%C3%ADa+Villa+Granja/@-11.7765132,-77.1678089,19z/data=!4m6!3m5!1s0x91067f4efb52b2a1:0xbecdd64f8de05a05!8m2!3d-11.7764025!4d-77.1659688!16s%2Fg%2F11h3m99yhc?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJobJS-05_BpERBVrgjU_Wzb4",
     "name": "Pollería Villa Granja",
@@ -56499,7 +56501,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+Villa+Granja/@-11.7765132,-77.1678089,19z/data=!4m6!3m5!1s0x91067f4efb52b2a1:0xbecdd64f8de05a05!8m2!3d-11.7764025!4d-77.1659688!16s%2Fg%2F11h3m99yhc?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=78becd32-2961-4249-b1a8-8ee1e40b6569&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+Villa+Granja/@-11.7765132,-77.1678089,19z/data=!4m6!3m5!1s0x91067f4efb52b2a1:0xbecdd64f8de05a05!8m2!3d-11.7764025!4d-77.1659688!16s%2Fg%2F11h3m99yhc?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Poller%C3%ADa+Villa+Granja/@-11.7765132,-77.1678089,19z/data=!4m6!3m5!1s0x91067f4efb52b2a1:0xbecdd64f8de05a05!8m2!3d-11.7764025!4d-77.1659688!16s%2Fg%2F11h3m99yhc?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJobJS-05_BpERBVrgjU_Wzb4",
       "name": "Pollería Villa Granja",
@@ -56512,7 +56514,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, De 12:00 a 23:00",
+      "hours": "domingo, De 12:00 a 23:00",
       "phone": "+51 1 3189200",
       "rating": 4.4,
       "review_total": 164,
@@ -58493,11 +58495,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSUM0aklpa2VBEAE"
         }
       ],
-      "photo_total": 3,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLccLJAjmfYwoKNT-aPKzYAzO8GbjTNB30RAWSr-yIFBqugB8-tAlrlnSVKCMKN-Q1mSDtNfn9vLF9zQmzEE_iwJfBnvUChonFWC4sO3DIq1C635h9rSF72ByMJxwY88_8u-OIE8=w600-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTedJhyOB-hBAoN_HzTiYYVFQF-u7Eqdt3EpPyoMa1EfmhN818ZhF3l3kM7-6-yqblj7R-BDAF3tAgM8OKzXJY29oK7OpGIGUHeVCp_EOuWZYLxslQ4r7epoDYe0qZimq_PyOyT-XoOvaJ=w300-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 12:00 a 23:00",
+    "hours": "domingo, De 12:00 a 23:00",
     "phone": "+51 1 3189200",
     "rating": 4.4,
     "review_total": 164,
@@ -58509,24 +58511,24 @@
       "1": 9
     },
     "photo_total": 3,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLccLJAjmfYwoKNT-aPKzYAzO8GbjTNB30RAWSr-yIFBqugB8-tAlrlnSVKCMKN-Q1mSDtNfn9vLF9zQmzEE_iwJfBnvUChonFWC4sO3DIq1C635h9rSF72ByMJxwY88_8u-OIE8=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTedJhyOB-hBAoN_HzTiYYVFQF-u7Eqdt3EpPyoMa1EfmhN818ZhF3l3kM7-6-yqblj7R-BDAF3tAgM8OKzXJY29oK7OpGIGUHeVCp_EOuWZYLxslQ4r7epoDYe0qZimq_PyOyT-XoOvaJ=w300-h450-p-k-no",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T19:57:48.349Z",
-    "updated_at": "2026-11-28T19:57:48.349Z"
+    "updated_at": "2026-11-29T09:10:54.440Z"
   }
 },
 {
   "model": "core.client",
   "pk": 37,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22Las+Brasas+de+Haaroji%22/@-11.7765681,-77.1656137,20.5z/data=!4m6!3m5!1s0x91067f898fe165d1:0x3ea6474436e7fb73!8m2!3d-11.7764518!4d-77.1652004!16s%2Fg%2F11bxdyqf3q?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=f1258651-ff85-4c6f-a41b-81ff118917a8&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22Las+Brasas+de+Haaroji%22/@-11.7765681,-77.1656137,20z/data=!4m6!3m5!1s0x91067f898fe165d1:0x3ea6474436e7fb73!8m2!3d-11.7764518!4d-77.1652004!16s%2Fg%2F11bxdyqf3q?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22Las+Brasas+de+Haaroji%22/@-11.7765681,-77.1656137,20z/data=!4m6!3m5!1s0x91067f898fe165d1:0x3ea6474436e7fb73!8m2!3d-11.7764518!4d-77.1652004!16s%2Fg%2F11bxdyqf3q?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJ0WXhj4l_BpERc_vnNkRHpj4",
     "name": "Pollería \"Las Brasas de Haaroji\"",
     "address": "6RFM+CW7, Ancón 15123, Perú",
     "country": "Perú",
-    "category": "Polleria",
+    "category": "Restaurante",
     "categories": [
       "Restaurante"
     ],
@@ -58539,7 +58541,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22Las+Brasas+de+Haaroji%22/@-11.7765681,-77.1656137,20.5z/data=!4m6!3m5!1s0x91067f898fe165d1:0x3ea6474436e7fb73!8m2!3d-11.7764518!4d-77.1652004!16s%2Fg%2F11bxdyqf3q?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=f1258651-ff85-4c6f-a41b-81ff118917a8&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22Las+Brasas+de+Haaroji%22/@-11.7765681,-77.1656137,20z/data=!4m6!3m5!1s0x91067f898fe165d1:0x3ea6474436e7fb73!8m2!3d-11.7764518!4d-77.1652004!16s%2Fg%2F11bxdyqf3q?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22Las+Brasas+de+Haaroji%22/@-11.7765681,-77.1656137,20z/data=!4m6!3m5!1s0x91067f898fe165d1:0x3ea6474436e7fb73!8m2!3d-11.7764518!4d-77.1652004!16s%2Fg%2F11bxdyqf3q?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJ0WXhj4l_BpERc_vnNkRHpj4",
       "name": "Pollería \"Las Brasas de Haaroji\"",
@@ -58554,7 +58556,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, De 12:30 a 23:30",
+      "hours": "domingo, De 12:30 a 23:30",
       "phone": "+51 924 967 954",
       "rating": 4.3,
       "review_total": 785,
@@ -67987,11 +67989,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSURRbWR5ZVh3EAE"
         }
       ],
-      "photo_total": 4,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7YY9loN2FltQ1dIfoYGrV8TGZm7v-IVRhSOSVl09VxLztUgdXn42W9FIewTUNB0WrUEWZPaSI8xMz_xypioIdMeE5quGSA9cujcXEz-WxgT2nAY8j58GLVz_zb5VWsks1iNeou7F1hA7l=w600-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbh9ljYH_7FHkkoQIcqSmjC-Ull4F_h4DO5ylwsazXZqOXlHyHI9gI_zS9eC1G60bt7RIFfKoJYBJdMSJdjQajC9lJjnDCusp2_fNEa_GDTfq2FovnrELt9Tg2v6ljG2mea2uhzA3ffXVz=w600-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 12:30 a 23:30",
+    "hours": "domingo, De 12:30 a 23:30",
     "phone": "+51 924 967 954",
     "rating": 4.3,
     "review_total": 785,
@@ -68003,18 +68005,18 @@
       "1": 38
     },
     "photo_total": 4,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7YY9loN2FltQ1dIfoYGrV8TGZm7v-IVRhSOSVl09VxLztUgdXn42W9FIewTUNB0WrUEWZPaSI8xMz_xypioIdMeE5quGSA9cujcXEz-WxgT2nAY8j58GLVz_zb5VWsks1iNeou7F1hA7l=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbh9ljYH_7FHkkoQIcqSmjC-Ull4F_h4DO5ylwsazXZqOXlHyHI9gI_zS9eC1G60bt7RIFfKoJYBJdMSJdjQajC9lJjnDCusp2_fNEa_GDTfq2FovnrELt9Tg2v6ljG2mea2uhzA3ffXVz=w600-h450-p-k-no",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T20:03:25.547Z",
-    "updated_at": "2026-11-28T20:03:25.547Z"
+    "updated_at": "2026-11-29T09:11:10.773Z"
   }
 },
 {
   "model": "core.client",
   "pk": 38,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Restaurant+%22La+Fogata%22/@-11.7766916,-77.1649991,20.5z/data=!4m6!3m5!1s0x91067f8999cea9cd:0x54c674bb571aebe0!8m2!3d-11.7765322!4d-77.1645939!16s%2Fg%2F11ckwzll78?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=56a8efb9-454d-4edc-80f6-21ebfc170cc5&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Restaurant+%22La+Fogata%22/@-11.7766916,-77.1649991,20z/data=!4m6!3m5!1s0x91067f8999cea9cd:0x54c674bb571aebe0!8m2!3d-11.7765322!4d-77.1645939!16s%2Fg%2F11ckwzll78?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Restaurant+%22La+Fogata%22/@-11.7766916,-77.1649991,20z/data=!4m6!3m5!1s0x91067f8999cea9cd:0x54c674bb571aebe0!8m2!3d-11.7765322!4d-77.1645939!16s%2Fg%2F11ckwzll78?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJzanOmYl_BpER4OsaV7t0xlQ",
     "name": "Restaurant \"La Fogata\"",
@@ -68031,7 +68033,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Restaurant+%22La+Fogata%22/@-11.7766916,-77.1649991,20.5z/data=!4m6!3m5!1s0x91067f8999cea9cd:0x54c674bb571aebe0!8m2!3d-11.7765322!4d-77.1645939!16s%2Fg%2F11ckwzll78?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=56a8efb9-454d-4edc-80f6-21ebfc170cc5&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Restaurant+%22La+Fogata%22/@-11.7766916,-77.1649991,20z/data=!4m6!3m5!1s0x91067f8999cea9cd:0x54c674bb571aebe0!8m2!3d-11.7765322!4d-77.1645939!16s%2Fg%2F11ckwzll78?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Restaurant+%22La+Fogata%22/@-11.7766916,-77.1649991,20z/data=!4m6!3m5!1s0x91067f8999cea9cd:0x54c674bb571aebe0!8m2!3d-11.7765322!4d-77.1645939!16s%2Fg%2F11ckwzll78?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJzanOmYl_BpER4OsaV7t0xlQ",
       "name": "Restaurant \"La Fogata\"",
@@ -68044,7 +68046,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, De 18:00 a 23:00",
+      "hours": "domingo, De 18:00 a 23:00",
       "phone": "+51 1 5521836",
       "rating": 4.4,
       "review_total": 56,
@@ -68733,7 +68735,7 @@
       "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU0ujTkXAIF-mUFFSuKkA1tTlwVopdUlPleoP7dw1FrfSHm7U4=w36-h36-p-rp-mo-br100",
       "limited": false
     },
-    "hours": "sábado, De 18:00 a 23:00",
+    "hours": "domingo, De 18:00 a 23:00",
     "phone": "+51 1 5521836",
     "rating": 4.4,
     "review_total": 56,
@@ -68749,20 +68751,20 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T20:04:37.093Z",
-    "updated_at": "2026-11-28T20:04:37.093Z"
+    "updated_at": "2026-11-29T09:11:27.123Z"
   }
 },
 {
   "model": "core.client",
   "pk": 39,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+Sabor+y+Gusto/@-11.7764117,-77.1674908,20.75z/data=!4m6!3m5!1s0x91067ffb6182f7b9:0x33727ec85cc03e5d!8m2!3d-11.7762732!4d-77.1671605!16s%2Fg%2F11kj099k7_?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=0dc40fa5-8692-42bf-b8a6-a01216c16b51&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+Sabor+y+Gusto/@-11.7764117,-77.1674908,20z/data=!4m6!3m5!1s0x91067ffb6182f7b9:0x33727ec85cc03e5d!8m2!3d-11.7762732!4d-77.1671605!16s%2Fg%2F11kj099k7_?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Poller%C3%ADa+Sabor+y+Gusto/@-11.7764117,-77.1674908,20z/data=!4m6!3m5!1s0x91067ffb6182f7b9:0x33727ec85cc03e5d!8m2!3d-11.7762732!4d-77.1671605!16s%2Fg%2F11kj099k7_?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJufeCYft_BpERXT7AXMh-cjM",
     "name": "Pollería Sabor y Gusto",
     "address": "6RFM+F4W, Ancón 15123, Perú",
     "country": "Perú",
-    "category": "Polleria",
+    "category": "Restaurante",
     "categories": [
       "Restaurante"
     ],
@@ -68775,7 +68777,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+Sabor+y+Gusto/@-11.7764117,-77.1674908,20.75z/data=!4m6!3m5!1s0x91067ffb6182f7b9:0x33727ec85cc03e5d!8m2!3d-11.7762732!4d-77.1671605!16s%2Fg%2F11kj099k7_?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=0dc40fa5-8692-42bf-b8a6-a01216c16b51&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+Sabor+y+Gusto/@-11.7764117,-77.1674908,20z/data=!4m6!3m5!1s0x91067ffb6182f7b9:0x33727ec85cc03e5d!8m2!3d-11.7762732!4d-77.1671605!16s%2Fg%2F11kj099k7_?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Poller%C3%ADa+Sabor+y+Gusto/@-11.7764117,-77.1674908,20z/data=!4m6!3m5!1s0x91067ffb6182f7b9:0x33727ec85cc03e5d!8m2!3d-11.7762732!4d-77.1671605!16s%2Fg%2F11kj099k7_?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJufeCYft_BpERXT7AXMh-cjM",
       "name": "Pollería Sabor y Gusto",
@@ -68790,7 +68792,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, Abierto 24 horas",
+      "hours": "domingo, Abierto 24 horas",
       "phone": "+51 938 735 878",
       "rating": 4.2,
       "review_total": 12,
@@ -68947,11 +68949,11 @@
           "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNGemZpVVFBEAE"
         }
       ],
-      "photo_total": 1,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2OP1GEPuoODI3PAolHIYJ1Y2QUzZ1w9jUCk2vfd3vWa5Xlwj1D3L8ua1MdM5rkgmEKYAWHcKG7mcIWZdvsC7Fx9bg-Jb8_eWyFIuiQ67IXNfU5rNhZN7ujIL1nFFzFA0a-PZWFApBorhI=w600-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnQHRGBihm8KP-0JlULNT_rZczxTXwCLTl5MzmiqaEb_OBq5tgKVhc9FM3XE_kFlwL9xHfPw7vtiD5weq-lfHGRiDK0BJxj6OKL-Av4nC_FIj_hiR9rPZajIw0BeaNrgfEaZBkjXYngkXC=w600-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, Abierto 24 horas",
+    "hours": "domingo, Abierto 24 horas",
     "phone": "+51 938 735 878",
     "rating": 4.2,
     "review_total": 12,
@@ -68963,18 +68965,18 @@
       "1": 0
     },
     "photo_total": 1,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2OP1GEPuoODI3PAolHIYJ1Y2QUzZ1w9jUCk2vfd3vWa5Xlwj1D3L8ua1MdM5rkgmEKYAWHcKG7mcIWZdvsC7Fx9bg-Jb8_eWyFIuiQ67IXNfU5rNhZN7ujIL1nFFzFA0a-PZWFApBorhI=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnQHRGBihm8KP-0JlULNT_rZczxTXwCLTl5MzmiqaEb_OBq5tgKVhc9FM3XE_kFlwL9xHfPw7vtiD5weq-lfHGRiDK0BJxj6OKL-Av4nC_FIj_hiR9rPZajIw0BeaNrgfEaZBkjXYngkXC=w600-h450-p-k-no",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T20:07:20.934Z",
-    "updated_at": "2026-11-28T20:07:20.934Z"
+    "updated_at": "2026-11-29T09:11:44.123Z"
   }
 },
 {
   "model": "core.client",
   "pk": 40,
   "fields": {
-    "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22El+Fog%C3%B3n%22/@-11.7768469,-77.1653848,19.75z/data=!4m6!3m5!1s0x91067f8990678cfd:0xc2c575ae48442e91!8m2!3d-11.7767186!4d-77.1649128!16s%2Fg%2F11bw7d60_1?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=4890f08c-5cf8-418a-b599-8e53bede969b&ucbcb=1&hl=es",
+    "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22El+Fog%C3%B3n%22/@-11.7768469,-77.1653848,19z/data=!4m6!3m5!1s0x91067f8990678cfd:0xc2c575ae48442e91!8m2!3d-11.7767186!4d-77.1649128!16s%2Fg%2F11bw7d60_1?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "resolved_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22El+Fog%C3%B3n%22/@-11.7768469,-77.1653848,19z/data=!4m6!3m5!1s0x91067f8990678cfd:0xc2c575ae48442e91!8m2!3d-11.7767186!4d-77.1649128!16s%2Fg%2F11bw7d60_1?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
     "place_id": "ChIJ_YxnkIl_BpERkS5ESK51xcI",
     "name": "Pollería \"El Fogón\"",
@@ -68991,7 +68993,7 @@
     "competitor_category": "",
     "zone": "Ancón",
     "raw_data": {
-      "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22El+Fog%C3%B3n%22/@-11.7768469,-77.1653848,19.75z/data=!4m6!3m5!1s0x91067f8990678cfd:0xc2c575ae48442e91!8m2!3d-11.7767186!4d-77.1649128!16s%2Fg%2F11bw7d60_1?entry=tts&g_ep=EgoyMDI2MTEyMy4wIOC7DCoASAFQAw%3D%3D&skid=4890f08c-5cf8-418a-b599-8e53bede969b&ucbcb=1&hl=es",
+      "source_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22El+Fog%C3%B3n%22/@-11.7768469,-77.1653848,19z/data=!4m6!3m5!1s0x91067f8990678cfd:0xc2c575ae48442e91!8m2!3d-11.7767186!4d-77.1649128!16s%2Fg%2F11bw7d60_1?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "resolved_url": "https://www.google.com/maps/place/Poller%C3%ADa+%22El+Fog%C3%B3n%22/@-11.7768469,-77.1653848,19z/data=!4m6!3m5!1s0x91067f8990678cfd:0xc2c575ae48442e91!8m2!3d-11.7767186!4d-77.1649128!16s%2Fg%2F11bw7d60_1?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
       "place_id": "ChIJ_YxnkIl_BpERkS5ESK51xcI",
       "name": "Pollería \"El Fogón\"",
@@ -69004,7 +69006,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Ancón",
-      "hours": "sábado, De 11:00 a 23:00",
+      "hours": "domingo, De 11:00 a 23:00",
       "phone": "+51 5355150",
       "rating": 4.2,
       "review_total": 442,
@@ -74321,11 +74323,11 @@
           "review_id": "ChdDSUhNMG9nS0VJQ0FnSURBZ2JidTFBRRAB"
         }
       ],
-      "photo_total": 4,
-      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8HY7M6LjcKpuFqkAgJmRlKezoaroz3qtEUGgJ34qlS9u3GDfcBzsdRQDq54LCaIYkja35_oBZsyL4KrJfWpS67LddTcilLRqwKJVZqqinEVM-dQj4FHSYqDiue2AbrQQrtrCT=w600-h450-p-k-no",
+      "photo_total": 0,
+      "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVMvniYZg0ur7agVIq6hnGXP4_vmWf9WK6kyx7Go9PMsRq1ida-uA=w36-h36-p-rp-mo-ba12-br100",
       "limited": false
     },
-    "hours": "sábado, De 11:00 a 23:00",
+    "hours": "domingo, De 11:00 a 23:00",
     "phone": "+51 5355150",
     "rating": 4.2,
     "review_total": 442,
@@ -74337,11 +74339,11 @@
       "1": 16
     },
     "photo_total": 4,
-    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8HY7M6LjcKpuFqkAgJmRlKezoaroz3qtEUGgJ34qlS9u3GDfcBzsdRQDq54LCaIYkja35_oBZsyL4KrJfWpS67LddTcilLRqwKJVZqqinEVM-dQj4FHSYqDiue2AbrQQrtrCT=w600-h450-p-k-no",
+    "main_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVMvniYZg0ur7agVIq6hnGXP4_vmWf9WK6kyx7Go9PMsRq1ida-uA=w36-h36-p-rp-mo-ba12-br100",
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-11-28T20:10:25.531Z",
-    "updated_at": "2026-11-28T20:10:25.531Z"
+    "updated_at": "2026-11-29T09:12:00.294Z"
   }
 },
 {
