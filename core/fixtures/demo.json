@@ -74429,6 +74429,304 @@
   }
 },
 {
+  "model": "core.client",
+  "pk": 42,
+  "fields": {
+    "source_url": "https://www.google.com/maps/place/BRASERIA+GUSTO+PERUANO/@41.5639301,2.0251691,19z/data=!4m6!3m5!1s0x12a4933ac460ac25:0x22b43a67105e62c7!8m2!3d41.5643614!4d2.0261579!16s%2Fg%2F11_00y2p99?entry=tts&g_ep=EgoyMDI2MTIwMi4wIOC7DCoASAFQAw%3D%3D&skid=4e76a05b-b92c-4eb3-bfd7-da6168c2d533&ucbcb=1&hl=es",
+    "resolved_url": "https://www.google.com/maps/place/BRASERIA+GUSTO+PERUANO/@41.5639301,2.0251691,19z/data=!4m6!3m5!1s0x12a4933ac460ac25:0x22b43a67105e62c7!8m2!3d41.5643614!4d2.0261579!16s%2Fg%2F11_00y2p99?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
+    "place_id": "ChIJJaxgxDqTpBIRx2JeEGc6tCI",
+    "name": "BRASERIA GUSTO PERUANO",
+    "address": "Carrer de Miquel Vives, 106, 08222 Terrassa, Barcelona",
+    "country": "España",
+    "category": "",
+    "categories": [],
+    "description": "",
+    "attributes": [],
+    "last_post_date": null,
+    "website_url": "",
+    "website_check": {},
+    "competitor_url": "",
+    "competitor_category": "",
+    "zone": "Terrassa",
+    "raw_data": {
+      "source_url": "https://www.google.com/maps/place/BRASERIA+GUSTO+PERUANO/@41.5639301,2.0251691,19z/data=!4m6!3m5!1s0x12a4933ac460ac25:0x22b43a67105e62c7!8m2!3d41.5643614!4d2.0261579!16s%2Fg%2F11_00y2p99?entry=tts&g_ep=EgoyMDI2MTIwMi4wIOC7DCoASAFQAw%3D%3D&skid=4e76a05b-b92c-4eb3-bfd7-da6168c2d533&ucbcb=1&hl=es",
+      "resolved_url": "https://www.google.com/maps/place/BRASERIA+GUSTO+PERUANO/@41.5639301,2.0251691,19z/data=!4m6!3m5!1s0x12a4933ac460ac25:0x22b43a67105e62c7!8m2!3d41.5643614!4d2.0261579!16s%2Fg%2F11_00y2p99?ucbcb=1&hl=es&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
+      "place_id": "ChIJJaxgxDqTpBIRx2JeEGc6tCI",
+      "name": "BRASERIA GUSTO PERUANO",
+      "address": "Carrer de Miquel Vives, 106, 08222 Terrassa, Barcelona",
+      "country": "España",
+      "category": "",
+      "categories": [],
+      "description": "",
+      "attributes": [],
+      "last_post_date": null,
+      "website_url": "",
+      "zone": "Terrassa",
+      "hours": "sábado, De 6:30 a 23:00",
+      "phone": "682 75 92 18",
+      "rating": 4.1,
+      "review_total": 20,
+      "rating_counts": {
+        "5": 14,
+        "4": 2,
+        "3": 0,
+        "2": 0,
+        "1": 4
+      },
+      "reviews": [
+        {
+          "author": "yeny remon",
+          "rating": 5.0,
+          "date": null,
+          "date_text": "hace 21 minutos",
+          "text": "Cena increíble",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxNWVXWTViMjE2YXpOUGMwaEZaa1YwY1hOSGQzYxAB"
+        },
+        {
+          "author": "Ana Pineda",
+          "rating": 5.0,
+          "date": "2026-12-05",
+          "date_text": "Hace 6 horas",
+          "text": "El pollo está riquísimo y la atención es exquisita, muchas felicitaciones!!!!!",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoNGFIWmhVak10WWs4MlNWOTZTV3MyWTNCR1ZGRRAB"
+        },
+        {
+          "author": "Marie Mejia",
+          "rating": 5.0,
+          "date": "2026-12-05",
+          "date_text": "Hace 7 horas",
+          "text": "Muy bien riquísima la comida y la atención perfecta",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSTVNISjJkMlkwUzAxSWVFZE1WRXN0Vm5ob05IYxAB"
+        },
+        {
+          "author": "Juan david Sanchez",
+          "rating": 5.0,
+          "date": "2026-12-05",
+          "date_text": "Hace 9 horas",
+          "text": "La comida es riquísima , el pollo me encantó , volveremos !!!!",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OcFp6aEZTazB5VTBkdGFUZFRZVk5mUm5sRlIzYxAB"
+        },
+        {
+          "author": "johnny oliva perez",
+          "rating": 5.0,
+          "date": "2026-12-05",
+          "date_text": "Hace 14 horas",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214TFdrNXVSRXRrYTNWTGQyVlNSRk5mUW5ZNVVrRRAB"
+        },
+        {
+          "author": "Carmen Elena",
+          "rating": 5.0,
+          "date": "2026-12-04",
+          "date_text": "hace un día",
+          "text": "Todo muy bien y sabroso",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xBMFlXMUlhSEJ0VEZaZlNuYzNNM1Z4WWtGb1RVRRAB"
+        },
+        {
+          "author": "Karina Guerrero",
+          "rating": 5.0,
+          "date": "2026-12-04",
+          "date_text": "hace un día",
+          "text": "Muy buen ambiente excelente atencion",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5UVprTkZhbE5rUW1SRFozVTJhbVl5ZUVWNE1WRRAB"
+        },
+        {
+          "author": "Nelly Chandi",
+          "rating": 5.0,
+          "date": "2026-12-04",
+          "date_text": "hace un día",
+          "text": "Muy bueno excelente",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201SU4weGtNR1l3YVVsT09WVm1VRlJyYlRoMmFVRRAB"
+        },
+        {
+          "author": "Margarita Escobar londoño",
+          "rating": 5.0,
+          "date": "2026-12-04",
+          "date_text": "hace un día",
+          "text": "excelente servicio espero no cambien",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkc2FFb3pUVTgyYjIxeE1UZHZaMjB5U2xFNVRuYxAB"
+        },
+        {
+          "author": "Floren Creus",
+          "rating": 4.0,
+          "date": "2026-12-04",
+          "date_text": "hace un día",
+          "text": "La comida bien y buenas raciones.caos en la cocina y servicio.varios cortes de luz y no entiendo por qué nos cobró un albañil de la costruccion.algo surrealista.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1b2NFWlJTV3BzVkU0MFZIUmxNWEV0ZGxJeGRrRRAB"
+        },
+        {
+          "author": "Neiker Lopez",
+          "rating": 5.0,
+          "date": "2026-12-04",
+          "date_text": "hace un día",
+          "text": "Muy buena atención súper amable les recomiendo 100% este lugar la comida muy buena uno se siente como en casa",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GRmFqQlhZa1k0ZFhGTWVWTTBUMm81TFZoNU1WRRAB"
+        },
+        {
+          "author": "rfenoycutty65@hotmail.com Fenoy Cortes",
+          "rating": 5.0,
+          "date": "2026-11-29",
+          "date_text": "hace 6 días",
+          "text": "Bien todo muy correcto.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2trM1owUmlWMFoyVjB0dFNsOTRNRXRtYTFsSVVsRRAB"
+        },
+        {
+          "author": "Juan Pablo Morán rosales",
+          "rating": 1.0,
+          "date": "2026-11-28",
+          "date_text": "Hace una semana",
+          "text": "Me he encontrado plásticos en la ensalada y para lo que cuesta el pollo lo veo muy caro",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 1,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT204d1UyOWZWazQ1VDJReFQxSlZkV0p4T0VWR2IzYxAB"
+        },
+        {
+          "author": "Miquel Arroyo",
+          "rating": 1.0,
+          "date": "2026-11-28",
+          "date_text": "Hace una semana",
+          "text": "El peor pollo estilo peruano que comido ,frío y crudo . Tardaron como 1 hora imedia en sacar la comida con medio restaurante vacío.",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aQ1oxRmxVRTVCWVdKVk5GRnVSMlpsYUhnd00zYxAB"
+        },
+        {
+          "author": "Mike Towers",
+          "rating": 1.0,
+          "date": "2026-11-28",
+          "date_text": "Hace una semana",
+          "text": "Servicio muy lento.el pollo crudo y malo. No volvería",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25JM1pUUjVNWGcyYVdJeFVHVXhZVzFGYVdSc00wRRAB"
+        },
+        {
+          "author": "Agusti Morata",
+          "rating": 5.0,
+          "date": "2026-11-21",
+          "date_text": "Hace 2 semanas",
+          "text": "Lugar bonito otra venir en pareja comida excepcional servicio muy bueno la parillada riquísima",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKSmNFcENNeTAyVjFkdGVtSk1XVVowYzBsQ1RuYxAB"
+        },
+        {
+          "author": "Livia Retto",
+          "rating": 1.0,
+          "date": "2026-11-21",
+          "date_text": "Hace 2 semanas",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oRk9UY3pTa1Z6UVdkemRuSlVibkZMYURZMlFtYxAB"
+        },
+        {
+          "author": "Angie Álava",
+          "rating": 4.0,
+          "date": "2026-11-21",
+          "date_text": "Hace 2 semanas",
+          "text": "Buena atencion miy rica la comida",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CdlJFY3RUR0p6V0V4amQwWlhjWHBLU0dvM01rRRAB"
+        },
+        {
+          "author": "Juseph Oñate",
+          "rating": 5.0,
+          "date": "2026-11-07",
+          "date_text": "Hace 4 semanas",
+          "text": "",
+          "owner_response": "",
+          "helpful_count": 0,
+          "photo_count": 0,
+          "review_url": "",
+          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOS1pEbFdZM0p0YTFwRFJGQlpUV1ZWV1VReU0wRRAB"
+        }
+      ],
+      "photo_total": 1,
+      "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd69LUHfJNwCjj3FjlBJt57yeHcOe_0qXb-EOabT-uJ3e0aJvfc6t_IBHXqjfw6gco5fHBpTjsuz9wzQCNbO7-OwgZHBbdR7rRDLAKTmM7uSk2_6Qlh2vBVghwtv-iS3q7ezT46_vu5KMuQ=w600-h450-p-k-no",
+      "limited": false
+    },
+    "hours": "sábado, De 6:30 a 23:00",
+    "phone": "682 75 92 18",
+    "rating": 4.1,
+    "review_total": 20,
+    "rating_counts": {
+      "5": 14,
+      "4": 2,
+      "3": 0,
+      "2": 0,
+      "1": 4
+    },
+    "photo_total": 1,
+    "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd69LUHfJNwCjj3FjlBJt57yeHcOe_0qXb-EOabT-uJ3e0aJvfc6t_IBHXqjfw6gco5fHBpTjsuz9wzQCNbO7-OwgZHBbdR7rRDLAKTmM7uSk2_6Qlh2vBVghwtv-iS3q7ezT46_vu5KMuQ=w600-h450-p-k-no",
+    "reviews_available": true,
+    "limited_view": false,
+    "created_at": "2026-12-05T22:47:21.481Z",
+    "updated_at": "2026-12-05T22:47:21.481Z"
+  }
+},
+{
   "model": "core.review",
   "pk": 7,
   "fields": {
@@ -183452,6 +183750,348 @@
     "photo_count": 0,
     "review_url": "",
     "scraped_at": "2026-11-29T09:52:41.194Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11975,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxNWVXWTViMjE2YXpOUGMwaEZaa1YwY1hOSGQzYxAB",
+    "author": "yeny remon",
+    "rating": 5,
+    "date": null,
+    "date_text": "hace 21 minutos",
+    "text": "Cena increíble",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11976,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoNGFIWmhVak10WWs4MlNWOTZTV3MyWTNCR1ZGRRAB",
+    "author": "Ana Pineda",
+    "rating": 5,
+    "date": "2026-12-05",
+    "date_text": "Hace 6 horas",
+    "text": "El pollo está riquísimo y la atención es exquisita, muchas felicitaciones!!!!!",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11977,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSTVNISjJkMlkwUzAxSWVFZE1WRXN0Vm5ob05IYxAB",
+    "author": "Marie Mejia",
+    "rating": 5,
+    "date": "2026-12-05",
+    "date_text": "Hace 7 horas",
+    "text": "Muy bien riquísima la comida y la atención perfecta",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11978,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OcFp6aEZTazB5VTBkdGFUZFRZVk5mUm5sRlIzYxAB",
+    "author": "Juan david Sanchez",
+    "rating": 5,
+    "date": "2026-12-05",
+    "date_text": "Hace 9 horas",
+    "text": "La comida es riquísima , el pollo me encantó , volveremos !!!!",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11979,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214TFdrNXVSRXRrYTNWTGQyVlNSRk5mUW5ZNVVrRRAB",
+    "author": "johnny oliva perez",
+    "rating": 5,
+    "date": "2026-12-05",
+    "date_text": "Hace 14 horas",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11980,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xBMFlXMUlhSEJ0VEZaZlNuYzNNM1Z4WWtGb1RVRRAB",
+    "author": "Carmen Elena",
+    "rating": 5,
+    "date": "2026-12-04",
+    "date_text": "hace un día",
+    "text": "Todo muy bien y sabroso",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11981,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5UVprTkZhbE5rUW1SRFozVTJhbVl5ZUVWNE1WRRAB",
+    "author": "Karina Guerrero",
+    "rating": 5,
+    "date": "2026-12-04",
+    "date_text": "hace un día",
+    "text": "Muy buen ambiente excelente atencion",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11982,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201SU4weGtNR1l3YVVsT09WVm1VRlJyYlRoMmFVRRAB",
+    "author": "Nelly Chandi",
+    "rating": 5,
+    "date": "2026-12-04",
+    "date_text": "hace un día",
+    "text": "Muy bueno excelente",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11983,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkc2FFb3pUVTgyYjIxeE1UZHZaMjB5U2xFNVRuYxAB",
+    "author": "Margarita Escobar londoño",
+    "rating": 5,
+    "date": "2026-12-04",
+    "date_text": "hace un día",
+    "text": "excelente servicio espero no cambien",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11984,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1b2NFWlJTV3BzVkU0MFZIUmxNWEV0ZGxJeGRrRRAB",
+    "author": "Floren Creus",
+    "rating": 4,
+    "date": "2026-12-04",
+    "date_text": "hace un día",
+    "text": "La comida bien y buenas raciones.caos en la cocina y servicio.varios cortes de luz y no entiendo por qué nos cobró un albañil de la costruccion.algo surrealista.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11985,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GRmFqQlhZa1k0ZFhGTWVWTTBUMm81TFZoNU1WRRAB",
+    "author": "Neiker Lopez",
+    "rating": 5,
+    "date": "2026-12-04",
+    "date_text": "hace un día",
+    "text": "Muy buena atención súper amable les recomiendo 100% este lugar la comida muy buena uno se siente como en casa",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11986,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2trM1owUmlWMFoyVjB0dFNsOTRNRXRtYTFsSVVsRRAB",
+    "author": "rfenoycutty65@hotmail.com Fenoy Cortes",
+    "rating": 5,
+    "date": "2026-11-29",
+    "date_text": "hace 6 días",
+    "text": "Bien todo muy correcto.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11987,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT204d1UyOWZWazQ1VDJReFQxSlZkV0p4T0VWR2IzYxAB",
+    "author": "Juan Pablo Morán rosales",
+    "rating": 1,
+    "date": "2026-11-28",
+    "date_text": "Hace una semana",
+    "text": "Me he encontrado plásticos en la ensalada y para lo que cuesta el pollo lo veo muy caro",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 1,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11988,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aQ1oxRmxVRTVCWVdKVk5GRnVSMlpsYUhnd00zYxAB",
+    "author": "Miquel Arroyo",
+    "rating": 1,
+    "date": "2026-11-28",
+    "date_text": "Hace una semana",
+    "text": "El peor pollo estilo peruano que comido ,frío y crudo . Tardaron como 1 hora imedia en sacar la comida con medio restaurante vacío.",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11989,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25JM1pUUjVNWGcyYVdJeFVHVXhZVzFGYVdSc00wRRAB",
+    "author": "Mike Towers",
+    "rating": 1,
+    "date": "2026-11-28",
+    "date_text": "Hace una semana",
+    "text": "Servicio muy lento.el pollo crudo y malo. No volvería",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11990,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKSmNFcENNeTAyVjFkdGVtSk1XVVowYzBsQ1RuYxAB",
+    "author": "Agusti Morata",
+    "rating": 5,
+    "date": "2026-11-21",
+    "date_text": "Hace 2 semanas",
+    "text": "Lugar bonito otra venir en pareja comida excepcional servicio muy bueno la parillada riquísima",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11991,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oRk9UY3pTa1Z6UVdkemRuSlVibkZMYURZMlFtYxAB",
+    "author": "Livia Retto",
+    "rating": 1,
+    "date": "2026-11-21",
+    "date_text": "Hace 2 semanas",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11992,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CdlJFY3RUR0p6V0V4amQwWlhjWHBLU0dvM01rRRAB",
+    "author": "Angie Álava",
+    "rating": 4,
+    "date": "2026-11-21",
+    "date_text": "Hace 2 semanas",
+    "text": "Buena atencion miy rica la comida",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 11993,
+  "fields": {
+    "client": 42,
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOS1pEbFdZM0p0YTFwRFJGQlpUV1ZWV1VReU0wRRAB",
+    "author": "Juseph Oñate",
+    "rating": 5,
+    "date": "2026-11-07",
+    "date_text": "Hace 4 semanas",
+    "text": "",
+    "owner_response": "",
+    "helpful_count": 0,
+    "photo_count": 0,
+    "review_url": "",
+    "scraped_at": "2026-12-05T22:47:21.495Z"
   }
 }
 ]
