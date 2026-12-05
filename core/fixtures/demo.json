@@ -74438,7 +74438,7 @@
     "name": "BRASERIA GUSTO PERUANO",
     "address": "Carrer de Miquel Vives, 106, 08222 Terrassa, Barcelona",
     "country": "España",
-    "category": "Polleria",
+    "category": "",
     "categories": [],
     "description": "",
     "attributes": [],
@@ -74462,7 +74462,7 @@
       "last_post_date": null,
       "website_url": "",
       "zone": "Terrassa",
-      "hours": "sábado, De 6:30 a 23:00",
+      "hours": "domingo (Día de la Constitución), De 6:30 a 23:00, El horario podría cambiar",
       "phone": "682 75 92 18",
       "rating": 4.1,
       "review_total": 20,
@@ -74475,22 +74475,10 @@
       },
       "reviews": [
         {
-          "author": "yeny remon",
-          "rating": 5.0,
-          "date": null,
-          "date_text": "hace 21 minutos",
-          "text": "Cena increíble",
-          "owner_response": "",
-          "helpful_count": 0,
-          "photo_count": 0,
-          "review_url": "",
-          "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxNWVXWTViMjE2YXpOUGMwaEZaa1YwY1hOSGQzYxAB"
-        },
-        {
           "author": "Ana Pineda",
           "rating": 5.0,
           "date": "2026-12-05",
-          "date_text": "Hace 6 horas",
+          "date_text": "Hace 7 horas",
           "text": "El pollo está riquísimo y la atención es exquisita, muchas felicitaciones!!!!!",
           "owner_response": "",
           "helpful_count": 0,
@@ -74537,7 +74525,7 @@
         {
           "author": "Carmen Elena",
           "rating": 5.0,
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "date_text": "hace un día",
           "text": "Todo muy bien y sabroso",
           "owner_response": "",
@@ -74549,7 +74537,7 @@
         {
           "author": "Karina Guerrero",
           "rating": 5.0,
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "date_text": "hace un día",
           "text": "Muy buen ambiente excelente atencion",
           "owner_response": "",
@@ -74561,7 +74549,7 @@
         {
           "author": "Nelly Chandi",
           "rating": 5.0,
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "date_text": "hace un día",
           "text": "Muy bueno excelente",
           "owner_response": "",
@@ -74573,7 +74561,7 @@
         {
           "author": "Margarita Escobar londoño",
           "rating": 5.0,
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "date_text": "hace un día",
           "text": "excelente servicio espero no cambien",
           "owner_response": "",
@@ -74585,7 +74573,7 @@
         {
           "author": "Floren Creus",
           "rating": 4.0,
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "date_text": "hace un día",
           "text": "La comida bien y buenas raciones.caos en la cocina y servicio.varios cortes de luz y no entiendo por qué nos cobró un albañil de la costruccion.algo surrealista.",
           "owner_response": "",
@@ -74597,7 +74585,7 @@
         {
           "author": "Neiker Lopez",
           "rating": 5.0,
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "date_text": "hace un día",
           "text": "Muy buena atención súper amable les recomiendo 100% este lugar la comida muy buena uno se siente como en casa",
           "owner_response": "",
@@ -74609,7 +74597,7 @@
         {
           "author": "rfenoycutty65@hotmail.com Fenoy Cortes",
           "rating": 5.0,
-          "date": "2026-11-29",
+          "date": "2026-11-30",
           "date_text": "hace 6 días",
           "text": "Bien todo muy correcto.",
           "owner_response": "",
@@ -74621,7 +74609,7 @@
         {
           "author": "Juan Pablo Morán rosales",
           "rating": 1.0,
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "date_text": "Hace una semana",
           "text": "Me he encontrado plásticos en la ensalada y para lo que cuesta el pollo lo veo muy caro",
           "owner_response": "",
@@ -74633,7 +74621,7 @@
         {
           "author": "Miquel Arroyo",
           "rating": 1.0,
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "date_text": "Hace una semana",
           "text": "El peor pollo estilo peruano que comido ,frío y crudo . Tardaron como 1 hora imedia en sacar la comida con medio restaurante vacío.",
           "owner_response": "",
@@ -74645,7 +74633,7 @@
         {
           "author": "Mike Towers",
           "rating": 1.0,
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "date_text": "Hace una semana",
           "text": "Servicio muy lento.el pollo crudo y malo. No volvería",
           "owner_response": "",
@@ -74657,7 +74645,7 @@
         {
           "author": "Agusti Morata",
           "rating": 5.0,
-          "date": "2026-11-21",
+          "date": "2026-11-22",
           "date_text": "Hace 2 semanas",
           "text": "Lugar bonito otra venir en pareja comida excepcional servicio muy bueno la parillada riquísima",
           "owner_response": "",
@@ -74669,7 +74657,7 @@
         {
           "author": "Livia Retto",
           "rating": 1.0,
-          "date": "2026-11-21",
+          "date": "2026-11-22",
           "date_text": "Hace 2 semanas",
           "text": "",
           "owner_response": "",
@@ -74681,7 +74669,7 @@
         {
           "author": "Angie Álava",
           "rating": 4.0,
-          "date": "2026-11-21",
+          "date": "2026-11-22",
           "date_text": "Hace 2 semanas",
           "text": "Buena atencion miy rica la comida",
           "owner_response": "",
@@ -74693,7 +74681,7 @@
         {
           "author": "Juseph Oñate",
           "rating": 5.0,
-          "date": "2026-11-07",
+          "date": "2026-11-08",
           "date_text": "Hace 4 semanas",
           "text": "",
           "owner_response": "",
@@ -74707,7 +74695,7 @@
       "main_photo_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd69LUHfJNwCjj3FjlBJt57yeHcOe_0qXb-EOabT-uJ3e0aJvfc6t_IBHXqjfw6gco5fHBpTjsuz9wzQCNbO7-OwgZHBbdR7rRDLAKTmM7uSk2_6Qlh2vBVghwtv-iS3q7ezT46_vu5KMuQ=w600-h450-p-k-no",
       "limited": false
     },
-    "hours": "sábado, De 6:30 a 23:00",
+    "hours": "domingo (Día de la Constitución), De 6:30 a 23:00, El horario podría cambiar",
     "phone": "682 75 92 18",
     "rating": 4.1,
     "review_total": 20,
@@ -74723,7 +74711,7 @@
     "reviews_available": true,
     "limited_view": false,
     "created_at": "2026-12-05T22:47:21.481Z",
-    "updated_at": "2026-12-05T22:47:21.481Z"
+    "updated_at": "2026-12-05T23:00:45.712Z"
   }
 },
 {
